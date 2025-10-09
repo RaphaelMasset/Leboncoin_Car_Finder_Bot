@@ -13,7 +13,6 @@ from sklearn.ensemble import RandomForestRegressor, GradientBoostingRegressor
 from xgboost import XGBRegressor
 
 def main():
-    page = 1
     today_str = datetime.now().strftime("%Y_%m_%d")
     
     ads_dict = search_over_all_pages_return_ads_dict()
@@ -215,7 +214,6 @@ def encode_energy(e):
     else:
         return 4  # Autre
 
-
 def search_over_all_pages_return_ads_dict():
     first_result = searchPageX(1)
     if not first_result.ads:
@@ -260,64 +258,3 @@ def print_first_five(data):
 if __name__ == "__main__":
     main()
 
-
-'''
-location = lbc.City( 
-    lat=48.85994982004764,
-    lng=2.33801967847424,
-    radius=10_000, # 10 km
-    city="Paris"
-)
-'''
-
-'''
-attributes = [
-    {"key": "activity_sector", "label": "Secteur d'activité", "description": "1=Pro, 0=Particulier (à vérifier)"},
-    {"key": "brand", "label": "Marque", "description": "Marque du véhicule"},
-    {"key": "model", "label": "Modèle", "description": "Modèle du véhicule"},
-    {"key": "u_car_brand", "label": "Marque (standardisée)", "description": "Version standardisée de la marque"},
-    {"key": "u_car_model", "label": "Modèle (standardisé)", "description": "Version standardisée du modèle"},
-    {"key": "regdate", "label": "Année modèle", "description": "Année de fabrication"},
-    {"key": "mileage", "label": "Kilométrage", "description": "Kilométrage (nombre en km)"},
-    {"key": "fuel", "label": "Énergie", "description": "Type de carburant : essence, diesel, hybride..."},
-    {"key": "gearbox", "label": "Boîte de vitesse", "description": "Type de boîte de vitesse"},
-    {"key": "doors", "label": "Nombre de portes", "description": "Nombre de portes"},
-    {"key": "seats", "label": "Nombre de place(s)", "description": "Nombre de places assises"},
-    {"key": "u_car_version", "label": "Version constructeur", "description": "Version/composition exacte du véhicule"},
-    {"key": "issuance_date", "label": "1ère mise en circulation", "description": "Date de première mise en circulation"},
-    {"key": "vehicle_type", "label": "Type de véhicule", "description": "Catégorie/type comme SUV, 4x4, berline..."},
-    {"key": "vehicle_interior_specs", "label": "Équipements", "description": "Liste des équipements intérieurs"},
-    {"key": "vehicule_color", "label": "Couleur", "description": "Couleur extérieure"},
-    {"key": "critair", "label": "Crit'Air", "description": "Classe environnementale Crit'Air"},
-    {"key": "horsepower", "label": "Puissance fiscale", "description": "Puissance fiscale en CV"},
-    {"key": "horse_power_din", "label": "Puissance DIN", "description": "Puissance DIN en chevaux"},
-    {"key": "vehicle_vsp", "label": "Permis", "description": "Type de permis nécessaire"},
-    {"key": "store_name", "label": "Nom vendeur", "description": "Nom du vendeur professionnel"},
-    {"key": "is_import", "label": "Import", "description": "Indique si le véhicule est importé"},
-    {"key": "vehicle_history_report_status", "label": "Rapport historique", "description": "Statut du rapport d’historique du véhicule"},
-    {"key": "spare_parts_availability", "label": "Disponibilité pièces", "description": "Durée de disponibilité des pièces détachées"},
-    {"key": "licence_plate_available", "label": "Plaque d’immatriculation", "description": "Si la plaque est disponible"},
-    # ... ajoutez d'autres au besoin
-]
-
-    linkHonda = "https://www.leboncoin.fr/recherche?category=2&mileage=10000-70000&regdate=2010-2025&price=1000-18000&gearbox=1&u_car_brand=HONDA&u_car_model=HONDA_HR-V&fuel=1&sort=time&order=desc"
-
-    resultWLink = client.search(
-        url=linkHonda,
-        limit=35
-    )
-
-    # Existing searches
-    resultUsingAPIFilter = client.search(
-        text="",
-        #locations=[location],
-        page=1,
-        limit=35,
-        sort=lbc.Sort.NEWEST,
-        ad_type=lbc.AdType.OFFER,
-        category=lbc.Category.VEHICULES,
-        u_car_brand=["HONDA"],
-        u_car_model=["HONDA_HR-V"],
-    )
-
-'''
