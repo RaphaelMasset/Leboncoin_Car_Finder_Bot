@@ -2,62 +2,66 @@ import os
 import lbc
 import pandas as pd
 
-AD_FIELDS=[
+AD_FIELDS_AND_ATTRIBUTES=[
     'id',
     'first_publication_date', 
     'category_id',
-    #'favorites',
     'price', 
-    ]
-
-AD_FIELDS_2 =[ 
+    'regdate',
+    'model',
+    'u_car_brand',
+    'fuel',
+    'mileage',
+    'is_import',
+    'gearbox',
     'subject',
     'url',
+    ]
+
+AD_FIELDS_AND_ATTRIBUTES_INCOMPLETE_OR_USELESS =[
+    #99-90%
+    'vehicle_type',
+    'issuance_date',
+    'horsepower',
+    'vehicule_color',
+    'horse_power_din',
+    'u_car_version',
+    #less than 90%
+    'licence_plate_available',  
+    'activity_sector',
+    'spare_parts_availability',
+    'recent_used_vehicle',
+    #less than 70%
+    'car_price_min',
+    'car_price_max', 
+    'critair',  
+    'car_price_positioning',
+    'has_visibility_option',
+    #less than 50%
+    'vehicle_history_report_status',
+    'old_price',
+    'vehicle_damage',
+    'u_car_finition',
+    'region_id',
+    'vehicle_technical_inspection_a',
+    #less than 10%data
+    #'rating_score',    
+    #'rating_count',    
+    #'vehicle_euro_emissions_standard',
+    #'car_contract', 
+    #'vehicle_battery_state_of_health',
+    #'vehicle_battery_state_of_health_date',  
+
+    #useless?????
+    #'vehicle_specifications',#usually empty  
+    #'brand',#usually filled with leboncoin only 
+    #'u_car_model',  #doublon de model
+    #'vehicle_interior_specs',#usually empty   
+    #'vehicle_upholstery',#usually empty       
+    #'favorites',
     #'body',
     #'location',
     #'ad_type', 
-    ]
-
-
-AD_FIELD_ATTRIBUTE_KEYS =[
-    'rating_score',
-    'activity_sector',
-    'regdate',
-    'vehicle_history_report_status',
-    'critair',
-    'issuance_date',
-    'licence_plate_available',
-    'model',
-    #'vehicle_specifications',#usually empty
-    'vehicle_battery_state_of_health',
-    'spare_parts_availability',
-    'car_price_max',
-    'u_car_brand',
-    'car_contract',
-    'recent_used_vehicle',
-    'old_price',
-    'fuel',
-    'mileage',
-    'vehicle_type',
-    'vehicle_technical_inspection_a',
-   # 'brand',#usually filled with leboncoin only
-    'vehicle_euro_emissions_standard',
-    'gearbox',
-    'is_import',
-   # 'u_car_model',  #doublon de model
-    'rating_count',
-    'car_price_min',
-    'car_price_positioning',
-   # 'vehicle_interior_specs',#usually empty
-    'vehicule_color',
-  #  'vehicle_upholstery',#usually empty
-    'horse_power_din',
-    'u_car_version',
-    'vehicle_damage',
-    'u_car_finition',
-    'has_visibility_option',
-    'vehicle_battery_state_of_health_date',
-    'horsepower'
 ]
 
 def collect_all_keys(search_result):
@@ -142,7 +146,37 @@ def clean_collumns(csv_path):
 
     #df_cleaned = df.dropna(axis=1, how='all')
     #return df_cleaned
+'''
+ID	Label	Region Code
+1	Alsace	alsace
+2	Aquitaine	aquitaine
+3	Auvergne	auvergne
+4	Basse-Normandie	basse_normandie
+5	Bourgogne	bourgogne
+6	Bretagne	bretagne
+7	Centre	centre
+8	Champagne-Ardenne	champagne_ardenne
+9	Corse	corse
+10	Franche-Comté	franche_comte
+11	Haute-Normandie	haute_normandie
+12	Ile-de-France	ile_de_france
+13	Languedoc-Roussillon	languedoc_roussillon
+14	Limousin	limousin
+15	Lorraine	lorence
+16	Midi-Pyrénées	midi_pyrenees
+17	Nord-Pas-de-Calais	nord_pas_de_calais
+18	Pays de la Loire	pays_de_la_loire
+19	Picardie	picardie
+20	Poitou-Charentes	poitou_charentes
+21	Provence-Alpes-Côte d'Azur	provence_alpes_cote_d_azur
+22	Rhône-Alpes	rhone_alpes
+23	Guadeloupe	guadeloupe
+24	Martinique	martinique
+25	Guyane	guyane
+26	Réunion	reunion
 
+
+'''
 '''
 #LeboncoinLinks
 

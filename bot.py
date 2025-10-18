@@ -1,260 +1,305 @@
-import lbc
-import csv
 from datetime import datetime
-import numpy as np
+import lbc, csv, utils
 import pandas as pd
-import matplotlib.pyplot as plt
-from sklearn.linear_model import LinearRegression
+import time
+import random
+import lightgbm as lgb
 from sklearn.model_selection import train_test_split
-from sklearn.preprocessing import PolynomialFeatures
-from sklearn.linear_model import Ridge
-from sklearn.metrics import mean_absolute_error
-from sklearn.ensemble import RandomForestRegressor, GradientBoostingRegressor
-from xgboost import XGBRegressor
+from sklearn.metrics import root_mean_squared_error
+from sklearn.ensemble import RandomForestRegressor
+from catboost import CatBoostRegressor
+import joblib
+
+#TODO vehicle_damage_major_repairs_needed
+
+today_date = datetime.now().strftime("%Y_%m_%d")
+
+ALL = "https://www.leboncoin.fr/recherche?category=2&regdate=2012-max&price=1000-max&u_car_brand=HONDA,TOYOTA,LEXUS,MAZDA,KIA,DACIA,HYUNDAI&fuel=1,6,8&u_car_model=HONDA_CR-V,HONDA_HR-V,TOYOTA_Corolla,MAZDA_CX-30,LEXUS_NX,TOYOTA_RAV4,KIA_Niro,DACIA_Duster,HYUNDAI_Kona,HYUNDAI_Tucson&sort=time&order=desc"
+#sort=time&order=asc  # sort=price&order=asc
+csv_path='searchData/lbc_car_database.csv'
 
 def main():
-    today_str = datetime.now().strftime("%Y_%m_%d")
-    
-    ads_dict = search_over_all_pages_return_ads_dict()
+    reponse = input("Voulez-vous mettre à jour la base de données ? (o/n) : ").strip().lower()
+    if reponse in ["o", "oui", "y", "yes"]:
+        search_result_dict = search_and_return_dict(ALL)    
+        df = pd.DataFrame(search_result_dict)
+        utils.append_new_ads_to_csv(df, csv_path=csv_path, key='id')
 
-    #regression(ads_dict)
-    #writeCsv(f"car_ads2_{today_str}.csv")
+    df = clean_process_and_shuffle_data()
 
-def regression(ads_dict):
-    df = pd.DataFrame.from_dict(ads_dict)
-    nbAds = len(df)
-    if nbAds == 0:
-        print("DataFrame vide")
-        return None
+    reponse = input("Voulez-vous entrainer a nouveau les models de ML ? (o/n) : ").strip().lower()
+    if reponse in ["o", "oui", "y", "yes"]:
+       train_and_save_models(df)
 
-    print(df.head())
-    
-    # Encodage variables
-    df['is_import'] = df['is_import'].map({"true":1, "false":0, True:1, False:0}).fillna(0)
-    df['Energy'] = df['Energy'].apply(encode_energy)
-    df['Gearbox'] = df['Gearbox'].map({'Manuelle': 0, 'Automatique': 1}).fillna(0)
-    df['SellerType'] = df['SellerType'].map({'Particulier': 0, 'Pro': 1}).fillna(0)
+    find_abnormally_low_prices(df)    
 
-    # Conversion explicite en numérique pour XGBoost
-    df['Year'] = pd.to_numeric(df['Year'], errors='coerce').fillna(0).astype(int)
-    df['Generation'] = pd.to_numeric(df['Generation'], errors='coerce').fillna(0).astype(int)
-    df['Energy'] = pd.to_numeric(df['Energy'], errors='coerce').fillna(4).astype(int) 
-    df['Kilometers'] = pd.to_numeric(df['Kilometers'], errors='coerce').fillna(0).astype(int)
-    df['Gearbox'] = pd.to_numeric(df['Gearbox'], errors='coerce').fillna(0).astype(int)
-    df['SellerType'] = pd.to_numeric(df['SellerType'], errors='coerce').fillna(0).astype(int)
-    df['is_import'] = pd.to_numeric(df['is_import'], errors='coerce').fillna(0).astype(int)
+def search_and_return_dict(URL):
+    add_dict = {} 
+    for key in utils.AD_FIELDS_AND_ATTRIBUTES + utils.AD_FIELDS_AND_ATTRIBUTES_INCOMPLETE_OR_USELESS:
+        add_dict[key] = []
 
-    print(df.head())
-    print("total results:", str(nbAds))
+    page=1
+    #print(add_dict.keys())
 
-    features = ['Year', 'Generation', 'Energy', 'Kilometers', 'Gearbox', 'SellerType']
-    X = df[features]
-    y = df['Price']
-
-    # --- Modèle Random Forest ---
-    print("\nTraining Random Forest Regressor...")
-    model_rf = RandomForestRegressor(n_estimators=100, random_state=42)
-    model_rf.fit(X, y)
-    y_pred_rf = model_rf.predict(X)
-    mae_pct_rf = (abs(y - y_pred_rf) / y.replace(0,1)).mean() * 100
-    print(f"Random Forest MAE %: {mae_pct_rf:.2f}%")
-
-    # --- Modèle Gradient Boosting ---
-    print("\nTraining Gradient Boosting Regressor...")
-    model_gb = GradientBoostingRegressor(n_estimators=100, random_state=42)
-    model_gb.fit(X, y)
-    y_pred_gb = model_gb.predict(X)
-    mae_pct_gb = (abs(y - y_pred_gb) / y.replace(0,1)).mean() * 100
-    print(f"Gradient Boosting MAE %: {mae_pct_gb:.2f}%")
-
-    # --- Modèle XGBoost Regressor ---
-    print("\nTraining XGBoost Regressor...")
-    model_xgb = XGBRegressor(
-        objective='reg:squarederror',
-        n_estimators=200,
-        max_depth=4,
-        learning_rate=0.05,
-        subsample=0.8,
-        colsample_bytree=0.8,
-        random_state=42,
-        verbosity=0
-    )
-    model_xgb.fit(X, y)
-    y_pred_xgb = model_xgb.predict(X)
-    mae_pct_xgb = (abs(y - y_pred_xgb) / y.replace(0,1)).mean() * 100
-    print(f"XGBoost MAE %: {mae_pct_xgb:.2f}%")
-
-    # Calcul de la moyenne des erreurs entre prix réel et prix prédit
-    df['pred_rf'] = y_pred_rf
-    df['pred_gb'] = y_pred_gb
-    df['pred_xgb'] = y_pred_xgb
-
-    # Calcul de l'erreur pour chaque modèle
-    df['erreur_rf'] = df['Price'] - df['pred_rf']
-    df['erreur_gb'] = df['Price'] - df['pred_gb']
-    df['erreur_xgb'] = df['Price'] - df['pred_xgb']
-
-    # Calcul de la moyenne de ces erreurs
-    df['moyenne_erreur'] = (df['erreur_rf'] + df['erreur_gb'] + df['erreur_xgb']) / 3
-
-    # Tri pour obtenir les 10 plus sous-évaluées
-    _10_voitures_pas_cher = df.sort_values(by='moyenne_erreur').head(10)
-
-    print("\nLes 10 voitures anormalement pas chères selon la moyenne des modèles :")
-    print(_10_voitures_pas_cher[['Price', 'pred_rf', 'pred_gb', 'pred_xgb', 'moyenne_erreur']])
-
-    # Optionnel : Retourner les modèles pour usage futur
-    return {
-        'random_forest': model_rf,
-        'gradient_boosting': model_gb,
-        'xgboost': model_xgb
-    }
-
-def get_attribute_value(ad, key):
-    for attr in ad.attributes:
-        if attr.key == key:
-            return attr.value_label or attr.value
-    return None
-
-def fuel_type_to_int(fuel_type):
-    mapping = {
-        'Essence': 1,
-        'Hybride': 2,
-        'Diesel': 3,
-        # Add other types if needed
-    }
-    # Normalize and map
-    if fuel_type:
-        fuel_type_norm = fuel_type.strip().capitalize()
-        return mapping.get(fuel_type_norm, 0)
-    return 0
-
-def clean_kilometers(km_str):
-    if km_str:
-        # Remove " km" and convert to int
-        return int(km_str.replace(' km', '').replace(',', '').strip())
-    return 0
-
-def get_generation(year):
-    try:
-        y = int(year)
-        if 1999 <= y <= 2005:
-            return 1
-        elif 2015 <= y <= 2022:
-            return 2
-        elif y >= 2023:
-            return 3
-        else:
-            return 0  # hors période connue
-    except:
-        return 0
-
-def writeCsv(csv_filename):
-    ads_dict = search_over_all_pages_return_ads_dict()
-    keys = list(ads_dict.keys())
-    n = len(ads_dict[keys[0]])  # nombre d'annonces
-
-    with open(csv_filename, mode='w', newline='', encoding='utf-8') as file:
-        writer = csv.writer(file, lineterminator='\n')
-
-        writer.writerow(keys)  # écrire les en-têtes       
-     
-        for i in range(n):              
-            row = [ads_dict[key][i] for key in keys]
-            writer.writerow(row)
-
-    print(f"Data successfully written to {csv_filename}")   
-
-def searchPageX(pageNumber):
-    client = lbc.Client()
-    result = client.search(
-        category=lbc.Category.VEHICULES,
-        u_car_brand=["HONDA"],
-        u_car_model=["HONDA_HR-V"],
-        sort=lbc.Sort.EXPENSIVE,
-        ad_type=lbc.AdType.OFFER,
-        limit=100,
-        page=pageNumber
-    )
-    return result
-
-def adAttributeDict(ad, forCsv:bool=True):
-    brand = get_attribute_value(ad, 'u_car_brand') or get_attribute_value(ad, 'brand')
-    model = get_attribute_value(ad, 'u_car_model') or get_attribute_value(ad, 'model')
-    year = get_attribute_value(ad, 'regdate')
-    issuance_date = get_attribute_value(ad, 'issuance_date')
-    generation = get_generation(year)
-    energy_str = get_attribute_value(ad, 'fuel')
-    kilometers_str = get_attribute_value(ad, 'mileage')
-    is_import = get_attribute_value(ad, 'is_import')
-    kilometers = clean_kilometers(kilometers_str)
-    gearbox_str = get_attribute_value(ad, 'gearbox')
-    seller_sector = get_attribute_value(ad, 'activity_sector')
-    car_version = get_attribute_value(ad, 'u_car_version') # this contain the gamme of the car model
-    seller_type = "Pro" if seller_sector == '1' else "Particulier"
-    price = ad.price
-    subject = ad.subject
-
-    if forCsv:
-        return {"Brand": brand, "Model": model, "Year": year, "is_import": is_import, "Generation": generation, "Energy": energy_str, "Kilometers": kilometers,
-                "Gearbox": gearbox_str, "SellerType": seller_type, "Price": price}
-    else:
-        return {"Brand": brand, "Model": model, "Year": year,  "Generation": generation,
-                "Energy": energy_str, "Kilometers": kilometers_str, "Kilometers_value": kilometers,
-                "Gearbox": gearbox_str, "Activity Sector": seller_sector, "SellerType": seller_type,"Price": price,
-                "Subject": subject }
-    
-def encode_energy(e):
-    if e == 'Essence':
-        return 0
-    elif e == 'Hybride':
-        return 1
-    elif e == 'Diesel':
-        return 3
-    else:
-        return 4  # Autre
-
-def search_over_all_pages_return_ads_dict():
-    first_result = searchPageX(1)
-    if not first_result.ads:
-        return {}
-    
-    #set dict keys with keys (.keys()) du premier resultat ([0]) de la premiere page (first_result) de la recherche
-    ads_dict = {key: [] for key in adAttributeDict(first_result.ads[0]).keys()}
-
-    page = 1
-
+    #loop through pages
     while True:
-        if page == 1:
-            result = first_result
-        else:
-            result = searchPageX(page)
+        try:
+            searchResultObject = utils.search_page_with_link(URL, resultLimit=100, pageNumber=page)   
+            #trying to lure data dome protection
+            time.sleep(random.uniform(1, 10))
+                
+            if not searchResultObject.ads:
+                print("__------ No ad found ------__")
+                break               
+            print(f"--- Page {page} done, {len(searchResultObject.ads)} ads found ---")   
+            
+            for ad in searchResultObject.ads:     
+                for key in add_dict.keys():
+                    # 1. Extract ad-level fields dynamically
+                    if hasattr(ad, key):              
+                        add_dict[key].append(getattr(ad, key))
+                    else:
+                        val = None
+                        # 2. Extract attribute-level fields        
+                        for attribute in ad.attributes:
+                            if attribute.key == key:
+                                val = attribute.value
+                                break
+                        if key == 'region_id':
+                            val = ad.location.region_id
+                        add_dict[key].append(val)     
+            page+=1
+            if page == 2:
+                break 
+            #page=random.uniform(1, 100)
+            
+        except Exception as e:
+            #still return surrecnt ditionary if error e.g. blocked by datadome
+            print(f"Error on page {page}: {e}")
+            return add_dict
+    return add_dict
 
-        if not result.ads:
-            break
+def find_abnormally_low_prices(df):
+    # Load models
+    df_raw = pd.read_csv(csv_path)
+    df_raw = df_raw.drop_duplicates()
+    df_raw = df_raw.set_index('id')
 
-        for ad in result.ads:
-            attributes = adAttributeDict(ad)  
-            for key in ads_dict.keys():  
-                value = attributes.get(key, None)
-                ads_dict[key].append(value) 
-        page += 1
-    return ads_dict
+    lgb_model = lgb.Booster(model_file="model_saves/lightgbm_model.txt")
+    rf_model = joblib.load("model_saves/random_forest_model.joblib")
+    cb_model = CatBoostRegressor()
+    cb_model.load_model("model_saves/catboost_model.cbm")
 
-def print_first_five(data):
-    if isinstance(data, dict):
-        # Dictionnaire de listes
-        print("Clés:", list(data.keys()))
-        for key, values in data.items():
-            print(f"{key} : {values[:5]}")
-    elif isinstance(data, list):
-        # Liste de dictionnaires
-        print("5 premières lignes de la lsite (dictionnaires) :")
-        for d in data[:5]:
-            print( d)
-    else:
-        print("Format de données non supporté") 
+    X = df.drop(['price', 'subject', 'url', 'u_car_version','region_id'], axis=1)
+    y = df['price']
+
+    # Predict with each model
+    pred_lgb = lgb_model.predict(X)
+    pred_rf = rf_model.predict(X)
+    pred_cb = cb_model.predict(X)
+
+    #0.8 will result in roughly the top 20% price
+    # calculating residuals - LightGBM
+    residuals_lgb = y - pred_lgb
+    threshold_lgb = -0.8 * residuals_lgb.std()
+    abnormal_low_lgb = residuals_lgb < threshold_lgb
+
+    # calculating residuals - RandomForestRegressor
+    residuals_rf = y - pred_rf
+    threshold_rf = -0.8 * residuals_rf.std()
+    abnormal_low_rf = residuals_rf < threshold_rf
+
+    # calculating residuals - CatBoostRegressor
+    residuals_cb = y - pred_cb
+    threshold_cb = -0.5 * residuals_cb.std()
+    abnormal_low_cb = residuals_cb < threshold_cb
+
+    # Assign the boolean flag column to the dataframe
+    df_raw['abnormal_low_lgb'] = abnormal_low_lgb
+    df_raw['abnormal_low_rf'] = abnormal_low_rf
+    df_raw['abnormal_low_cb'] = abnormal_low_cb
+
+    # Filter rows flagged as abnormal low price  (use & not and)
+    filtered_df = df_raw[df_raw['abnormal_low_lgb'] & df_raw['abnormal_low_rf'] & df_raw['abnormal_low_cb']]
+       # df_all_model = pd.concat([df_all_model, filtered_df], ignore_index=False)
+
+    filtered_df.to_csv('cheapCar/cheapCarList_deptid.csv', mode='w', header=True, index=True)
+    print(f"Found {len(filtered_df)} abnormally low-priced cars.")
+    # Return or further process these entries as needed
+    #X = df.drop(['price', 'subject', 'url', 'u_car_version'], axis=1)
+
+def clean_process_and_shuffle_data():
+    df_raw = pd.read_csv(csv_path)
+    df = df_raw.drop_duplicates()
+    threshold = df['price'].quantile(0.995)
+    df = df[df['price'] <= threshold]
+    df = df.set_index('id')
+    #print(df.head(10))
+    
+    categorical_columns = ['model', 'activity_sector', 'vehicle_type', 'u_car_brand',
+                            'vehicule_color', 'critair', 'vehicle_damage', 'u_car_finition',
+                            'vehicle_history_report_status', 'spare_parts_availability', 
+                            'car_price_positioning']
+    # Replace missing values in these columns with a new category label like 'Missing'
+    for col in categorical_columns:
+        df[col] = df[col].fillna('Missing')
+ 
+    # Now apply pd.get_dummies which will create a separate dummy column for 'Missing'
+    df = pd.get_dummies(df, columns=categorical_columns)
+    
+    # Convert date columns to datetime first, then to numeric timestamps
+    df['first_publication_date'] = pd.to_datetime(df['first_publication_date'], format='mixed', dayfirst=True, errors='raise')
+    df['regdate'] = pd.to_datetime(df['regdate'], format='%Y')
+    df['issuance_date'] = pd.to_datetime(df['issuance_date'], format='%b-%y', errors='coerce')
+    df['vehicle_technical_inspection_a'] = pd.to_datetime(df['vehicle_technical_inspection_a'], format='%Y', errors='coerce')
+
+    # Now convert datetime objects to numeric timestamps (seconds since epoch)
+    date_cols = ['first_publication_date', 'regdate', 'issuance_date', 'vehicle_technical_inspection_a']
+    for col in date_cols:
+        df[col] = df[col].astype('int64') // 10**9  
+
+    bool_columns = ['licence_plate_available', 'recent_used_vehicle', 'is_import','has_visibility_option']
+    # Convert True/False to 1/0   
+    df[bool_columns] = df[bool_columns].astype(float)
+    
+    #shuffle and store in a new df then .reset_index(drop=True) - resets the index of the resulting DataFrame. drop=True: means it drops the old index instead of adding it as a new column.
+    df = df.sample(frac=1, random_state=42)
+    #print(df.head(10))
+    return df
+
+def train_and_save_models(df):
+
+    y = df['price']
+    X = df.drop(['price', 'subject', 'url', 'u_car_version','region_id'], axis=1)
+
+    # Train LightGBM on all data
+    train_data = lgb.Dataset(X, label=y)
+    params = {
+        'objective': 'regression',
+        'metric': 'rmse',
+        'random_state': 42,
+        'verbosity': -1
+    }
+    lgb_model = lgb.train(params, train_data, num_boost_round=1000)
+    lgb_model.save_model("model_saves/lightgbm_model.txt")
+
+    # Train Random Forest on all data
+    rf_model = RandomForestRegressor(random_state=42)
+    rf_model.fit(X, y)
+    joblib.dump(rf_model, "model_saves/random_forest_model.joblib")
+
+    # Train CatBoost on all data
+    cb_model = CatBoostRegressor(random_seed=42, verbose=0)
+    cb_model.fit(X, y)
+    cb_model.save_model("model_saves/catboost_model.cbm")
+
+    print("Models trained and saved.")
 
 if __name__ == "__main__":
     main()
 
+    '''
+    train and tested on All models:
+    LightGBM RMSE: 1790.61
+    Random Forest RMSE: 1916.67
+    CatBoost RMSE: 1720.06
+
+    train and tested on Kona:
+    LightGBM RMSE: 1215.99
+    Random Forest RMSE: 1311.79
+    CatBoost RMSE: 1081.23
+
+    train and tested on Duster (with exclusing top 1% prices):
+    LightGBM RMSE: 1308.73
+    Random Forest RMSE: 1386.83
+    CatBoost RMSE: 1239.30
+
+    train on all and testes on Kona:
+    LightGBM RMSE: 1178.85
+    Random Forest RMSE: 1343.59
+    CatBoost RMSE: 987.05
+
+    '''
+
+    '''
+    #models = ['Duster', 'Corolla', 'Rav 4', 'Niro', 'Kona', 'Cx-30', 'Cr-v', 'Hr-v', 'Nx', 'Tucson']
+
+    #df = df[(df['price'] < 31000) | (df['model'].str.contains('Duster'))]
+    #df = df[df['model'].str.contains('Duster')]
+    
+    #Local Save of the df
+    #df_original_raw = df.copy()
+    df_ids = df[['id', 'subject', 'url']].copy()
+
+    '''
+
+
+    '''
+    collumn after processing
+
+    $ python botG.py
+    Voulez-vous mettre à jour la base de données ? (o/n) : n
+    ['first_publication_date', 'category_id', 'regdate',
+    'fuel', 'mileage', 'is_import',
+    'gearbox', 'issuance_date', 'horsepower',
+    'horse_power_din', 'licence_plate_available', 'recent_used_vehicle',
+    'car_price_min', 'car_price_max', 'has_visibility_option',
+    'old_price', 'vehicle_technical_inspection_a', 'model_CX-30',
+    'model_Corolla', 'model_Cr-v', 'model_Duster',
+      'model_Hr-v', 'model_Kona', 'model_NX',
+        'model_Niro', 'model_Nx', 'model_Rav 4',
+          'model_Tucson', 'activity_sector_1.0', 'activity_sector_5.0',
+            'activity_sector_6.0', 'activity_sector_9.0', 'activity_sector_Missing',
+              'vehicle_type_4x4', 'vehicle_type_Missing', 'vehicle_type_autre',
+                'vehicle_type_berline', 'vehicle_type_break', 'vehicle_type_citadine',
+                  'vehicle_type_coupe', 'vehicle_type_monospace', 'vehicle_type_voituresociete',
+                    'u_car_brand_DACIA', 'u_car_brand_HONDA', 'u_car_brand_HYUNDAI',
+                      'u_car_brand_KIA', 'u_car_brand_LEXUS', 'u_car_brand_MAZDA',
+                        'u_car_brand_TOYOTA', 'vehicule_color_Missing', 'vehicule_color_argent',
+                          'vehicule_color_autre', 'vehicule_color_beige', 'vehicule_color_blanc',
+  'vehicule_color_bleu', 'vehicule_color_bordeaux', 'vehicule_color_golden',
+    'vehicule_color_gris', 'vehicule_color_ivoire', 'vehicule_color_jaune',
+      'vehicule_color_marron', 'vehicule_color_noir', 'vehicule_color_orange',
+        'vehicule_color_rouge', 'vehicule_color_vert', 'vehicule_color_violet',
+          'critair_0.0', 'critair_1.0', 'critair_2.0',
+            'critair_3.0', 'critair_4.0', 'critair_5.0',
+              'critair_6.0', 'critair_Missing', 'vehicle_damage_Missing',
+                'vehicle_damage_damaged', 'vehicle_damage_excellent_condition', 'vehicle_damage_good_overall_condition',
+                  'vehicle_damage_major_repairs_needed', 'vehicle_damage_minor_repairs_needed', 'vehicle_damage_normal_wear_and_tear',
+                    'vehicle_damage_not_drivable', 'vehicle_damage_undamaged', 'u_car_finition_15 ans', 'u_car_finition_20ème Anniversaire',
+                      'u_car_finition_Access', 'u_car_finition_Active', 'u_car_finition_Active Business', 'u_car_finition_Advance',
+                        'u_car_finition_Advance Plus', 'u_car_finition_Advance Style', 'u_car_finition_Advance Tech', 'u_car_finition_Air',
+                          'u_car_finition_Ambiance', 'u_car_finition_Base', 'u_car_finition_Black Collector', 'u_car_finition_Black Edition',
+                            'u_car_finition_Black Touch', 'u_car_finition_Business', 'u_car_finition_Business 2017', 'u_car_finition_Business Executive',
+                              'u_car_finition_Centre-Line', 'u_car_finition_Club Edition', 'u_car_finition_Collection', 'u_car_finition_Confort',
+                                'u_car_finition_Creative', 'u_car_finition_Delsey', 'u_car_finition_Design', 'u_car_finition_Design Business',
+  'u_car_finition_Dynamic', 'u_car_finition_Dynamic Business', 'u_car_finition_Dynamic Edition',
+    'u_car_finition_Edition 1', 'u_car_finition_Elegance', 'u_car_finition_Essentiel', 'u_car_finition_Exclusive', 
+      'u_car_finition_Exclusive Navi', 'u_car_finition_Exclusive-Line', 'u_car_finition_Executive',
+        'u_car_finition_Executive Navi', 'u_car_finition_Executive Toit Pano', 'u_car_finition_Expression',
+          'u_car_finition_Extreme', 'u_car_finition_Extreme+', 'u_car_finition_F SPORT', 'u_car_finition_F SPORT Executive',
+            'u_car_finition_GR Sport', 'u_car_finition_Homura', 'u_car_finition_Initia', 'u_car_finition_Inspiration',
+              'u_car_finition_Intuitive', 'u_car_finition_JBL Edition', 'u_car_finition_Journey', 'u_car_finition_Lauréate',
+                'u_car_finition_Lauréate Plus', 'u_car_finition_Life', 'u_car_finition_Lounge', 'u_car_finition_Luxe',
+                  'u_car_finition_Luxe Plus', 'u_car_finition_Mat Edition', 'u_car_finition_Missing', 'u_car_finition_Motion',
+                    'u_car_finition_N Line', 'u_car_finition_N Line Creative', 'u_car_finition_N Line Edition',
+                      'u_car_finition_N Line Executive', 'u_car_finition_Nagisa', 'u_car_finition_Pack', 'u_car_finition_Pack Business',
+                        'u_car_finition_Premium', 'u_car_finition_Premium Business', 'u_car_finition_Première Edition', 'u_car_finition_Prestige',
+  'u_car_finition_Prestige +', 'u_car_finition_SL 10 ans', 'u_car_finition_Silver Edition', 'u_car_finition_Silver Line',
+    'u_car_finition_Sport Edition', 'u_car_finition_Sportline', 'u_car_finition_Steel', 'u_car_finition_Style',
+      'u_car_finition_Techroad', 'u_car_finition_Tendance', 'u_car_finition_Trail', 'u_car_finition_Turbo Sport',
+        'u_car_finition_e-Active Business', 'vehicle_history_report_status_Missing', 'vehicle_history_report_status_broken',
+          'vehicle_history_report_status_hidden', 'vehicle_history_report_status_visible', 'spare_parts_availability_1',
+            'spare_parts_availability_10', 'spare_parts_availability_11', 'spare_parts_availability_12', 'spare_parts_availability_13',
+              'spare_parts_availability_15', 'spare_parts_availability_18', 'spare_parts_availability_19', 'spare_parts_availability_2',
+                'spare_parts_availability_20', 'spare_parts_availability_25', 'spare_parts_availability_3', 'spare_parts_availability_30',
+                  'spare_parts_availability_4', 'spare_parts_availability_5', 'spare_parts_availability_6', 'spare_parts_availability_7',
+                    'spare_parts_availability_8', 'spare_parts_availability_9', 'spare_parts_availability_Missing',
+                      'spare_parts_availability_non_disponible', 'spare_parts_availability_non_renseignee',
+                        'car_price_positioning_Missing', 'car_price_positioning_badge_key_0_5',
+                          'car_price_positioning_badge_key_1_5', 'car_price_positioning_badge_key_2_5',
+                            'car_price_positioning_badge_key_3_5', 'car_price_positioning_badge_key_4_5',
+                              'car_price_positioning_badge_key_5_5', 'car_price_positioning_badge_key_6_5']
+
+    
+    '''

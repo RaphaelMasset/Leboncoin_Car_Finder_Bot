@@ -1,0 +1,644 @@
+price,regdate,model,u_car_brand,fuel,mileage,is_import,gearbox,subject,url,vehicle_type,vehicule_color,horse_power_din,u_car_version,critair,old_price,vehicle_damage,u_car_finition,region_id
+34490,2025,Kona,HYUNDAI,6,10,True,2,Hyundai Kona II HYBRID 129 Executive,https://www.leboncoin.fr/ad/voitures/3059588203,4x4,blanc,93,Kona 1.6 GDi 129ch Hybrid Executive DCT-6,,,,,20
+31499,2025,Kona,HYUNDAI,6,6000,True,2,HYUNDAI Kona Hybrid 129 Creative,https://www.leboncoin.fr/ad/voitures/2998939326,4x4,noir,129,Kona 1.6 GDi 129ch Hybrid Creative DCT-6,1,37250,,,5
+22900,2024,Kona,HYUNDAI,1,2500,True,2,Hyundai Kona II 1.0 T-GDI 100 Creative,https://www.leboncoin.fr/ad/voitures/3029592491,4x4,gris,100,Kona 1.0 T-GDi 100ch Creative,1,26900,,,13
+26990,2025,Duster,DACIA,6,10,True,2,Dacia Duster 1.6 hybrid 140ch Journey,https://www.leboncoin.fr/ad/voitures/3066538740,4x4,blanc,94,Duster 1.6 hybrid 140ch Journey,1,,,,7
+54900,2025,Nx,LEXUS,6,7500,True,2,Lexus NX 350h Luxe 2WD MY25,https://www.leboncoin.fr/ad/voitures/3064717919,4x4,gris,190,NX 350h Luxe 2WD MY25,1,64500,,Luxe,12
+32873,2025,Tucson,HYUNDAI,6,20,True,2,Hyundai Tucson 1.6 T-GDI 160 HYBRID 48V DCT-7 CREATIVE,https://www.leboncoin.fr/ad/voitures/3063780850,4x4,autre,160,Tucson 1.6 T-GDI 215ch Hybrid Creative,,,,,2
+19990,2019,Tucson,HYUNDAI,1,56861,True,2,Hyundai Tucson III Phase 2 1.6 TGDI 16V 2WD DCT7 177 cv / Boîte automatique,https://www.leboncoin.fr/ad/voitures/2902707974,4x4,blanc,177,Tucson 1.6 T-GDI 177ch Creative DCT-7 Euro6d-Evap,,22990,,,23
+24140,2025,Duster,DACIA,1,8,False,1,DUSTER 2wd 130cv en STOCK chez nous avec remise 3 075e + GARANTIE DACIA 5 ANS offerte,https://www.leboncoin.fr/ad/voitures/2847426517,4x4,gris,130,,1,31650,,Journey,1
+43990,2025,Rav 4,TOYOTA,6,5000,True,2,Toyota RAV4 Hybride 2WD 218ch 30 Years HYBRID,https://www.leboncoin.fr/ad/voitures/3056450379,autre,gris,218,RAV4 2.5 Hybride 218ch 30 Years 2WD MY25,1,,,,11
+36790,2025,Tucson,HYUNDAI,6,9000,True,2,Hyundai Tucson IV 1.6 T-GDI 215 Hybrid BVA6 Creative 5p,https://www.leboncoin.fr/ad/voitures/3029715746,4x4,bleu,215,Tucson 1.6 T-GDI 215ch Hybrid Creative,,,,,16
+32990,2025,Corolla,TOYOTA,6,5,True,2,Toyota Corolla Touring Spt 2.0 196ch Design MY24 / O km,https://www.leboncoin.fr/ad/voitures/3025312066,break,,152,Corolla Touring Spt 2.0 196ch Design MY23,1,33490,,,22
+20499,2021,Tucson,HYUNDAI,6,44000,True,1,Hyundai Tucson III 1.6 T-GDi 150ch Hybrid 48v Intuitive iBVM6,https://www.leboncoin.fr/ad/voitures/3047325678,4x4,blanc,,Tucson 1.6 T-GDi 150ch Hybrid 48V Intuitive,,,,,2
+52990,2023,Nx,LEXUS,6,15526,True,2,Lexus NX 450h+ Executive 4WD,https://www.leboncoin.fr/ad/voitures/3001222593,4x4,noir,185,NX 450h+ Executive 4WD,1,,,,6
+23380,2025,Duster,DACIA,1,20,True,1,Dacia Duster TCE 130 4X2 EXPRESSION PK COLD -6%,https://www.leboncoin.fr/ad/voitures/3062053575,4x4,autre,,Duster 1.3 TCe 130ch FAP Expression 4x2,1,,,,22
+29990,2020,Nx,LEXUS,6,42500,True,2,"Lexus NX 300H 2WD PACK BUSINESS MY20 ""TVA RECUPERABLE""",https://www.leboncoin.fr/ad/voitures/3065314011,4x4,gris,155,NX 300h 2WD Pack Business MY20,1,,,,20
+45480,2025,Rav 4,TOYOTA,6,8500,True,2,Toyota RAV4 2.5 Hybride Rechargeable 306ch Design AWD-i MY25,https://www.leboncoin.fr/ad/voitures/3056444579,4x4,gris,185,RAV4 2.5 Hybride Rechargeable 306ch Design AWD-i MY25,1,,,Design,6
+37490,2025,Tucson,HYUNDAI,6,10,True,2,Hyundai Tucson 1.6 T-GDI 215ch Hybrid N Line Creative,https://www.leboncoin.fr/ad/voitures/3054231786,4x4,noir,160,Tucson 1.6 T-GDI 215ch Hybrid N Line Creative,1,,,,15
+25400,2023,Tucson,HYUNDAI,6,73000,True,2,Hyundai Tucson 1.6 HYBRIDE 230CV BUSINESS,https://www.leboncoin.fr/ad/voitures/3038838347,4x4,blanc,230,Tucson 1.6 T-GDi 230ch Hybrid Business BVA6,,,,,18
+28990,2024,Corolla,TOYOTA,6,16335,True,2,Toyota Corolla Touring Spt 1.8 140ch Design MY24,https://www.leboncoin.fr/ad/voitures/3012970012,break,blanc,98,Corolla Touring Spt 1.8 140ch Design MY24,1,,,,4
+31490,2025,Niro,KIA,6,5900,True,2,Kia Niro 1.6 GDi 129ch HEV Active DCT6,https://www.leboncoin.fr/ad/voitures/3028199734,break,noir,93,Niro 1.6 GDi 129ch HEV Active DCT6,1,35790,,,12
+46900,2023,Nx,LEXUS,6,43451,True,2,Lexus NX 450h+ Executive 4WD MY24,https://www.leboncoin.fr/ad/voitures/2956647046,4x4,gris,190,NX 450h+ Executive 4WD MY24,1,54800,,,12
+24990,2023,CX-30,MAZDA,1,52000,True,2,Mazda CX-30 2.0L e-SKYACTIV X M Hybrid 186 ch 4x2 BVA6 Homura,https://www.leboncoin.fr/ad/voitures/3035183052,4x4,bleu,186,CX-30 2.0 e-SKYACTIV-X M-Hybrid 186ch Homura BVA 2024,1,25490,,,21
+28490,2024,Kona,HYUNDAI,6,9041,True,2,Hyundai Kona 1.6 GDi 129ch Hybrid Intuitive DCT-6,https://www.leboncoin.fr/ad/voitures/2985270819,4x4,,93,Kona 1.6 GDi 129ch Hybrid Intuitive DCT-6,1,,,,15
+25999,2021,Tucson,HYUNDAI,6,28000,True,2,HYUNDAI TUCSON 1.6 T-GDI 265 HTRAC Plug-in BVA6 Creative,https://www.leboncoin.fr/ad/voitures/3014668017,4x4,gris,180,Tucson 1.6 T-GDi 230ch Hybrid Creative BVA6 HTRAC,,27499,,,12
+13990,2022,Kona,HYUNDAI,6,92011,True,1,HYUNDAI KONA 1.0 T-GDi 120 Hybrid 48V Business,https://www.leboncoin.fr/ad/voitures/3063426982,4x4,noir,,Kona 1.0 T-GDi 120ch Hybrid 48V Business,,,,,11
+41990,2024,Rav 4,TOYOTA,6,40000,True,2,Toyota RAV4 2.5 HYBRIDE RECHARGEABLE 306CH COLLECTION AWD-I MY24,https://www.leboncoin.fr/ad/voitures/3070414401,4x4,blanc,185,RAV4 2.5 Hybride Rechargeable 306ch Collection AWD-i MY24,1,,,,2
+53490,2024,Nx,LEXUS,6,9500,True,2,Lexus NX 350h Pack Business 2WD,https://www.leboncoin.fr/ad/voitures/2978620171,4x4,noir,185,NX 350h 2WD Pack Business,1,,,,6
+25990,2018,Nx,LEXUS,6,74985,True,2,Lexus NX 300h 4WD Luxe Euro6d-T,https://www.leboncoin.fr/ad/voitures/3067564378,4x4,gris,155,NX 300h 4WD Luxe Euro6d-T,1,,,,4
+16500,2016,Tucson,HYUNDAI,1,73200,False,2,Hyundai tucson/automatique/73200 km/essence/177ch,https://www.leboncoin.fr/ad/voitures/3072085234,4x4,blanc,177,,,,,,24
+32600,2025,Corolla,TOYOTA,6,10,True,2,Toyota Corolla 1.8 140ch Design MY25,https://www.leboncoin.fr/ad/voitures/3011389541,berline,gris,98,Corolla 1.8 140ch Design MY25,1,,,,6
+25980,2025,Duster,DACIA,1,20,True,1,Dacia Duster TCE 130 4X2 EXTREME COLD TECH-4%,https://www.leboncoin.fr/ad/voitures/3072594544,4x4,autre,,Duster 1.3 TCe 130ch FAP Extreme 4x2,1,,,,18
+30900,2024,Tucson,HYUNDAI,6,32333,True,2,Hyundai Tucson 1.6 T-GDi 230ch Hybrid N Line Edition BVA6,https://www.leboncoin.fr/ad/voitures/3059579193,4x4,gris,180,Tucson 1.6 T-GDi 230ch Hybrid N Line Edition BVA6,1,,,N Line Edition,21
+26500,2024,Corolla,TOYOTA,6,7983,True,2,Toyota Corolla 1.8 140ch GR Sport MY23,https://www.leboncoin.fr/ad/voitures/3047195909,berline,noir,98,Corolla 1.8 140ch GR Sport MY23,1,,,,9
+27500,2019,Nx,LEXUS,6,59500,True,2,Lexus NX 2.5 300 H 197H 155 HEV LUXE 4WD BVA,https://www.leboncoin.fr/ad/voitures/2980051819,4x4,marron,155,NX 300h 4WD Luxe MM19,,31990,good_overall_condition,,12
+28480,2024,Corolla,TOYOTA,6,41252,True,2,Toyota Corolla 2.0 196ch GR Sport MY23,https://www.leboncoin.fr/ad/voitures/3067041648,berline,gris,152,Corolla 2.0 196ch GR Sport MY23,1,,,,6
+21990,2022,Hr-v,HONDA,6,77000,True,2,Honda HR-V 1.5 i-MMD 131ch e:HEV Executive,https://www.leboncoin.fr/ad/voitures/3069198781,4x4,blanc,107,HR-V 1.5 i-MMD 131ch e:HEV Executive,1,,,,21
+32390,2023,Rav 4,TOYOTA,6,46380,True,2,Toyota RAV4 2.5 Hybride 2WD 218 ch,https://www.leboncoin.fr/ad/voitures/3050627287,4x4,gris,218,RAV4 2.5 Hybride 218ch Dynamic 2WD MY22,,33690,,,12
+24990,2020,Nx,LEXUS,6,113500,True,2,LEXUS NX 300h 2WD PACK - CAMERA / CUIR / CARPLAY,https://www.leboncoin.fr/ad/voitures/3069036897,4x4,noir,,NX 300h 2WD Pack MM19,,,,,12
+51250,2025,Rav 4,TOYOTA,6,1345,True,2,Toyota RAV4 2.5 Hybride Rechargeable 306ch Design AWD-i MY25,https://www.leboncoin.fr/ad/voitures/2965155205,4x4,bleu,185,RAV4 2.5 Hybride Rechargeable 306ch Design AWD-i MY25,1,,,,6
+32990,2022,Rav 4,TOYOTA,6,64206,True,2,Toyota RAV4 2.5 Hybride 218ch Dynamic 2WD MY22,https://www.leboncoin.fr/ad/voitures/3063172497,4x4,blanc,178,RAV4 2.5 Hybride 218ch Dynamic 2WD MY22,1,,,,4
+29499,2025,Niro,KIA,6,8000,True,2,Kia Niro 1.6 GDi 129ch HEV Active DCT6,https://www.leboncoin.fr/ad/voitures/3036923831,break,noir,93,Niro 1.6 GDi 129ch HEV Active DCT6,1,,,,8
+23500,2021,Tucson,HYUNDAI,6,36800,False,2,Hyundai Tucson IV,https://www.leboncoin.fr/ad/voitures/3072509244,4x4,bleu,150,Tucson 1.6 T-GDi 150ch Hybrid 48V Creative DCT7,1,,excellent_condition,Creative,21
+19480,2018,Nx,LEXUS,6,120000,False,2,LEXUS NX300H 2.5 155 Business 4WD BVA,https://www.leboncoin.fr/ad/voitures/3071503612,4x4,noir,155,,1,,,,1
+23900,2023,CX-30,MAZDA,6,35969,True,2,Mazda CX-30 2.0 e-SKYACTIV-G M-Hybrid 122ch Business Executive BVA 2022,https://www.leboncoin.fr/ad/voitures/3068591415,4x4,bleu,122,CX-30 2.0 e-SKYACTIV-G M-Hybrid 122ch Business Executive BVA 2022,,,,,14
+30990,2023,Corolla,TOYOTA,6,15000,True,2,Toyota Corolla Touring Spt 2.0 196ch Design MY23,https://www.leboncoin.fr/ad/voitures/3010909041,break,,152,Corolla Touring Spt 2.0 196ch Design MY23,1,,,,6
+33990,2025,Tucson,HYUNDAI,6,21,True,2,Hyundai TUCSON 1.6 T-GDI 215CH HYBRID CREATIVE,https://www.leboncoin.fr/ad/voitures/3068067889,4x4,blanc,160,Tucson 1.6 T-GDI 215ch Hybrid Creative,,,,,2
+25970,2022,Tucson,HYUNDAI,6,52165,True,2,HYUNDAI TUCSON 1.6 T-GDi Hybrid 230 BVA Business,https://www.leboncoin.fr/ad/voitures/3016240716,4x4,blanc,180,Tucson 1.6 T-GDi 230ch Hybrid Business BVA6,1,,,,22
+16990,2020,Corolla,TOYOTA,6,56500,False,2,"Toyota Corolla 2020 – 56500 km, Carnet complet, CarPlay",https://www.leboncoin.fr/ad/voitures/3072475531,berline,bleu,122,,1,,,,12
+29990,2025,Tucson,HYUNDAI,6,34958,True,2,HYUNDAI Tucson 1.6 T-GDI 215 Hybrid BVA6 Intuitive,https://www.leboncoin.fr/ad/voitures/3068856796,4x4,bleu,160,Tucson 1.6 T-GDI 215ch Hybrid Intuitive,1,,,,21
+32590,2024,Tucson,HYUNDAI,6,12,True,2,Hyundai Tucson 1.6 T-GDI 230 Hybrid BVA6 Business,https://www.leboncoin.fr/ad/voitures/3067847103,4x4,noir,180,Tucson 1.6 T-GDi 230ch Hybrid Business BVA6,,,,,19
+27990,2023,Corolla,TOYOTA,6,15000,True,2,TOYOTA COROLLA TOURING SPORTS HYBRIDE MY22 184h Design,https://www.leboncoin.fr/ad/voitures/3060406365,break,gris,152,Corolla Touring Spt 184h Design MY22,,,,,22
+26489,2024,Niro,KIA,6,27200,True,2,Kia Niro 1.6 GDi 16V 141 Hybrid DCT6 Boîte auto ACTIVE,https://www.leboncoin.fr/ad/voitures/3013335953,berline,noir,141,Niro 1.6 GDi 129ch HEV Active DCT6,,,,,22
+9990,2018,Kona,HYUNDAI,1,133000,True,1,HYUNDAI KONA 1.0 T-GDi 120 Initia,https://www.leboncoin.fr/ad/voitures/3036262328,4x4,gris,120,Kona 1.0 T-GDi 120ch FAP Initia,,,,,26
+44900,2025,Cr-v,HONDA,6,5000,True,2,HONDA CR-V e:HEV 2.0 i-MMD 2WD Exécutive Véhicule neuf non immatriculé,https://www.leboncoin.fr/ad/voitures/2922717207,4x4,bleu,148,,1,,,,1
+21000,2020,Cr-v,HONDA,6,115100,False,2,Honda CRV Hybride et Essence E10 2021,https://www.leboncoin.fr/ad/voitures/3072454607,4x4,bleu,184,Elegance_CR-V 2.0 i-MMD 184ch Elegance 2WD AT,1,,good_overall_condition,Elegance,21
+30999,2021,Rav 4,TOYOTA,6,60879,True,2,Toyota RAV4 HYBRIDE 222CH DYNAMIC AWD-I Camera,https://www.leboncoin.fr/ad/voitures/3067042570,4x4,gris,178,RAV4 Hybride 222ch Dynamic AWD-i,1,,,,10
+31490,2024,Tucson,HYUNDAI,6,23838,True,2,Hyundai Tucson 1.6 T-GDi 230ch Hybrid Créative BVA6,https://www.leboncoin.fr/ad/voitures/3055370069,4x4,blanc,180,Tucson 1.6 T-GDi 230ch Hybrid Business BVA6,1,32990,,Business,17
+24900,2025,Duster,DACIA,1,10,True,1,Dacia Duster 1.2 TCE MHEV 130CH JOURNEY CITY PACK,https://www.leboncoin.fr/ad/voitures/3032438353,4x4,gris,,Duster 1.2 mild hybrid 130ch Journey,1,,,,7
+26799,2025,Duster,DACIA,6,2667,True,1,Dacia Duster 1.2 TCe mild hybrid 130ch Journey,https://www.leboncoin.fr/ad/voitures/3064207397,4x4,autre,131,Duster 1.2 TCe mild hybrid 130ch Journey,,,,,8
+40430,2025,Rav 4,TOYOTA,6,20,True,2,Toyota RAV4 V 2.5 Hybride 218ch 30 Years 2WD,https://www.leboncoin.fr/ad/voitures/3059684062,4x4,gris,178,RAV4 2.5 Hybride 218ch 30 Years 2WD MY25,,,,,1
+27890,2024,Corolla,TOYOTA,6,18108,True,2,Toyota Corolla Touring Spt 1.8 140ch Design MY23,https://www.leboncoin.fr/ad/voitures/3043357106,break,gris,98,Corolla Touring Spt 1.8 140ch Design MY23,1,,,,12
+46990,2025,Rav 4,TOYOTA,6,8000,True,2,Toyota RAV4 2.5 Hybride Rechargeable 306ch Design AWD-i MY25,https://www.leboncoin.fr/ad/voitures/3043359218,4x4,gris,185,RAV4 2.5 Hybride Rechargeable 306ch Design AWD-i MY25,1,,,,20
+22990,2021,Tucson,HYUNDAI,6,23005,True,1,Hyundai Tucson 1.6 T-GDi 150ch Hybrid 48V Intuitive,https://www.leboncoin.fr/ad/voitures/3056444593,4x4,blanc,150,Tucson 1.6 T-GDi 150ch Hybrid 48V Intuitive,1,,,,22
+21399,2022,Kona,HYUNDAI,6,21224,True,2,Hyundai Kona HYBRID 141 Intuitive,https://www.leboncoin.fr/ad/voitures/3054757691,4x4,blanc,,Kona 1.6 GDi 141ch Hybrid Intuitive DCT-6,,,,,13
+27990,2023,Tucson,HYUNDAI,6,43450,False,2,Hyundai tucson iv 1.6 t-gdi 230 hybrid intuitive bva6 1 ere main avec seulement 43450 kms,https://www.leboncoin.fr/ad/voitures/3072412184,4x4,autre,180,Tucson 1.6 T-GDi 230ch Hybrid Creative BVA6,1,,excellent_condition,Creative,11
+27380,2019,Rav 4,TOYOTA,6,71938,True,2,Toyota RAV4 Hybride 218ch Dynamic 2WD,https://www.leboncoin.fr/ad/voitures/3063712652,4x4,blanc,178,RAV4 Hybride 218ch Dynamic 2WD,1,,,,11
+33990,2023,Rav 4,TOYOTA,6,28271,True,2,TOYOTA RAV4 Hybride 218 ch 2WD Dynamic,https://www.leboncoin.fr/ad/voitures/3068585546,4x4,blanc,218,RAV4 2.5 Hybride 218ch Dynamic 2WD MY24,1,,,,16
+39990,2025,Tucson,HYUNDAI,6,8900,True,2,Hyundai Tucson 1.6 T-GDI 215ch Hybrid N Line Creative,https://www.leboncoin.fr/ad/voitures/3055920564,4x4,rouge,160,Tucson 1.6 T-GDI 215ch Hybrid N Line Creative,1,,,N Line Creative,17
+32499,2025,Corolla,TOYOTA,6,2350,True,2,Toyota Corolla Touring Spt 2.0 196ch Design MY23,https://www.leboncoin.fr/ad/voitures/3013471849,break,blanc,152,Corolla Touring Spt 2.0 196ch Design MY23,1,,,,15
+25290,2024,Corolla,TOYOTA,6,16076,True,2,Toyota Corolla 1.8 140ch Design MY24,https://www.leboncoin.fr/ad/voitures/3050731542,berline,blanc,98,Corolla 1.8 140ch Design MY24,1,,,,21
+29900,2024,CX-30,MAZDA,1,8000,True,2,MAZDA CX-30 2.0L e-SKYACTIV X M Hybrid 186 ch 4x2 BVA6 Centre-Line,https://www.leboncoin.fr/ad/voitures/3072579841,4x4,beige,186,CX-30 2.0 e-SKYACTIV-X M-Hybrid 186ch Centre-Line BVA 2025,1,,,,22
+37900,2025,Tucson,HYUNDAI,6,6500,True,2,Hyundai Tucson IV 1.6 T-GDI 215 Hybrid BVA6 N Line Creative 5p,https://www.leboncoin.fr/ad/voitures/3051276193,4x4,rouge,215,Tucson 1.6 T-GDI 215ch Hybrid N Line Creative,,38490,,,16
+23990,2022,Corolla,TOYOTA,6,64230,True,2,Toyota Corolla Hybride 184h Collection,https://www.leboncoin.fr/ad/voitures/3047747701,autre,rouge,184,Corolla 184h Collection MY22,1,,,,18
+23480,2025,Duster,DACIA,1,10,True,1,Dacia Duster TCe 130 4x2 Expression,https://www.leboncoin.fr/ad/voitures/3047145479,4x4,blanc,129,Duster 1.2 TCe mild hybrid 130ch Expression,1,,,,12
+33990,2025,Tucson,HYUNDAI,6,10,True,2,Hyundai TUCSON 1.6 T-GDI 215CH HYBRID CREATIVE,https://www.leboncoin.fr/ad/voitures/3051968261,4x4,blanc,160,Tucson 1.6 T-GDI 215ch Hybrid Creative,,,,,16
+48500,2025,Rav 4,TOYOTA,6,8000,True,2,Toyota RAV4 2.5 Hybride Rechargeable 306ch Design Business AWD-i MY24,https://www.leboncoin.fr/ad/voitures/2965725289,4x4,gris,185,RAV4 2.5 Hybride Rechargeable 306ch Design Business AWD-i MY24,1,,,,21
+33490,2025,Tucson,HYUNDAI,6,10,True,2,Hyundai Tucson 1.6 t-gdi 215 hybrid bva6 CREATIVE,https://www.leboncoin.fr/ad/voitures/3064005760,4x4,gris,160,Tucson 1.6 T-GDI 215ch Hybrid Creative,1,,,,2
+33990,2025,Tucson,HYUNDAI,6,10,True,2,Hyundai Tucson Nouveau 1.6 T-GDI 215 Hybrid BVA6 Creative,https://www.leboncoin.fr/ad/voitures/3067056225,4x4,gris,160,Tucson 1.6 T-GDI 215ch Hybrid Creative,,,,,2
+26400,2025,Duster,DACIA,6,10,True,2,Dacia DUSTER 1.6 HYBRID 140CH EXPRESSION 4X2,https://www.leboncoin.fr/ad/voitures/2980888539,4x4,blanc,94,Duster 1.6 hybrid 140ch Expression,,,,,2
+30980,2025,Corolla,TOYOTA,6,10,True,2,Toyota Corolla SPORT Touring 1.8 HYBRID 140CH,https://www.leboncoin.fr/ad/voitures/3063119400,break,gris,,Corolla Touring Spt 1.8 140ch GR Sport MY25,1,,,,20
+30700,2025,Kona,HYUNDAI,6,1117,True,2,Hyundai Kona 1.6 GDi 129ch Hybrid Creative DCT-6,https://www.leboncoin.fr/ad/voitures/3049649546,4x4,bleu,93,Kona 1.6 GDi 129ch Hybrid Creative DCT-6,1,,,,5
+27200,2025,Duster,DACIA,6,5000,True,2,Dacia Duster Journey HYBRID 140 4x2,https://www.leboncoin.fr/ad/voitures/3058466006,4x4,vert,,Duster 1.6 hybrid 140ch Journey,,,,,12
+34490,2025,Tucson,HYUNDAI,6,10144,True,2,Hyundai Tucson IV 1.6 T-GDI 215 Hybrid BVA6 Creative 5p,https://www.leboncoin.fr/ad/voitures/3036941747,4x4,blanc,215,Tucson 1.6 T-GDI 215ch Hybrid Creative,,,,,2
+30499,2025,Niro,KIA,6,6000,True,2,Kia Niro 1.6 GDi 129ch HEV Active DCT6,https://www.leboncoin.fr/ad/voitures/3032445610,break,gris,93,Niro 1.6 GDi 129ch HEV Active DCT6,1,,,,8
+34990,2025,CX-30,MAZDA,6,6000,True,2,Mazda CX-30 2.0 e-SKYACTIV-X M-Hybrid 186ch Homura BVA 2022,https://www.leboncoin.fr/ad/voitures/2964590127,4x4,blanc,186,CX-30 2.0 e-SKYACTIV-X M-Hybrid 186ch Homura BVA 2022,1,,,,6
+48990,2025,Rav 4,TOYOTA,6,7856,True,2,Toyota RAV4 2.5 Hybride Rechargeable 306ch Design Business AWD-i MY25,https://www.leboncoin.fr/ad/voitures/3061274767,4x4,noir,185,RAV4 2.5 Hybride Rechargeable 306ch Design Business AWD-i MY25,1,,,,6
+27490,2021,Rav 4,TOYOTA,6,79379,True,2,TOYOTA RAV4 Hybride Pro 218 ch 2WD Dynamic Business,https://www.leboncoin.fr/ad/voitures/3052797806,4x4,gris,218,RAV4 Hybride 218ch Dynamic 2WD MY20,1,,,,7
+34490,2025,Corolla,TOYOTA,6,7900,True,2,Toyota Corolla Hybride 2.0L 178 GR Sport,https://www.leboncoin.fr/ad/voitures/3054238522,autre,blanc,178,Corolla 2.0 178ch GR Sport MY25,1,,,,15
+36999,2025,Tucson,HYUNDAI,6,3464,True,2,Hyundai Tucson 1.6 T-GDI 253ch PHEV Intuitive,https://www.leboncoin.fr/ad/voitures/3025849020,4x4,,160,Tucson 1.6 T-GDI 253ch PHEV Intuitive,1,,,,16
+37490,2025,Tucson,HYUNDAI,6,10,True,2,Hyundai Tucson 1.6 T-GDI 215ch Hybrid N Line Creative,https://www.leboncoin.fr/ad/voitures/3061274097,4x4,noir,160,Tucson 1.6 T-GDI 215ch Hybrid N Line Creative,1,,,,15
+26480,2024,Kona,HYUNDAI,6,22500,True,2,HYUNDAI KONA HYBRID 141 Creative Garantie constructeur Sieges et volant chauffant CarPlay Caméra de recul,https://www.leboncoin.fr/ad/voitures/3064056258,4x4,gris,105,Kona 1.6 GDi 141ch Hybrid Creative DCT-6,,,,,13
+35900,2025,Tucson,HYUNDAI,6,7000,True,2,Hyundai Tucson 1.6 T-GDI 215ch Hybrid N Line Creative,https://www.leboncoin.fr/ad/voitures/3054759635,4x4,noir,160,Tucson 1.6 T-GDI 215ch Hybrid N Line Creative,1,,,,18
+29690,2025,Corolla,TOYOTA,6,10,True,2,Toyota Corolla 1.8 140ch Design MY25,https://www.leboncoin.fr/ad/voitures/3042824929,berline,gris,98,Corolla 1.8 140ch Design MY25,1,36800,,,7
+20990,2024,Duster,DACIA,1,26000,True,1,Dacia Duster ECO-G 100 Journey,https://www.leboncoin.fr/ad/voitures/3072640193,4x4,blanc,,Duster 1.0 ECO-G 100ch Journey,1,,,,11
+24290,2025,Duster,DACIA,6,10,True,1,Dacia Duster 1.2 TCe mild hybrid 130ch Expression 4x2,https://www.leboncoin.fr/ad/voitures/3000606324,4x4,gris,131,Duster 1.2 TCe mild hybrid 130ch Expression,1,,,,16
+28900,2025,Kona,HYUNDAI,6,6890,True,2,Hyundai Kona 1.6 GDi 141ch Hybrid Intuitive DCT-6,https://www.leboncoin.fr/ad/voitures/3054233615,4x4,,105,Kona 1.6 GDi 141ch Hybrid Intuitive DCT-6,1,,,,12
+33600,2025,Tucson,HYUNDAI,6,6000,True,2,Hyundai Tucson 1.6 T-GDI 215 Hybrid BVA6 Intuitive,https://www.leboncoin.fr/ad/voitures/3031323363,4x4,vert,160,Tucson 1.6 T-GDI 215ch Hybrid Intuitive,1,,,,22
+25990,2020,Rav 4,TOYOTA,6,100086,True,2,Toyota RAV4 HYBRIDE MY20 218 ch 2WD Dynamic,https://www.leboncoin.fr/ad/voitures/3052000408,4x4,gris,,RAV4 Hybride 218ch Dynamic 2WD MY20,,,,,19
+29490,2022,Tucson,HYUNDAI,6,21550,True,2,Hyundai Tucson 1.6 T-GDi 265ch PHEV Creative BVA6 HTRAC,https://www.leboncoin.fr/ad/voitures/3019443344,4x4,bleu,180,Tucson 1.6 T-GDi 265ch PHEV Creative BVA6 HTRAC,1,29990,,Creative,12
+30990,2024,Corolla,TOYOTA,6,10000,True,2,Toyota Corolla 1.8 140ch Design MY24,https://www.leboncoin.fr/ad/voitures/2919804371,berline,gris,98,Corolla 1.8 140ch Design MY24,1,37550,,,2
+30890,2025,Corolla,TOYOTA,6,875,True,2,Toyota Corolla 1.8 140ch Design MY25,https://www.leboncoin.fr/ad/voitures/3032446674,berline,gris,98,Corolla 1.8 140ch Design MY25,1,,,,4
+39990,2024,Rav 4,TOYOTA,6,31188,True,2,Toyota RAV4 2.5 Hybride 218ch Lounge 2WD MY24,https://www.leboncoin.fr/ad/voitures/3014890588,4x4,bleu,178,RAV4 2.5 Hybride 218ch Lounge 2WD MY24,1,50900,,,18
+20990,2022,Corolla,TOYOTA,6,37999,True,2,TOYOTA COROLLA HYBRIDE MY22 122h Design,https://www.leboncoin.fr/ad/voitures/2955688320,berline,autre,98,Corolla 122h Design MY22,,24990,,,12
+20500,2025,Duster,DACIA,1,10,False,2,DACIA DUSTER EXTREME Neuf Export Algérie,https://www.leboncoin.fr/ad/voitures/3066693890,,,,,,,,,12
+21970,2021,CX-30,MAZDA,1,81234,True,2,Mazda CX-30 2021 2.0L E-SKYACTIV X M HYBRID 186 CH 4X2 BVA6 Exclusive,https://www.leboncoin.fr/ad/voitures/3063985272,4x4,blanc,186,CX-30 2.0 e-SKYACTIV-X M-Hybrid 186ch Exclusive BVA 2021,1,,,,13
+35000,2025,CX-30,MAZDA,6,10,True,2,Mazda CX-30 2.0 e-SKYACTIV-X M-Hybrid 186ch Nagisa BVA 2025 Euro6e,https://www.leboncoin.fr/ad/voitures/3051253950,4x4,gris,186,CX-30 2.0 e-SKYACTIV-X M-Hybrid 186ch Nagisa BVA 2025 Euro6e,1,,,,5
+16990,2019,Corolla,TOYOTA,6,60000,True,2,Toyota Corolla 1.8 VVT-i 99 cv Boîte auto,https://www.leboncoin.fr/ad/voitures/3049530400,berline,blanc,98,Corolla 122h Dynamic Business MY20,,,,,12
+33990,2025,Tucson,HYUNDAI,6,10,True,2,Hyundai Tucson 1.6 T-GDI 215ch Hybrid Creative,https://www.leboncoin.fr/ad/voitures/3072584148,4x4,,160,Tucson 1.6 T-GDI 215ch Hybrid Creative,1,,,Creative,7
+37590,2025,Tucson,HYUNDAI,6,4000,True,2,Hyundai Tucson 1.6 T-GDI 215ch Hybrid N Line Creative,https://www.leboncoin.fr/ad/voitures/3052808446,4x4,blanc,160,Tucson 1.6 T-GDI 215ch Hybrid N Line Creative,1,,,,21
+27999,2022,Tucson,HYUNDAI,6,44366,True,2,Hyundai Tucson 1.6 T-GDi 230ch Hybrid Creative BVA6,https://www.leboncoin.fr/ad/voitures/3070414327,4x4,noir,180,Tucson 1.6 T-GDi 230ch Hybrid Creative BVA6,1,,,,17
+21490,2022,Corolla,TOYOTA,6,27350,True,2,Toyota Corolla 122h Active MY21,https://www.leboncoin.fr/ad/voitures/3028962914,berline,bleu,98,Corolla 122h Active MY21,1,,,,12
+24780,2025,Duster,DACIA,1,3310,True,1,DACIA Duster Mild Hybrid 130 Journey,https://www.leboncoin.fr/ad/voitures/3057105629,4x4,beige,129,Duster 1.2 mild hybrid 130ch Journey,1,,,,12
+39490,2025,Tucson,HYUNDAI,6,9050,True,2,Hyundai Tucson 1.6 T-GDI 253ch PHEV N Line Creative,https://www.leboncoin.fr/ad/voitures/2958430929,4x4,gris,160,Tucson 1.6 T-GDI 253ch PHEV N Line Creative,1,,,,15
+16490,2020,Niro,KIA,6,53000,True,2,Kia Niro HYBRID NON RECHARGEABLE / ACTIVE/ CAMERA/ CAR PLAY/ ATTELAGE...,https://www.leboncoin.fr/ad/voitures/3072269534,4x4,gris,141,e-Niro Active 204ch,1,,excellent_condition,,21
+20990,2025,Duster,DACIA,1,100,True,2,Dacia Duster *NEUF* 1.3 TCE 150 EXTREME PACK TECHNO *20990 HT*EXPORT*ALGERIE*NEUF*1,https://www.leboncoin.fr/ad/voitures/3072363032,4x4,gris,130,Duster 1.6 hybrid 140ch Extreme+,1,,,,8
+23990,2025,Duster,DACIA,1,4253,True,1,Dacia Duster ECO-G 100 Extreme,https://www.leboncoin.fr/ad/voitures/3064096987,4x4,vert,,Duster 1.0 ECO-G 100ch Extreme,1,,,,19
+25990,2022,Tucson,HYUNDAI,6,54415,True,2,Hyundai Tucson IV 1.6 HYBRID 230 BUSINESS,https://www.leboncoin.fr/ad/voitures/3055363676,4x4,blanc,180,Tucson 1.6 T-GDi 230ch Hybrid Business BVA6,,,,,6
+29490,2025,Corolla,TOYOTA,6,9588,True,2,Toyota Corolla Touring Spt 1.8 140ch Design MY23,https://www.leboncoin.fr/ad/voitures/3033461586,break,,98,Corolla Touring Spt 1.8 140ch Design MY23,1,,,,12
+34999,2024,Tucson,HYUNDAI,6,10875,True,2,Hyundai Tucson 1.6 T-GDi 265ch PHEV Creative BVA6 HTRAC,https://www.leboncoin.fr/ad/voitures/2985273496,4x4,blanc,180,Tucson 1.6 T-GDi 265ch PHEV Creative BVA6 HTRAC,1,38999,,,10
+37990,2024,Tucson,HYUNDAI,6,3000,True,2,Hyundai Tucson 1.6 T-GDI 215ch Hybrid Creative,https://www.leboncoin.fr/ad/voitures/3056444710,4x4,,160,Tucson 1.6 T-GDI 215ch Hybrid Creative,1,,,,6
+40490,2025,Tucson,HYUNDAI,6,8500,True,2,Hyundai Tucson 1.6 T-GDI 215ch Hybrid N Line Executive,https://www.leboncoin.fr/ad/voitures/3063172612,4x4,noir,160,Tucson 1.6 T-GDI 215ch Hybrid N Line Executive,1,41990,,N Line Executive,17
+21990,2023,Tucson,HYUNDAI,6,92331,True,2,HYUNDAI TUCSON 1.6 T-GDI 230 Hybrid BVA6 Business,https://www.leboncoin.fr/ad/voitures/3024974547,4x4,gris,180,Tucson 1.6 T-GDi 230ch Hybrid Business BVA6,,23490,,,11
+32990,2025,Tucson,HYUNDAI,6,10,True,2,HYUNDAI TUCSON 1.6 T-GDi Hybrid 215 INTUITIVE-JA 18-VOLANT ET SIEGES CHAUFFANTS-REGULATEUR INTELLIGENT -,https://www.leboncoin.fr/ad/voitures/3072189591,4x4,argent,160,Tucson 1.6 T-GDI 215ch Hybrid Intuitive,1,,,,18
+46990,2025,Rav 4,TOYOTA,6,8000,True,2,Toyota RAV4 2.5 Hybride Rechargeable 306ch Design AWD-i MY25,https://www.leboncoin.fr/ad/voitures/3046651843,4x4,noir,185,RAV4 2.5 Hybride Rechargeable 306ch Design AWD-i MY25,1,,,,4
+33990,2025,Niro,KIA,6,150,True,2,KIA Niro 1.6 GDi 171 ch PHEV DCT6 Active,https://www.leboncoin.fr/ad/voitures/3022263711,4x4,noir,171,Niro 1.6 GDi 171ch PHEV Active DCT6,1,42640,,,21
+38490,2025,Tucson,HYUNDAI,6,8000,True,2,Hyundai Tucson 1.6 T-GDI 215ch Hybrid Creative,https://www.leboncoin.fr/ad/voitures/3050728629,4x4,argent,160,Tucson 1.6 T-GDI 215ch Hybrid Creative,1,43100,,,8
+51690,2025,Rav 4,TOYOTA,6,8000,True,2,Toyota RAV4 2.5 Hybride Rechargeable 306ch Collection AWD-i MY25,https://www.leboncoin.fr/ad/voitures/3072582717,4x4,noir,185,RAV4 2.5 Hybride Rechargeable 306ch Collection AWD-i MY25,1,,,Collection,18
+20900,2020,Corolla,TOYOTA,6,41950,True,2,Toyota Corolla Touring Spt 122h Dynamic,https://www.leboncoin.fr/ad/voitures/3069198048,break,bleu,98,Corolla Touring Spt 122h Dynamic,1,10000000,,,6
+25890,2025,Duster,DACIA,6,10,True,2,Dacia Duster Hybrid 140 Expression,https://www.leboncoin.fr/ad/voitures/3043807605,4x4,blanc,91,Duster 1.6 hybrid 140ch Expression,,,,,12
+52490,2024,Nx,LEXUS,6,25500,True,2,Lexus NX 450h+ Executive 4WD MY24,https://www.leboncoin.fr/ad/voitures/2995113689,4x4,noir,185,NX 450h+ Executive 4WD MY24,1,59490,,,21
+31300,2025,CX-30,MAZDA,1,100,True,1,MAZDA CX-30 2.0L e-SKYACTIV X M Hybrid 186 ch 4x2 BVM6 Homura,https://www.leboncoin.fr/ad/voitures/3072312545,4x4,rouge,186,CX-30 2.0 e-SKYACTIV-X M-Hybrid 186ch Homura 2025,1,,,,22
+21480,2021,Corolla,TOYOTA,6,97539,True,2,Toyota corolla touring sports HYBRIDE MY21 184h Collection,https://www.leboncoin.fr/ad/voitures/3072290480,break,blanc,184,Corolla 184h Collection MY21,,,,,12
+17799,2021,Kona,HYUNDAI,6,21008,True,1,Hyundai Kona 1.0 T-GDi 120ch Hybrid 48V Intuitive,https://www.leboncoin.fr/ad/voitures/3045966055,4x4,blanc,120,Kona 1.0 T-GDi 120ch Hybrid 48V Intuitive,,,,,20
+22499,2024,Kona,HYUNDAI,1,6000,True,2,HYUNDAI Kona 1.0 T-GDi 100 Creative,https://www.leboncoin.fr/ad/voitures/2905063359,4x4,noir,100,Kona 1.0 T-GDi 100ch Creative,1,30500,,,5
+29663,2022,Tucson,HYUNDAI,8,22990,True,2,Hyundai Tucson 1.6 T-GDI 265 HTRAC Plug-in BVA6 Creative,https://www.leboncoin.fr/ad/voitures/2895382052,4x4,blanc,,Tucson 1.6 T-GDi 265ch PHEV Creative BVA6 HTRAC,,36900,,,13
+27998,2024,Kona,HYUNDAI,6,12,True,2,Hyundai Kona Hybrid 129 Intuitive,https://www.leboncoin.fr/ad/voitures/3072154483,4x4,orange,93,Kona 1.6 GDi 129ch Hybrid Intuitive DCT-6,,,,,22
+24990,2019,Rav 4,TOYOTA,6,60000,True,2,Toyota RAV4 2.5 VVTi 197 Hybrid 155cv E-CVT 2WD Dynamic+ *60.000km*Véhicule sous Garantie Constru...,https://www.leboncoin.fr/ad/voitures/3005517991,4x4,blanc,197,RAV4 197 Hybride Dynamic Edition 2WD CVT,1,,excellent_condition,,3
+31000,2024,Tucson,HYUNDAI,6,21677,False,2,HYUNDAI Tucson 2024,https://www.leboncoin.fr/ad/voitures/3039559366,4x4,noir,180,Tucson 1.6 T-GDi 230ch Hybrid Executive BVA6,0,,undamaged,Executive,11
+19500,2016,Nx,LEXUS,6,139405,False,2,Lexus NX300H 2WD 197 ch,https://www.leboncoin.fr/ad/voitures/3039647710,4x4,autre,197,,1,,,,6
+19490,2021,Corolla,TOYOTA,6,23500,False,2,TOYOTA COROLLA HYBRIDE MY21 122h Dynamic Business,https://www.leboncoin.fr/ad/voitures/3008095937,berline,argent,122,"Corolla 122h Dynamic Business + Programme ""Beyond Zero Academy"" MY21",1,,excellent_condition,Dynamic Business,2
+29990,2024,Hr-v,HONDA,6,8057,False,2,HONDA HR-V 1.5 i-MMD 131ch e:HEV Advance à partir de 484 / mois sans apport,https://www.leboncoin.fr/ad/voitures/3000907015,4x4,vert,131,HR-V 1.5 i-MMD 131ch e:HEV Advance,,,,Advance,15
+16900,2019,Corolla,TOYOTA,6,90000,False,2,Toyota Corolla hybride 122ch 2019 hybride design,https://www.leboncoin.fr/ad/voitures/3041547798,berline,bleu,122,Design_Corolla 122h Design,1,,good_overall_condition,Design,13
+27000,2023,Tucson,HYUNDAI,6,37500,False,2,Voiture Hundaye Tucson,https://www.leboncoin.fr/ad/voitures/3041967457,4x4,blanc,180,Tucson 1.6 T-GDi 230ch Hybrid Creative BVA6,,,,Creative,20
+32490,2025,CX-30,MAZDA,6,6000,True,2,Mazda CX-30 2.0 e-SKYACTIV-X M-Hybrid 186ch Centre-Line BVA 2025,https://www.leboncoin.fr/ad/voitures/3013947461,4x4,,186,CX-30 2.0 e-SKYACTIV-X M-Hybrid 186ch Centre-Line BVA 2025,1,33390,,,4
+28000,2022,Tucson,HYUNDAI,6,28500,False,2,Voiture Hyundai Tucson à vendre,https://www.leboncoin.fr/ad/voitures/3043081913,4x4,rouge,180,Tucson 1.6 T-GDi 265ch PHEV N Line Executive BVA6 HTRAC,0,,excellent_condition,N Line Executive,15
+6200,2016,Duster,DACIA,1,111700,False,1,Dacia Duster Prestige,https://www.leboncoin.fr/ad/voitures/3043054346,4x4,blanc,125,,,,,,7
+17500,2019,Corolla,TOYOTA,6,75000,False,2,Toyota Corolla collection 2.0 180cv,https://www.leboncoin.fr/ad/voitures/3043198618,berline,bleu,184,Corolla 180h Collection MY20,,,excellent_condition,Collection,12
+21000,2023,Corolla,TOYOTA,6,40200,False,2,Toyota Corolla 1.8 140ch Team D MY23,https://www.leboncoin.fr/ad/voitures/3043320909,berline,marron,140,,,,,,12
+30000,2023,Rav 4,TOYOTA,6,10000,False,2,Toyota RAV4 hybrid retour vol,https://www.leboncoin.fr/ad/voitures/3043435798,4x4,noir,218,,,,damaged,,7
+18200,2020,Kona,HYUNDAI,6,38000,False,2,Hyundai kona 12/2020,https://www.leboncoin.fr/ad/voitures/3006602326,4x4,noir,141,,1,,excellent_condition,,21
+24980,2024,Duster,DACIA,1,20,True,1,Dacia Duster TCE 130 4X2 JOURNEY-4%,https://www.leboncoin.fr/ad/voitures/3045023705,4x4,vert,,Duster 1.3 TCe 130ch FAP  Journey 4x2,1,,,,18
+14500,2019,Niro,KIA,8,119000,False,2,Kia Niro plug in,https://www.leboncoin.fr/ad/voitures/3045002124,break,blanc,161,Design_Niro 1.6 GDi 105ch ISG + Plug-In 60.5ch Design DCT6,1,,undamaged,Design,12
+29500,2025,Tucson,HYUNDAI,6,16500,False,1,Hyundai Tucson,https://www.leboncoin.fr/ad/voitures/3045015031,break,noir,120,,,,excellent_condition,Initia,24
+9900,2018,Duster,DACIA,1,114000,False,1,Duster Dacia 1.2 Tce 125 Ch,https://www.leboncoin.fr/ad/voitures/2973993669,4x4,autre,125,,,,,,12
+26000,2023,Tucson,HYUNDAI,6,23000,False,2,Hundai tucson,https://www.leboncoin.fr/ad/voitures/3041235564,4x4,bleu,150,Tucson 1.6 T-GDi 150ch Hybrid 48V Executive DCT7,,,minor_repairs_needed,Executive,24
+24500,2022,Tucson,HYUNDAI,6,77153,False,2,Hyundai Tucson 1.6 T-GDI 230CV Hybrid business,https://www.leboncoin.fr/ad/voitures/3045501204,4x4,gris,180,Tucson 1.6 T-GDi 230ch Hybrid Business BVA6,,,good_overall_condition,Business,16
+27880,2024,Corolla,TOYOTA,6,11654,True,2,Toyota Corolla Hybride 140ch Design,https://www.leboncoin.fr/ad/voitures/3046142436,berline,bleu,140,Corolla 1.8 140ch Design MY24,,,,,16
+18900,2023,Tucson,HYUNDAI,6,7040,True,2,Hyundai Tucson 1.6 CRDI HYBRIDE 48V 136 CH ACCIDENTEE,https://www.leboncoin.fr/ad/voitures/2947391790,berline,noir,136,Tucson 1.6 CRDI 136ch Hybrid 48V Executive DCT7,,19900,,,12
+21500,2020,Tucson,HYUNDAI,6,68000,False,2,Hyundai Tucson Executive 1.7 crdi 136,https://www.leboncoin.fr/ad/voitures/3046051844,4x4,beige,136,Executive_Tucson 1.6 CRDI 136ch Hybrid 48V Executive DCT7,,,good_overall_condition,Executive,6
+25000,2021,Tucson,HYUNDAI,1,26000,False,2,Hyundai Tucson 4,https://www.leboncoin.fr/ad/voitures/3046220486,4x4,gris,150,Tucson 1.6 T-GDi 150ch Hybrid 48V Executive DCT7,1,,excellent_condition,Executive,21
+24990,2025,Duster,DACIA,1,10,True,1,Dacia Duster TCe 130 4x2 Journey,https://www.leboncoin.fr/ad/voitures/3016929638,4x4,blanc,,Duster 1.2 TCe mild hybrid 130ch Journey,1,,,,4
+22000,2024,Duster,DACIA,1,7500,False,1,Dacia Duster |||,https://www.leboncoin.fr/ad/voitures/3045566892,4x4,vert,130,Duster 1.3 TCe 130ch FAP  Journey 4x2,1,,excellent_condition,Journey,20
+30990,2022,Rav 4,TOYOTA,6,47491,True,2,Toyota RAV4 2.5 Hybride 218ch Dynamic 2WD MY23,https://www.leboncoin.fr/ad/voitures/3047195858,4x4,rouge,178,RAV4 2.5 Hybride 218ch Dynamic 2WD MY23,1,,,,21
+20900,2025,Duster,DACIA,1,1,False,1,"Duster Extrême : full options, prix mini",https://www.leboncoin.fr/ad/voitures/3047118281,4x4,gris,150,,,,excellent_condition,Extreme,12
+18000,2017,Rav 4,TOYOTA,6,116000,False,2,Toyota RAV4 11/2017,https://www.leboncoin.fr/ad/voitures/3047148671,4x4,gris,197,Dynamic Edition_RAV4 197 Hybride Dynamic Edition 2WD CVT,1,,good_overall_condition,Dynamic Edition,12
+29990,2025,Niro,KIA,6,4000,True,2,Kia Niro 1.6 GDi 129 ch HEV DCT6 Active,https://www.leboncoin.fr/ad/voitures/2986838035,4x4,gris,93,Niro 1.6 GDi 129ch HEV Active DCT6,,35460,,,2
+17500,2022,Duster,DACIA,1,33396,False,2,Duster 1.3 TCE 150,https://www.leboncoin.fr/ad/voitures/3047188117,4x4,bleu,150,Duster 1.3 TCe 150ch FAP Confort 4x2 EDC,,,excellent_condition,Confort,17
+31047,2025,Tucson,HYUNDAI,6,10,True,2,Hyundai Tucson 1.6 T-GDI HEV 215 Select FullLED,https://www.leboncoin.fr/ad/voitures/2985819116,4x4,rouge,158,Tucson 1.6 T-GDI 253ch PHEV Initia,,,,,12
+19900,2019,Tucson,HYUNDAI,6,77063,True,2,Hyundai Tucson 1.6 CRDI 136 DCT-7 HYBRID 48V CREATIVE,https://www.leboncoin.fr/ad/voitures/3017736978,berline,marron,,Tucson 1.6 CRDI 136ch hybrid 48V Creative DCT-7 Euro6d-Evap,,,,,20
+19000,2022,CX-30,MAZDA,1,101000,False,1,Mazda cx30,https://www.leboncoin.fr/ad/voitures/3047275436,4x4,blanc,186,CX-30 2.0 e-SKYACTIV-X M-Hybrid 186ch Homura 2022,1,,excellent_condition,Homura,2
+29998,2025,Niro,KIA,6,6000,True,2,Kia Niro 1.6 GDi 129 ch HEV DCT6 Active,https://www.leboncoin.fr/ad/voitures/3047636963,4x4,blanc,129,Niro 1.6 GDi 129ch HEV Active DCT6,,35090,,,2
+25000,2019,Nx,LEXUS,6,88000,False,2,Lexus nx300h sport édition,https://www.leboncoin.fr/ad/voitures/3047562397,4x4,gris,197,Sport Edition_NX 300h 4WD Sport Edition Euro6d-T,,,excellent_condition,Sport Edition,17
+31200,2023,Tucson,HYUNDAI,6,22700,False,2,Vends HYUNDAI Tucson EXECUTIVE 1.6 T-GDI 230,https://www.leboncoin.fr/ad/voitures/3047696305,4x4,gris,180,,,,excellent_condition,,25
+18990,2022,Kona,HYUNDAI,6,60490,True,2,Hyundai Kona 1.6 GDi 141ch Hybrid Creative DCT-6,https://www.leboncoin.fr/ad/voitures/3048350914,4x4,rouge,105,Kona 1.6 GDi 141ch Hybrid Creative DCT-6,1,,,,19
+26980,2023,Rav 4,TOYOTA,6,95000,True,2,TOYOTA RAV4 HYBRIDE MY24 218 ch 2WD ENTRETIEN TOYOTA/GARANTIE 12 MOIS,https://www.leboncoin.fr/ad/voitures/3069183469,4x4,noir,178,RAV4 2.5 Hybride 218ch Dynamic 2WD MY24,,,,,12
+25790,2022,Rav 4,TOYOTA,6,90000,False,2,TOYOTA RAV4 2.5 VVT-iE 16V 218 Hybrid Boîte auto 218H 2022 / PREMIERE MAIN / DYNAMIC,https://www.leboncoin.fr/ad/voitures/3049175328,4x4,blanc,218,RAV4 2.5 Hybride 218ch Dynamic 2WD MY22,,,excellent_condition,Dynamic,16
+6690,2017,Duster,DACIA,1,73000,False,1,Dacia Duster 1.2 tce 125 ch,https://www.leboncoin.fr/ad/voitures/3049649374,4x4,autre,125,,,,,,17
+30590,2025,Hr-v,HONDA,6,10,False,2,HONDA HR-V 1.5 i-MMD 131ch e:HEV Executive à partir de 399e/mois ss apport,https://www.leboncoin.fr/ad/voitures/3016621223,4x4,noir,131,HR-V 1.5 i-MMD 131ch e:HEV Executive,1,,excellent_condition,Executive,15
+19000,2014,Nx,LEXUS,6,131000,False,2,Lexus NX Hybride,https://www.leboncoin.fr/ad/voitures/2978516443,4x4,gris,197,NX 300h 4WD Luxe,1,,undamaged,Luxe,4
+31990,2025,Niro,KIA,6,5000,False,2,KIA NIRO HEV ACTIVE 129ch 1.6GDI DCT6,https://www.leboncoin.fr/ad/voitures/3046715497,break,blanc,129,Niro 1.6 GDi 129ch HEV Active DCT6,1,,excellent_condition,Active,9
+21990,2024,Duster,DACIA,1,11331,True,1,Dacia Duster TCe 130 4x2 Extreme,https://www.leboncoin.fr/ad/voitures/3049981167,4x4,vert,130,Duster 1.3 TCe 150ch FAP Extreme 4x2 EDC,1,,,,22
+15900,2017,Nx,LEXUS,6,155000,False,2,Lexus nx 300h hybrid,https://www.leboncoin.fr/ad/voitures/3049923519,4x4,gris,197,NX 300h 2WD Business,,,good_overall_condition,Business,26
+26480,2025,Duster,DACIA,6,10,True,2,Dacia Duster Hybrid 140 Expression,https://www.leboncoin.fr/ad/voitures/3043807602,4x4,noir,91,Duster 1.6 hybrid 140ch Expression,,,,,12
+12100,2016,Niro,KIA,6,142300,False,2,Kia Niro,https://www.leboncoin.fr/ad/voitures/3010735934,berline,rouge,141,,,,,,12
+11500,2019,Duster,DACIA,1,75000,False,1,Dacia Duter,https://www.leboncoin.fr/ad/voitures/3050374963,4x4,blanc,130,Duster 1.3 TCe 130ch FAP Prestige 4x2,1,,good_overall_condition,Prestige,15
+21000,2022,Tucson,HYUNDAI,6,123000,False,2,"Hyundai Tucson hybrid 230 CV 2022 , toit panoramic; automatic",https://www.leboncoin.fr/ad/voitures/3050384219,4x4,bleu,230,Tucson 1.6 T-GDi 230ch Hybrid Creative BVA6,1,,excellent_condition,Creative,22
+26990,2025,Duster,DACIA,6,100,False,1,Dacia Duster 4x4 Hybride 130ch Extreme,https://www.leboncoin.fr/ad/voitures/3050435532,4x4,blanc,130,Duster 1.2 TCe mild hybrid 130ch Extreme 4x4,,,excellent_condition,Extreme,22
+38990,2025,Tucson,HYUNDAI,8,4980,False,2,Hyundai Tucson PHEV 253 Intuitive,https://www.leboncoin.fr/ad/voitures/3050488938,4x4,vert,253,Tucson 1.6 T-GDI 253ch PHEV Intuitive,1,,excellent_condition,Intuitive,17
+17990,2020,Corolla,TOYOTA,6,76000,False,2,TOYOTA COROLLA DYNAMIQUE BUSINESS 184 ch,https://www.leboncoin.fr/ad/voitures/3050582859,berline,autre,184,,1,,,,21
+21500,2018,Nx,LEXUS,6,106000,False,2,Voiture Lexus,https://www.leboncoin.fr/ad/voitures/3050607266,4x4,blanc,197,Pack_NX 300h 2WD Pack,1,,excellent_condition,Pack,18
+54000,2025,Nx,LEXUS,6,5000,True,2,Lexus NX 350h 197ch Pack Business 2WD MY26,https://www.leboncoin.fr/ad/voitures/3050731595,4x4,blanc,190,NX 350h 197ch Pack Business 2WD MY26,1,,,,21
+19999,2022,Corolla,TOYOTA,6,72000,False,2,Toyota Corolla collection 122cv,https://www.leboncoin.fr/ad/voitures/3050696624,berline,bleu,122,Collection_Corolla 122h Collection MY22,1,,excellent_condition,Collection,11
+23980,2022,Corolla,TOYOTA,6,25602,True,2,Toyota Corolla 184h Dynamic Business MY20 8cv,https://www.leboncoin.fr/ad/voitures/3021322252,berline,blanc,153,Corolla 184h Dynamic Business MY20 8cv,1,,,,6
+24890,2019,Nx,LEXUS,6,84078,True,2,Lexus NX 300h Luxe 2WD Auto 197 ch,https://www.leboncoin.fr/ad/voitures/3050871099,4x4,gris,197,NX 300h 2WD Luxe,,26190,,,21
+25980,2024,Corolla,TOYOTA,6,370,True,2,TOYOTA COROLLA TOURING SPORTS HYBRIDE MY22 122h Dynamic Garantie Constructeur,https://www.leboncoin.fr/ad/voitures/3021020778,break,noir,98,Corolla Touring Spt 122h Dynamic MY22,,,,,12
+33490,2025,CX-30,MAZDA,6,10,True,2,Mazda CX-30 2.5 e-SKYACTIV-G M-Hybrid 140ch Nagisa BVA 2025,https://www.leboncoin.fr/ad/voitures/3051974303,4x4,gris,140,CX-30 2.5 e-SKYACTIV-G M-Hybrid 140ch Nagisa BVA 2025,1,,,,4
+27790,2025,CX-30,MAZDA,6,10,True,1,Mazda CX-30 2.5 e-SKYACTIV-G M-Hybrid 140ch Prime-Line 2025,https://www.leboncoin.fr/ad/voitures/3051974296,4x4,rouge,140,CX-30 2.5 e-SKYACTIV-G M-Hybrid 140ch Prime-Line 2025,1,,,,4
+35490,2025,CX-30,MAZDA,6,10,True,2,Mazda CX-30 2.0 e-SKYACTIV-X M-Hybrid 186ch Nagisa BVA 2025 Euro6e,https://www.leboncoin.fr/ad/voitures/3051974308,4x4,bleu,186,CX-30 2.0 e-SKYACTIV-X M-Hybrid 186ch Nagisa BVA 2025 Euro6e,1,,,,4
+14600,2018,Tucson,HYUNDAI,1,87000,False,1,Hyundai Tucson,https://www.leboncoin.fr/ad/voitures/3051419966,4x4,blanc,132,Business 2017_Tucson 1.6 GDI 132ch Business 2017 2WD,1,,good_overall_condition,Business 2017,22
+22000,2018,Rav 4,TOYOTA,6,60500,False,2,Ech rav 4 hybrid awd ctre tesla,https://www.leboncoin.fr/ad/voitures/3051451490,4x4,marron,197,Lounge_RAV4 197 Hybride Lounge AWD CVT,1,,undamaged,Lounge,13
+10600,2017,Niro,KIA,6,183000,False,2,Kia Niro 1.6 GDi Hybride 141 ch,https://www.leboncoin.fr/ad/voitures/3052054802,4x4,,,,,,,,21
+25990,2025,Duster,DACIA,6,3800,False,2,Duster expression 1.6 hybrid 140 cv bva,https://www.leboncoin.fr/ad/voitures/3052125551,4x4,gris,140,Duster 1.6 hybrid 140ch Expression,1,,excellent_condition,Expression,16
+23790,2025,Duster,DACIA,1,5,False,1,DUSTER journey 130 cv 2 wd en stock avec remise 2 500 e EXPORT et livraison possible,https://www.leboncoin.fr/ad/voitures/2765996552,4x4,blanc,130,Duster 1.2 TCe mild hybrid 130ch Journey,1,28690,,Journey,1
+38990,2024,Rav 4,TOYOTA,6,21100,True,2,Toyota RAV4 2.5 Hybride 218ch Lounge 2WD MY24,https://www.leboncoin.fr/ad/voitures/3022260637,4x4,bleu,178,RAV4 2.5 Hybride 218ch Lounge 2WD MY24,1,41990,,,21
+24800,2023,Corolla,TOYOTA,6,27800,False,2,Toyota corolla Break MY23,https://www.leboncoin.fr/ad/voitures/3052695779,break,gris,140,Dynamic Business_Corolla Touring Spt 1.8 140ch Dynamic Business + Programme Beyond Zero Academy MY23,1,,excellent_condition,Dynamic Business,6
+19450,2022,Corolla,TOYOTA,6,57660,False,2,Toyota Corolla,https://www.leboncoin.fr/ad/voitures/3052825515,berline,blanc,122,,,,excellent_condition,,18
+3900,2016,Duster,DACIA,1,162000,False,1,Dacia Duster 2016 vendu en l'état,https://www.leboncoin.fr/ad/voitures/3053568672,4x4,gris,125,,1,,major_repairs_needed,,12
+29990,2025,Niro,KIA,6,8000,True,2,KIA Niro 1.6 GDi 129 ch HEV DCT6 Active,https://www.leboncoin.fr/ad/voitures/3054236836,4x4,vert,129,Niro 1.6 GDi 129ch HEV Active DCT6,1,36790,,,22
+21590,2018,Rav 4,TOYOTA,6,69500,False,2,Rav 4,https://www.leboncoin.fr/ad/voitures/3054420037,4x4,blanc,197,RAV4 197 Hybride Black Edition 2WD CVT,1,,excellent_condition,Black Edition,2
+32990,2022,Rav 4,TOYOTA,6,58737,True,2,TOYOTA RAV4 Hybride 218 ch 2WD Lounge,https://www.leboncoin.fr/ad/voitures/3054760974,4x4,rouge,218,RAV4 Hybride 218ch Lounge 2WD MY21,1,38388,,,12
+34500,2023,Tucson,HYUNDAI,6,11000,False,2,Hyundai Tucson N-line Executive 230ch Hybrid,https://www.leboncoin.fr/ad/voitures/3054626398,4x4,gris,180,,1,,excellent_condition,N Line Executive,21
+23800,2021,Tucson,HYUNDAI,6,75000,False,2,Hyundai Tucson,https://www.leboncoin.fr/ad/voitures/3054668662,4x4,blanc,180,Tucson 1.6 T-GDi 230ch Hybrid Creative BVA6,,,excellent_condition,Creative,16
+33490,2025,Tucson,HYUNDAI,6,15,False,2,Hyundai Tucson IV Ph. 2 INTUITIVE 1.6 T-GDi Hybrid 215 - Neuve,https://www.leboncoin.fr/ad/voitures/3054718066,4x4,gris,215,Tucson 1.6 T-GDI 215ch Hybrid Intuitive,1,,,Intuitive,18
+33990,2025,CX-30,MAZDA,6,10,True,2,Mazda CX-30 2.0 e-SKYACTIV-X M-Hybrid 186ch Homura BVA 2025,https://www.leboncoin.fr/ad/voitures/3024367742,4x4,gris,186,CX-30 2.0 e-SKYACTIV-X M-Hybrid 186ch Homura BVA 2025,1,35490,,,4
+29980,2021,Tucson,HYUNDAI,6,31900,False,2,Hyundai tucson iv 1.6 phev 265 htrac executive 4wd auto,https://www.leboncoin.fr/ad/voitures/3055117385,4x4,gris,180,Tucson 1.6 T-GDi 265ch PHEV Executive BVA6 HTRAC,1,,excellent_condition,Executive,12
+17500,2022,Duster,DACIA,1,45000,False,1,Duster confort,https://www.leboncoin.fr/ad/voitures/3055157295,autre,gris,130,Duster 1.3 TCe 130ch FAP Confort 4x2,6,,excellent_condition,Confort,20
+23900,2021,Tucson,HYUNDAI,6,38970,True,2,Hyundai Tucson 1.6 T-GDI 230 Hybrid BVA6 Intuitive,https://www.leboncoin.fr/ad/voitures/3055354604,4x4,blanc,180,Tucson 1.6 T-GDi 230ch Hybrid Intuitive BVA6,,,,,12
+16800,2020,Niro,KIA,6,87000,False,2,Kia niro hybride,https://www.leboncoin.fr/ad/voitures/3055174293,break,blanc,141,Premium_Niro 1.6 GDi 105ch ISG + électrique 43.5ch Premium DCT6,,,good_overall_condition,Premium,7
+19990,2020,Corolla,TOYOTA,6,39800,False,2,Toyota Corolla Touring Pro Hybride 122h Dynamic - Sièges Chauffants - 39.800km - Apple CarPlay - Caméra - Crit’air 1 - TVA RECUP,https://www.leboncoin.fr/ad/voitures/3022131230,break,noir,122,,1,21990,,,12
+31490,2025,Hr-v,HONDA,6,10,False,2,HONDA HR-V 1.5 i-MMD 131ch e:HEV Advance à partir de 399 / mois sans apport,https://www.leboncoin.fr/ad/voitures/3055663947,4x4,blanc,131,HR-V 1.5 i-MMD 131ch e:HEV Advance,,,,Advance,15
+20990,2022,CX-30,MAZDA,1,53000,False,2,Mazda cx-30 business executive,https://www.leboncoin.fr/ad/voitures/3055675926,4x4,rouge,122,CX-30 2.0 e-SKYACTIV-G M-Hybrid 122ch Business Executive BVA 2022,,,excellent_condition,Business Executive,18
+25500,2021,Tucson,HYUNDAI,8,67000,False,2,Hyundai Tucson Hybride Exécutive,https://www.leboncoin.fr/ad/voitures/3012337051,4x4,noir,264,Tucson 1.6 T-GDi 265ch PHEV Executive BVA6 HTRAC,0,26900,excellent_condition,Executive,12
+43000,2025,Rav 4,TOYOTA,8,7600,False,2,Toyota Rav4 PHEV Hybride rechargeable,https://www.leboncoin.fr/ad/voitures/3055994675,4x4,noir,306,Design_RAV4 2.5 Hybride Rechargeable 306ch Design AWD-i MY25,,,excellent_condition,Design,17
+27480,2024,Hr-v,HONDA,6,13763,False,2,Honda HR-V 1.5 i-MMD 131ch e:HEV Executive,https://www.leboncoin.fr/ad/voitures/3056291172,4x4,beige,131,HR-V 1.5 i-MMD 131ch e:HEV Executive,,,,Executive,12
+34890,2024,Tucson,HYUNDAI,6,6800,True,2,Hyundai Tucson 1.6 T-GDI 215ch Hybrid Creative,https://www.leboncoin.fr/ad/voitures/3056444321,4x4,noir,160,Tucson 1.6 T-GDI 215ch Hybrid Creative,1,,,,8
+14000,2019,Corolla,TOYOTA,6,150000,False,2,Corolla,https://www.leboncoin.fr/ad/voitures/3056727332,berline,autre,122,,,,,,12
+41990,2025,Rav 4,TOYOTA,6,8000,True,2,Toyota RAV4 2.5 Hybride 222ch 30 Years AWD-i MY25,https://www.leboncoin.fr/ad/voitures/3057102995,4x4,blanc,178,RAV4 2.5 Hybride 222ch 30 Years AWD-i MY25,1,,,,3
+25000,2018,Nx,LEXUS,6,45000,False,2,Voiture lexus hybride nx 300,https://www.leboncoin.fr/ad/voitures/3057493846,4x4,golden,197,NX 300h 4WD Luxe,,,,Luxe,24
+12900,2017,Rav 4,TOYOTA,6,202200,False,2,Toyota rav4 2017,https://www.leboncoin.fr/ad/voitures/3057588234,4x4,blanc,197,,,,good_overall_condition,,26
+17990,2021,Corolla,TOYOTA,6,130000,False,2,Toyota Corolla Sport touring hybride,https://www.leboncoin.fr/ad/voitures/3057672690,break,blanc,184,Dynamic Business_Corolla Touring Spt 184h Dynamic Business + Stage Hybrid Academy MY21,,,excellent_condition,Dynamic Business,12
+7000,2014,Duster,DACIA,1,111623,False,1,Vendre une dacia,https://www.leboncoin.fr/ad/voitures/3057748143,4x4,noir,125,,,,,,21
+14000,2019,Corolla,TOYOTA,6,167000,False,2,Toyota corolla,https://www.leboncoin.fr/ad/voitures/3058101771,berline,bleu,184,Corolla 180h Dynamic Business MY20,1,,good_overall_condition,Dynamic Business,17
+23500,2021,Rav 4,TOYOTA,6,122000,False,2,TOYOTA RAV4 Hybrid 2.5 218 ch Dynamic E-CVT 2WD,https://www.leboncoin.fr/ad/voitures/3058199151,4x4,blanc,218,RAV4 Hybride 218ch Dynamic 2WD MY21,1,,undamaged,Dynamic,18
+26900,2023,Tucson,HYUNDAI,6,48700,False,2,Hyundai Tucson Hybride 230 cv Créative de 05/2023,https://www.leboncoin.fr/ad/voitures/3058325804,4x4,gris,180,Tucson 1.6 T-GDi 230ch Hybrid Creative BVA6,1,,excellent_condition,Creative,3
+19800,2022,Kona,HYUNDAI,6,20300,False,2,Voiture essence hybride,https://www.leboncoin.fr/ad/voitures/3058392120,4x4,gris,141,Kona 1.6 GDi 141ch Hybrid Business DCT-6,,,excellent_condition,Business,9
+22290,2023,Tucson,HYUNDAI,6,97090,True,2,Hyundai Tucson 1.6 T-GDI 230 Hybrid BVA6 Business,https://www.leboncoin.fr/ad/voitures/3058716480,4x4,gris,230,Tucson 1.6 T-GDi 230ch Hybrid Business BVA6,,,,,22
+23380,2025,Duster,DACIA,1,20,True,1,Dacia Duster TCE 130 4X2 EXPRESSION PK COLD-6%,https://www.leboncoin.fr/ad/voitures/3059025350,4x4,autre,,Duster 1.3 TCe 130ch FAP Expression 4x2,1,,,,21
+23850,2025,Duster,DACIA,1,10,False,1,DACIA DUSTER JOURNEY 1.2 MILD YBRID 130cv,https://www.leboncoin.fr/ad/voitures/2990968722,4x4,,130,,,28195,,,19
+12700,2019,Duster,DACIA,1,90200,False,1,Dacia duster 1.3 tce 131ch techroad,https://www.leboncoin.fr/ad/voitures/3058781049,4x4,rouge,130,Techroad_Duster 1.3 TCe 130ch FAP Techroad 4x2,1,,excellent_condition,Techroad,12
+9200,2017,Duster,DACIA,1,116000,False,1,"Dacia Duster ""Blackschadow"" 1.2tce 125cv 4×2 en très bon état",https://www.leboncoin.fr/ad/voitures/3058837878,monospace,gris,125,Black Touch_Duster 1.2 TCe 125ch Black Touch 4X4,,,excellent_condition,Black Touch,15
+10900,2019,Duster,DACIA,1,116200,False,1,Dacia duster 4x2 1.3 tce,https://www.leboncoin.fr/ad/voitures/3058944595,4x4,gris,130,Duster 1.3 TCe 130ch FAP Techroad 4x2,1,,excellent_condition,Techroad,17
+26900,2025,Duster,DACIA,6,20,True,2,Dacia Duster III 1.6 Hybrid 140ch Extrême,https://www.leboncoin.fr/ad/voitures/3027604497,4x4,blanc,91,Duster 1.6 hybrid 140ch Extreme+,1,,,,18
+21500,2019,Cr-v,HONDA,6,91000,False,2,Honda crv executive hybride 2019,https://www.leboncoin.fr/ad/voitures/3059059434,4x4,rouge,184,,1,,excellent_condition,Executive,21
+27990,2024,CX-30,MAZDA,6,28600,True,2,Mazda CX-30 2.0 e-SKYACTIV-X M-Hybrid 186ch Exclusive-Line BVA 2024,https://www.leboncoin.fr/ad/voitures/3059580031,4x4,,186,CX-30 2.0 e-SKYACTIV-X M-Hybrid 186ch Exclusive-Line BVA 2024,1,,,,21
+27000,2023,Tucson,HYUNDAI,6,34000,False,2,Tucson hybride 230,https://www.leboncoin.fr/ad/voitures/3059164283,4x4,noir,180,Tucson 1.6 T-GDi 230ch Hybrid Creative BVA6,1,,excellent_condition,Creative,13
+14990,2019,Rav 4,TOYOTA,6,115000,False,2,⭐️ Toyota Rav4 Phase 2 2.5VVTI 197 hybrid 4WD 155CH BOÎTE AUTO / ANN 2019/ 115.000Kms ⭐️,https://www.leboncoin.fr/ad/voitures/3059211724,4x4,autre,197,,,,undamaged,,17
+21000,2023,Corolla,TOYOTA,6,77000,False,2,Toyota corolla hybride gr sport,https://www.leboncoin.fr/ad/voitures/3059505379,berline,blanc,196,,,,good_overall_condition,,26
+13490,2019,Rav 4,TOYOTA,6,430000,False,2,Toyota rav4 2019,https://www.leboncoin.fr/ad/voitures/3059619123,4x4,autre,218,,,,,,12
+20000,2023,Duster,DACIA,1,20000,False,2,Vend Duster 1l3 tce 150,https://www.leboncoin.fr/ad/voitures/3059704708,4x4,vert,150,,,,,,4
+17000,2022,Kona,HYUNDAI,6,62447,False,2,Hyundai kona,https://www.leboncoin.fr/ad/voitures/3059761406,4x4,noir,141,,,,,,12
+24999,2024,CX-30,MAZDA,6,20191,True,1,Mazda CX-30 2.0 e-SKYACTIV-G M-Hybrid 122ch Prime-Line 2024,https://www.leboncoin.fr/ad/voitures/3060128317,4x4,bleu,122,CX-30 2.0 e-SKYACTIV-G M-Hybrid 122ch Prime-Line 2024,1,,,,21
+27000,2021,Rav 4,TOYOTA,6,80150,False,2,Rav 4,https://www.leboncoin.fr/ad/voitures/3060106092,4x4,blanc,218,,6,,excellent_condition,,21
+31450,2025,Tucson,HYUNDAI,6,10,True,2,Hyundai Tucson 1.6 HEV 215 DCT Select LED Nav,https://www.leboncoin.fr/ad/voitures/3060439881,4x4,gris,158,Tucson 1.6 T-GDI 215ch Hybrid N Line Executive,,,,,12
+31450,2025,Tucson,HYUNDAI,6,10,True,2,Hyundai Tucson 1.6 HEV 215 DCT Select LED Nav,https://www.leboncoin.fr/ad/voitures/3060439879,4x4,rouge,158,Tucson 1.6 T-GDI 215ch Hybrid N Line Executive,,,,,12
+31450,2025,Tucson,HYUNDAI,6,10,True,2,Hyundai Tucson 1.6 HEV 215 DCT Select LED Nav,https://www.leboncoin.fr/ad/voitures/3060439877,4x4,argent,158,Tucson 1.6 T-GDI 215ch Hybrid N Line Executive,,,,,12
+31551,2025,Tucson,HYUNDAI,6,10,True,2,Hyundai Tucson 1.6 HEV 215 DCT Select LED Nav,https://www.leboncoin.fr/ad/voitures/3060439872,4x4,blanc,158,Tucson 1.6 T-GDI 215ch Hybrid N Line Executive,,,,,12
+18700,2019,Corolla,TOYOTA,6,83000,False,2,Corolla 2.0,https://www.leboncoin.fr/ad/voitures/3060484427,break,noir,184,Corolla Touring Spt 180h Design,,,good_overall_condition,Design,12
+26790,2025,CX-30,MAZDA,6,10,True,1,Mazda CX-30 2.5 e-SKYACTIV-G M-Hybrid 140ch Prime-Line 2025,https://www.leboncoin.fr/ad/voitures/3060641851,4x4,blanc,140,CX-30 2.5 e-SKYACTIV-G M-Hybrid 140ch Prime-Line 2025,1,,,,4
+6490,2014,Duster,DACIA,1,142500,False,1,Dacia duster 1.2tce 125ch 4*2 PRESTIGE,https://www.leboncoin.fr/ad/voitures/3060857847,4x4,autre,125,Prestige_Duster 1.2 TCe 125ch Prestige 4X2,,,,Prestige,21
+21000,2021,Tucson,HYUNDAI,1,95000,False,2,Hyundai Tucson sous garantie constructeur,https://www.leboncoin.fr/ad/voitures/3060874736,4x4,autre,230,,1,,excellent_condition,,19
+27000,2024,Corolla,TOYOTA,6,24000,False,2,À vendre voiture,https://www.leboncoin.fr/ad/voitures/3060984532,break,noir,140,Corolla Touring Spt 1.8 140ch Dynamic MY24,0,,excellent_condition,Dynamic,12
+5000,2021,Corolla,TOYOTA,6,100000,False,2,Toyota Corolla accidenté,https://www.leboncoin.fr/ad/voitures/3061179578,,blanc,,,,,,,12
+24900,2020,Cr-v,HONDA,6,41900,False,2,Honda CR-V 2.0 i-MMD 184ch Exécutive 4WD,https://www.leboncoin.fr/ad/voitures/3061215812,4x4,autre,184,CR-V 2.0 i-MMD 184ch Executive 4WD AT,1,,good_overall_condition,Executive,12
+9510,2019,Duster,DACIA,1,70000,False,1,Dacia Duster 1.3 TCe 150ch Prestige 4x2 crossover,https://www.leboncoin.fr/ad/voitures/3061213729,4x4,blanc,150,,,,,,18
+24800,2024,Duster,DACIA,6,8200,False,2,DACIA Duster 3 Hybride,https://www.leboncoin.fr/ad/voitures/3061380820,4x4,gris,140,Duster 1.6 hybrid 140ch Journey,1,,excellent_condition,Journey,7
+25000,2020,Nx,LEXUS,6,1,False,2,NX 300 H F sport,https://www.leboncoin.fr/ad/voitures/3061764224,4x4,noir,197,NX 300h 4WD F SPORT Executive MY21,1,,,F SPORT Executive,12
+19980,2019,Corolla,TOYOTA,6,60755,True,2,Toyota COROLLA 180H DYNAMIC BUSINESS MY20,https://www.leboncoin.fr/ad/voitures/3031387046,berline,gris,153,Corolla 180h Dynamic Business MY20,1,,,,22
+29980,2023,Rav 4,TOYOTA,6,56006,True,2,TOYOTA RAV4 HYBRIDE MY23 222 ch AWD-i Dynamic/ CAMÉRA DE RECUL / CARPLAY/ GARANTIE 12 MOIS,https://www.leboncoin.fr/ad/voitures/3071196518,4x4,noir,178,RAV4 2.5 Hybride 222ch Dynamic AWD-i MY24,,,,,12
+21900,2022,Niro,KIA,6,52200,False,2,Kia Niro 1.6 GDi 183 ch PHEV DCT6 Motion (5 CV),https://www.leboncoin.fr/ad/voitures/3062133126,break,blanc,141,Niro 1.6 GDi 183ch PHEV Motion DCT6,1,,,Motion,21
+23000,2024,Corolla,TOYOTA,6,23000,False,2,Toyota Corolla,https://www.leboncoin.fr/ad/voitures/3062344441,berline,blanc,140,Dynamic_Corolla 1.8 140ch Dynamic MY25,,,excellent_condition,Dynamic,2
+49800,2023,Nx,LEXUS,8,31420,False,2,LEXUS NX 450n+ F Sport Exécutive,https://www.leboncoin.fr/ad/voitures/3062377723,4x4,bleu,309,NX 450h+ F SPORT Executive 4WD MY24,1,,excellent_condition,F SPORT Executive,21
+25000,2025,Tucson,HYUNDAI,1,18500,False,1,Vends HYUNDAI TUCSON IV,https://www.leboncoin.fr/ad/voitures/3062409038,4x4,noir,150,,,,,,24
+27990,2021,Rav 4,TOYOTA,6,41000,False,2,Toyota rav 4 my21 hybrid 218cv dynamic,https://www.leboncoin.fr/ad/voitures/3042601474,4x4,blanc,218,,1,,,Dynamic,2
+25990,2019,Rav 4,TOYOTA,6,62688,True,2,Toyota RAV4 Hybride 218ch Dynamic Business 2WD MY20,https://www.leboncoin.fr/ad/voitures/3062620953,4x4,gris,178,RAV4 Hybride 218ch Dynamic Business 2WD MY20,1,,,,1
+13500,2015,Nx,LEXUS,6,210000,False,2,Lexus nx300 hybride,https://www.leboncoin.fr/ad/voitures/3062496564,4x4,noir,197,,1,,good_overall_condition,,17
+33705,2025,Tucson,HYUNDAI,6,10,True,2,Hyundai Tucson 1.6 HEV 215 DCT Trend 18Z Krell,https://www.leboncoin.fr/ad/voitures/3062628036,4x4,argent,158,Tucson 1.6 T-GDI 215ch Hybrid N Line Executive,,,,,12
+24900,2022,Tucson,HYUNDAI,8,93000,False,2,Hyundai Tucson 1.6 T-GDI 265 HTRAC Plug-in BVA6 N Line Executive,https://www.leboncoin.fr/ad/voitures/3042142079,4x4,gris,180,Tucson 1.6 T-GDi 265ch PHEV N Line Executive BVA6 HTRAC,1,26990,undamaged,N Line Executive,16
+23990,2025,Duster,DACIA,1,10,True,1,Dacia Duster Journey 4x2 ECO-G 100,https://www.leboncoin.fr/ad/voitures/3062758987,4x4,gris,100,Duster 1.0 ECO-G 100ch Journey,1,,,,16
+33928,2025,Tucson,HYUNDAI,6,15,True,2,Hyundai Tucson 1.6 T-GDI 215 Hybrid BVA6 Creative,https://www.leboncoin.fr/ad/voitures/3063030997,4x4,blanc,160,Tucson 1.6 T-GDI 215ch Hybrid Creative,,,,,22
+17500,2019,Corolla,TOYOTA,6,8000,False,2,Vent synthé d'occasion voiture,https://www.leboncoin.fr/ad/voitures/3062512929,berline,autre,184,,,,,,12
+17950,2020,Niro,KIA,6,55896,True,2,Kia Niro 1.6 GDi 105ch ISG + Plug-In 60.5ch Design DCT6,https://www.leboncoin.fr/ad/voitures/3017333438,break,bleu,105,Niro 1.6 GDi 105ch ISG + Plug-In 60.5ch Design DCT6,1,,,,12
+33980,2025,Tucson,HYUNDAI,6,10,True,2,Hyundai Tucson 1.6 T-GDI 215ch Hybrid Intuitive,https://www.leboncoin.fr/ad/voitures/2969324787,4x4,bleu,160,Tucson 1.6 T-GDI 215ch Hybrid Intuitive,1,35980,,,2
+36990,2025,Tucson,HYUNDAI,6,8426,True,2,Hyundai Tucson IV 1.6 T-GDI 215 HYBRID BVA6 N Line Creative,https://www.leboncoin.fr/ad/voitures/3063466365,4x4,argent,160,Tucson 1.6 T-GDI 215ch Hybrid N Line Creative,,,,,13
+36990,2025,Tucson,HYUNDAI,6,6426,True,2,Hyundai Tucson IV 1.6 T-GDI 215 HYBRID BVA6 N Line Creative,https://www.leboncoin.fr/ad/voitures/3063466344,4x4,noir,160,Tucson 1.6 T-GDI 215ch Hybrid N Line Creative,,,,,13
+36990,2025,Tucson,HYUNDAI,6,6848,True,2,Hyundai Tucson IV 1.6 T-GDI 215 HYBRID BVA6 N Line Creative,https://www.leboncoin.fr/ad/voitures/3063466422,4x4,blanc,160,Tucson 1.6 T-GDI 215ch Hybrid N Line Creative,,,,,13
+37990,2025,Tucson,HYUNDAI,6,6426,True,2,Hyundai Tucson IV 1.6 T-GDI 215 HYBRID BVA6 N Line Creative,https://www.leboncoin.fr/ad/voitures/3063466374,4x4,gris,160,Tucson 1.6 T-GDI 215ch Hybrid N Line Creative,,,,,13
+22890,2024,Duster,DACIA,6,31000,False,2,Dacia Duster Sandstone avec Kit Sleep,https://www.leboncoin.fr/ad/voitures/3062976245,4x4,beige,140,Duster 1.6 hybrid 140ch Extreme,,,excellent_condition,Extreme,1
+33490,2025,Hr-v,HONDA,6,10,True,2,Honda HRV HR-V E:HEV 1.5 I-MMD Executive a partir de 299 / mois,https://www.leboncoin.fr/ad/voitures/3002018636,4x4,gris,107,HR-V 1.5 i-MMD 131ch e:HEV Executive,,,,,13
+22490,2024,Duster,DACIA,1,5064,True,1,Dacia Duster Mild Hybrid 130 Expression,https://www.leboncoin.fr/ad/voitures/3063693535,4x4,blanc,,Duster 1.2 TCe mild hybrid 130ch Expression,1,,,,13
+26290,2025,Duster,DACIA,6,10,True,2,Dacia DUSTER 1.6 HYBRID 140CH EXPRESSION,https://www.leboncoin.fr/ad/voitures/3064201807,4x4,vert,94,Duster 1.6 hybrid 140ch Expression,1,,,,18
+27990,2023,Tucson,HYUNDAI,6,27300,True,2,HYUNDAI TUCSON 1.6 T-GDI 230 Hybrid BVA6 Creative,https://www.leboncoin.fr/ad/voitures/2902620209,4x4,bordeaux,180,Tucson 1.6 T-GDi 230ch Hybrid Creative BVA6,,,,,21
+15500,2016,Rav 4,TOYOTA,6,117000,False,2,Toyota RAV4 Hybride 197CV,https://www.leboncoin.fr/ad/voitures/3063938993,4x4,blanc,197,,,,,,26
+26290,2025,Duster,DACIA,6,10,True,2,Dacia DUSTER 1.6 HYBRID 140CH EXPRESSION,https://www.leboncoin.fr/ad/voitures/3064201815,4x4,vert,94,Duster 1.6 hybrid 140ch Expression,1,,,,18
+17200,2021,Corolla,TOYOTA,6,120000,False,2,Toyota Corolla Touring Sport excellent état  Opportunité à saisir rapidement,https://www.leboncoin.fr/ad/voitures/3064107010,break,marron,122,,1,,excellent_condition,,12
+27360,2022,Rav 4,TOYOTA,6,32000,False,2,"Toyota RAV4 HYBRIDE 218 CH 2WD BLACK EDITION noir, 9 cv, première mise en circulation le 03/12/2021, garantie 12 mois",https://www.leboncoin.fr/ad/voitures/3064187405,4x4,noir,218,,,,,,18
+25990,2024,Niro,KIA,6,15426,True,2,Kia Niro 1.6 GDi 129ch HEV Motion DCT6,https://www.leboncoin.fr/ad/voitures/3064721186,break,blanc,93,Niro 1.6 GDi 129ch HEV Motion DCT6,1,,,,3
+52490,2023,Nx,LEXUS,6,18500,True,2,Lexus NX 450h+ Executive 4WD MY24,https://www.leboncoin.fr/ad/voitures/3033460106,4x4,blanc,185,NX 450h+ Executive 4WD MY24,1,59990,,,21
+26990,2024,Hr-v,HONDA,6,25598,True,2,Honda HRV HR-V III E:HEV 1.5 I-MMD Advance,https://www.leboncoin.fr/ad/voitures/3064672318,4x4,blanc,107,HR-V 1.5 i-MMD 131ch e:HEV Advance,,,,,13
+23999,2022,Hr-v,HONDA,6,32476,True,2,Honda HR-V 1.5 I-MMD 131CH E:HEV ADVANCE,https://www.leboncoin.fr/ad/voitures/3028961513,4x4,noir,107,HR-V 1.5 i-MMD 131ch e:HEV Advance,1,,,,12
+18900,2020,CX-30,MAZDA,6,78500,False,2,Mazda cx-30 hybrid boîte automatique,https://www.leboncoin.fr/ad/voitures/3064497825,4x4,blanc,122,Inspiration_CX-30 2.0 SKYACTIV-G M-Hybrid 122ch Inspiration BVA 6cv 2020,1,,good_overall_condition,Inspiration,16
+29000,2022,Tucson,HYUNDAI,8,53000,False,2,HYUNDAI Tucson IV 1.6 T-GDI 265cv HTRAC PLUG-IN EXECUTIVE BVA6 4WD - Hybride essence,https://www.leboncoin.fr/ad/voitures/3064616383,4x4,autre,180,,1,,excellent_condition,,17
+26880,2024,Niro,KIA,6,19757,True,2,Kia Niro 1.6 GDi 141ch HEV Active DCT6,https://www.leboncoin.fr/ad/voitures/3064721806,break,gris,105,Niro 1.6 GDi 141ch HEV Active DCT6,1,,,,21
+11980,2021,Duster,DACIA,1,25550,True,1,DACIA DUSTER TCe 100 4x2 Access GARANTIE 1 AN,https://www.leboncoin.fr/ad/voitures/3033104219,4x4,blanc,101,Duster 1.0 TCe 90ch Access 4x2 - E6U,,,,,19
+18000,2023,Corolla,TOYOTA,6,100000,False,2,Vente Toyota Corolla hybride auto 2023,https://www.leboncoin.fr/ad/voitures/3064792039,berline,gris,122,,6,,good_overall_condition,,12
+24990,2025,Duster,DACIA,1,10,False,1,Dacia duster iii 1.2 mild hybrid 130 4x2 journey,https://www.leboncoin.fr/ad/voitures/3065130705,4x4,gris,130,Duster 1.2 TCe mild hybrid 130ch Journey,1,,excellent_condition,Journey,7
+6700,2015,Duster,DACIA,1,114000,False,1,Duster,https://www.leboncoin.fr/ad/voitures/3065274864,autre,blanc,125,Lauréate_Duster 1.2 TCe 125ch Lauréate 4X2,1,,,Lauréate,12
+16500,2015,Nx,LEXUS,6,180000,False,2,Lexus nx 300h pack luxe 4wd,https://www.leboncoin.fr/ad/voitures/3065381997,4x4,rouge,197,,1,,,,17
+16500,2021,Kona,HYUNDAI,6,62000,False,2,Hyundai Kona hybride intuitive,https://www.leboncoin.fr/ad/voitures/3065530976,4x4,bleu,141,Intuitive_Kona 1.6 GDi 141ch Hybrid Intuitive DCT-6,1,,excellent_condition,Intuitive,4
+28000,2025,Corolla,TOYOTA,6,12000,False,2,Toyota corolla 1.8 hybride gr sport 140 ch,https://www.leboncoin.fr/ad/voitures/3065795443,berline,gris,140,GR Sport_Corolla 1.8 140ch GR Sport MY25,1,,excellent_condition,GR Sport,12
+39990,2025,Tucson,HYUNDAI,6,9000,True,2,Hyundai Tucson 1.6 T-GDI 253ch PHEV Creative,https://www.leboncoin.fr/ad/voitures/3027009887,4x4,bleu,160,Tucson 1.6 T-GDI 253ch PHEV Creative,1,,,,15
+46999,2023,Nx,LEXUS,8,39500,True,2,Lexus Nx 450h+ Luxe 4WD MY24,https://www.leboncoin.fr/ad/voitures/3066537602,4x4,noir,185,NX 450h+ Luxe 4WD MY24,1,,,,12
+50990,2025,Rav 4,TOYOTA,6,8900,True,2,Toyota RAV4 2.5 Hybride Rechargeable 306ch Collection AWD-i MY25,https://www.leboncoin.fr/ad/voitures/3054759288,4x4,blanc,185,RAV4 2.5 Hybride Rechargeable 306ch Collection AWD-i MY25,1,,,,6
+19490,2022,Tucson,HYUNDAI,6,139000,False,2,Hyundai Tucson 230 hybride,https://www.leboncoin.fr/ad/voitures/3066228445,4x4,noir,180,,,,excellent_condition,,12
+49990,2024,Nx,LEXUS,6,36290,False,2,Lexus NX 450H+ 4WD Hybride EXECUTIVE MY 24 / 1ère Main,https://www.leboncoin.fr/ad/voitures/3046444925,4x4,blanc,309,NX 450h+ Executive 4WD MY24,1,,good_overall_condition,Executive,13
+31900,2021,Nx,LEXUS,6,35000,False,2,Lexus NX300h 2WD Business,https://www.leboncoin.fr/ad/voitures/3066299157,4x4,gris,197,,,,excellent_condition,Pack Business,9
+23890,2018,Nx,LEXUS,6,94443,True,2,Lexus NX 300h 2WD E-CVT Pack Business,https://www.leboncoin.fr/ad/voitures/3066372410,4x4,noir,,NX 300h 2WD Pack Business Euro6d-T,1,,,,18
+51990,2025,Rav 4,TOYOTA,6,8000,True,2,Toyota RAV4 2.5 Hybride Rechargeable 306ch Collection AWD-i MY25,https://www.leboncoin.fr/ad/voitures/3066534121,4x4,noir,185,RAV4 2.5 Hybride Rechargeable 306ch Collection AWD-i MY25,1,,,,19
+23499,2023,Kona,HYUNDAI,6,22890,True,2,HYUNDAI Kona Hybrid 141 Creative,https://www.leboncoin.fr/ad/voitures/3005298744,4x4,gris,141,Kona 1.6 GDi 141ch Hybrid Creative DCT-6,1,,,,5
+19980,2021,Tucson,HYUNDAI,6,57500,True,1,HYUNDAI TUCSON 1.6 T-GDI 150 Hybrid 48V iBVM Creative Garantie constructeur 2026 CarPlay sieges chauffant,https://www.leboncoin.fr/ad/voitures/3066627374,berline,blanc,,Tucson 1.6 T-GDi 150ch Hybrid 48V Creative,,,,,13
+24190,2025,Kona,HYUNDAI,1,7102,True,1,Hyundai Kona 1.0 T-GDi 100 Intuitive,https://www.leboncoin.fr/ad/voitures/3067051561,4x4,vert,100,Kona 1.0 T-GDi 100ch Intuitive,1,,,,21
+29950,2025,Corolla,TOYOTA,6,6993,True,2,TOYOTA COROLLA TOURING SPORT 1.8 Hybrid 140 Dynamic Business +,https://www.leboncoin.fr/ad/voitures/3035281189,break,gris,98,Corolla Touring Spt 1.8 140ch Dynamic Business MY25,,,,,4
+26990,2024,Niro,KIA,6,3676,True,2,Kia Niro 1.6 GDi 141ch HEV Active DCT6,https://www.leboncoin.fr/ad/voitures/3067045017,break,blanc,105,Niro 1.6 GDi 141ch HEV Active DCT6,1,,,,19
+29000,2025,CX-30,MAZDA,1,100,True,2,MAZDA CX-30 2.5L e-SKYACTIV G M Hybrid 140 ch 4x2 BVA6 Prime-Line,https://www.leboncoin.fr/ad/voitures/3067039823,4x4,bleu,140,CX-30 2.5 e-SKYACTIV-G M-Hybrid 140ch Prime-Line BVA 2025,1,,,,22
+20000,2018,Nx,LEXUS,6,107000,False,2,Très belle lexus nx300h,https://www.leboncoin.fr/ad/voitures/3066605903,4x4,gris,197,,,,good_overall_condition,,12
+35990,2023,Rav 4,TOYOTA,6,41475,True,2,Toyota RAV4 2.5 Hybride 222ch Dynamic AWD Pack Techno,https://www.leboncoin.fr/ad/voitures/3067043516,4x4,bleu,178,RAV4 2.5 Hybride 222ch Dynamic AWD-i MY23,1,,,,13
+25480,2025,Duster,DACIA,6,2698,True,1,Dacia Duster 1.2 TCe mild hybrid 130ch Journey,https://www.leboncoin.fr/ad/voitures/3067044782,4x4,gris,131,Duster 1.2 TCe mild hybrid 130ch Journey,1,,,,10
+19000,2022,Corolla,TOYOTA,1,4000,False,2,Toyota corolla essence,https://www.leboncoin.fr/ad/voitures/3066787558,berline,blanc,120,,,,excellent_condition,,12
+13000,2017,Niro,KIA,6,101000,False,2,Kia niro,https://www.leboncoin.fr/ad/voitures/3066819795,berline,noir,141,Active_Niro 1.6 GDi 105ch ISG + électrique 43.5ch Active DCT6,,,good_overall_condition,Active,17
+26490,2023,Niro,KIA,6,26993,True,2,Kia Niro II 1.6 GDI 183 PREMIUM - 2023 27000 KM,https://www.leboncoin.fr/ad/voitures/3066986884,4x4,bleu,183,Niro 1.6 GDi 183ch PHEV Premium DCT6,,,,,16
+34990,2024,Tucson,HYUNDAI,6,3298,True,2,Hyundai Tucson 1.6 T-GDi 265ch PHEV Creative BVA6 HTRAC,https://www.leboncoin.fr/ad/voitures/2839803577,4x4,argent,180,Tucson 1.6 T-GDi 265ch PHEV Creative BVA6 HTRAC,1,37990,,Creative,8
+27200,2019,Rav 4,TOYOTA,6,86500,False,2,Toyota RAV4,https://www.leboncoin.fr/ad/voitures/3066968267,4x4,gris,218,Collection_RAV4 Hybride 218ch Collection 2WD,1,,,Collection,12
+29990,2025,Tucson,HYUNDAI,6,10,False,1,Hyundai TUCSON 1.6 T-GDI 215CH INITIA HEV,https://www.leboncoin.fr/ad/voitures/3032934812,4x4,,160,Initia_Tucson 1.6 T-GDI 215ch Hybrid Initia,,,,Initia,16
+36880,2024,Rav 4,TOYOTA,6,16493,True,2,Toyota RAV4 2.5 Hybride 218ch Dynamic 2WD MY24,https://www.leboncoin.fr/ad/voitures/3067047448,4x4,blanc,178,RAV4 2.5 Hybride 218ch Dynamic 2WD MY24,1,,,,21
+44290,2025,Cr-v,HONDA,6,6500,True,2,Honda CR-V 2.0 i-MMD 184ch e:HEV Executive 2WD,https://www.leboncoin.fr/ad/voitures/3005823084,4x4,noir,148,CR-V 2.0 i-MMD 184ch e:HEV Executive 2WD,1,,,,16
+16650,2020,Corolla,TOYOTA,6,58097,True,2,Toyota Corolla HYBRIDE 122 DYNAMIC BUSINESS AUTOMATIQUE/GPS,https://www.leboncoin.fr/ad/voitures/3036018329,berline,rouge,122,Corolla 184h Dynamic Business,,,,,15
+49990,2024,Nx,LEXUS,6,13000,True,2,LEXUS NX 350h 2WD - BVA E-CVT - Pack Business - Garantie Constructeur 8 ans,https://www.leboncoin.fr/ad/voitures/3067207652,4x4,blanc,190,NX 350h Pack Business 2WD MY24,1,,,,21
+17900,2020,Corolla,TOYOTA,6,23000,False,2,TOYOTA Corolla Hybride 122h Design,https://www.leboncoin.fr/ad/voitures/3067136598,berline,gris,122,Corolla 122h Design,1,,minor_repairs_needed,Design,2
+36490,2023,Rav 4,TOYOTA,6,19815,True,2,TOYOTA RAV 4 Hybride - BV CVT MY23 Dynamic Business + Programme,https://www.leboncoin.fr/ad/voitures/3067182030,break,gris,178,RAV4 2.5 Hybride 218ch Dynamic Business 2WD + Programme Beyond Zero Academy MY23,,,,,22
+26000,2024,Duster,DACIA,6,46000,False,2,Dacia Duster 3 journey hybride,https://www.leboncoin.fr/ad/voitures/3067178063,4x4,vert,140,Journey_Duster 1.6 hybrid 140ch Journey,,,excellent_condition,Journey,6
+36990,2025,Tucson,HYUNDAI,6,1000,False,2,Hyundai Tucson IV 1.6 T-GDI 215 Hybrid BVA6 N Line Creative 5p,https://www.leboncoin.fr/ad/voitures/3044376487,4x4,noir,215,Tucson 1.6 T-GDI 215ch Hybrid N Line Creative,1,,,N Line Creative,22
+21490,2022,Niro,KIA,6,60200,False,2,KIA Niro 1.6 GDi Hybride 141 ch DCT6 Lounge,https://www.leboncoin.fr/ad/voitures/3067220287,break,bleu,141,,,,excellent_condition,Lounge,16
+28780,2023,Tucson,HYUNDAI,6,52598,True,2,Hyundai Tucson 1.6 T-GDi 230ch Hybrid N Line Edition BVA6,https://www.leboncoin.fr/ad/voitures/3067564957,4x4,argent,180,Tucson 1.6 T-GDi 230ch Hybrid N Line Edition BVA6,1,,,,2
+28990,2023,Tucson,HYUNDAI,6,38020,True,2,Hyundai Tucson 1.6 T-GDi 265ch PHEV Creative BVA6 HTRAC,https://www.leboncoin.fr/ad/voitures/3067565797,4x4,noir,180,Tucson 1.6 T-GDi 265ch PHEV Creative BVA6 HTRAC,1,,,,21
+29900,2022,Nx,LEXUS,6,87000,False,2,Lexus NX 300h 2WD Design MY21 (Excellent état),https://www.leboncoin.fr/ad/voitures/3067314781,4x4,noir,197,NX 300h 2WD Design MY21,1,,excellent_condition,Design,13
+16900,2021,Duster,DACIA,1,6268,True,1,Dacia Duster PRESTIGE 1.3 TCE 150,https://www.leboncoin.fr/ad/voitures/3067559934,4x4,gris,,Duster 1.3 TCe 150ch FAP Prestige  4x4 E6U,1,,,,6
+23480,2025,Duster,DACIA,1,20,True,1,Dacia Duster TCE 130 4X2 EXPRESSION PK COLD -6%,https://www.leboncoin.fr/ad/voitures/3062632959,4x4,autre,,Duster 1.3 TCe 130ch FAP Expression 4x2,1,,,,22
+22990,2018,Rav 4,TOYOTA,6,44000,True,2,Toyota rav 4 dynamic edition 2.5 197 cv hybrid cvt - garantie 6 mois,https://www.leboncoin.fr/ad/voitures/3067856222,4x4,rouge,197,RAV4 197 Hybride Dynamic Edition AWD CVT,1,,,,17
+23480,2025,Duster,DACIA,1,20,True,1,Dacia Duster TCE 130 4X2 EXPRESSION PK COLD-6%,https://www.leboncoin.fr/ad/voitures/3068078016,4x4,autre,,Duster 1.3 TCe 130ch FAP Expression 4x2,1,,,,18
+33990,2025,Tucson,HYUNDAI,6,10,True,2,Hyundai Tucson 1.6 T-GDI 215ch Hybrid Creative,https://www.leboncoin.fr/ad/voitures/3068069855,4x4,,160,Tucson 1.6 T-GDI 215ch Hybrid Creative,1,,,,12
+30990,2025,CX-30,MAZDA,1,7500,True,1,MAZDA CX-30 2.0L e-SKYACTIV X M Hybrid 186 ch 4x2 BVM6 Homura,https://www.leboncoin.fr/ad/voitures/3068069074,4x4,bleu,186,CX-30 2.0 e-SKYACTIV-X M-Hybrid 186ch Homura 2025,1,,,,15
+22490,2025,Kona,HYUNDAI,1,9000,False,1,HYUNDAI Kona 1.0 T-GDi 100ch Creative à partir de 369 / mois sans apport,https://www.leboncoin.fr/ad/voitures/3019655444,4x4,rouge,100,Kona 1.0 T-GDi 100ch Creative,,26490,,Creative,15
+20990,2024,Niro,KIA,6,65755,False,2,Kia niro 1.6 gdi hybrid 140 ch bva active,https://www.leboncoin.fr/ad/voitures/3067718705,break,blanc,141,Niro 1.6 GDi 141ch HEV Active DCT6,,,excellent_condition,Active,12
+26900,2021,Cr-v,HONDA,6,38703,True,2,HONDA CR-V Hybrid 2.0 i-MMD 2WD Elegance,https://www.leboncoin.fr/ad/voitures/2984741347,4x4,noir,183,CR-V 2.0 i-MMD 184ch Elegance 2WD AT,1,,,,21
+33990,2025,Hr-v,HONDA,6,5900,True,2,Honda HR-V 1.5 i-MMD 131ch e:HEV Advance,https://www.leboncoin.fr/ad/voitures/2974613096,4x4,gris,107,HR-V 1.5 i-MMD 131ch e:HEV Advance,1,,,,12
+33800,2025,Tucson,HYUNDAI,6,5,True,2,Hyundai TUCSON 5 FEEL T-GDI 215 CV HYBRIDE GPS 3D CAMÉRA USB JA 17 I-COKPIT FULL LED BOITE AUTO,https://www.leboncoin.fr/ad/voitures/3068066675,,noir,215,Tucson 1.6 T-GDI 215ch Hybrid 20ème Anniversaire,,,,,15
+34537,2025,Tucson,HYUNDAI,6,10,True,2,Hyundai Tucson 1.6 T-GDI 215 Hybrid BVA6 Creative,https://www.leboncoin.fr/ad/voitures/3067935618,4x4,blanc,160,Tucson 1.6 T-GDI 215ch Hybrid Creative,,,,,17
+22960,2019,Cr-v,HONDA,6,82032,True,2,Honda CR-V 2.0 i-MMD 184ch Exclusive 4WD AT,https://www.leboncoin.fr/ad/voitures/3052808811,4x4,,145,CR-V 2.0 i-MMD 184ch Exclusive 4WD AT,1,24990,,Exclusive,15
+30000,2024,Tucson,HYUNDAI,6,16000,False,2,Hyundai Tucson Hybrid 2024 – 16 000 km – 30 000,https://www.leboncoin.fr/ad/voitures/3068060600,4x4,gris,180,,1,,excellent_condition,,11
+33990,2025,Tucson,HYUNDAI,6,10,True,2,HYUNDAI Tucson 1.6 T-GDI 215 Hybrid BVA6 Intuitive,https://www.leboncoin.fr/ad/voitures/3068289873,4x4,autre,160,Tucson 1.6 T-GDI 215ch Hybrid Intuitive,1,,,,13
+32990,2025,CX-30,MAZDA,1,500,True,2,Mazda CX-30 2.0L e-SKYACTIV X M Hybrid 186 ch 4x2 BVA6 Homura,https://www.leboncoin.fr/ad/voitures/3068261137,4x4,bleu,186,CX-30 2.0 e-SKYACTIV-X M-Hybrid 186ch Homura BVA 2025,1,,,,21
+30999,2025,Niro,KIA,6,4995,True,2,Kia Niro 1.6 GDi 129ch HEV Active DCT6,https://www.leboncoin.fr/ad/voitures/3068580354,break,gris,93,Niro 1.6 GDi 129ch HEV Active DCT6,1,,,,14
+20990,2024,Duster,DACIA,1,10581,True,1,Dacia Duster ECO-G 100 Expression,https://www.leboncoin.fr/ad/voitures/3068616635,4x4,blanc,,Duster 1.0 ECO-G 100ch Expression,1,,,,19
+44990,2025,Cr-v,HONDA,6,10,True,2,Honda CR-V 2.0 i-MMD 184ch e:HEV Executive 2WD,https://www.leboncoin.fr/ad/voitures/3036923927,4x4,rouge,148,CR-V 2.0 i-MMD 184ch e:HEV Executive 2WD,1,,,,15
+24990,2021,Tucson,HYUNDAI,6,55900,True,2,Hyundai Tucson 1.6 T-GDI 230 Hybrid BVA6 Creative,https://www.leboncoin.fr/ad/voitures/3068370095,4x4,gris,180,Tucson 1.6 T-GDi 230ch Hybrid Creative BVA6,,,,,13
+9900,2012,Cr-v,HONDA,1,114000,False,1,Honda CR-V 114.000kms,https://www.leboncoin.fr/ad/voitures/3068223656,4x4,blanc,150,Elegance_CR-V 2.0 i-VTEC Elegance,,,,Elegance,26
+34618,2025,Tucson,HYUNDAI,6,10,True,2,Hyundai Tucson 1.6 T-GDI 215 Hybrid BVA6 Creative,https://www.leboncoin.fr/ad/voitures/3068438787,4x4,gris,160,Tucson 1.6 T-GDI 215ch Hybrid Creative,,,,,22
+30490,2025,Corolla,TOYOTA,6,5964,True,2,TOYOTA Corolla Hybride 140ch Design,https://www.leboncoin.fr/ad/voitures/3068582104,berline,argent,140,Corolla 1.8 140ch Design MY25,1,,,,16
+8800,2025,Duster,DACIA,1,942,False,2,Duster,https://www.leboncoin.fr/ad/voitures/3027803237,4x4,vert,140,Expression_Duster 1.6 hybrid 140ch Expression,,13800,,Expression,12
+25000,2024,Tucson,HYUNDAI,6,80000,False,2,À céder Hyundai Tucson-Transfert de crédit,https://www.leboncoin.fr/ad/voitures/3068342742,4x4,blanc,180,Tucson 1.6 T-GDi 230ch Hybrid Intuitive BVA6,,,,Intuitive,12
+36499,2025,Tucson,HYUNDAI,6,10,True,2,Hyundai Tucson 1.6 T-GDI 215ch Hybrid Creative,https://www.leboncoin.fr/ad/voitures/3068579250,4x4,argent,160,Tucson 1.6 T-GDI 215ch Hybrid Creative,1,,,,1
+25970,2023,Corolla,TOYOTA,6,37901,True,2,Toyota Corolla XII HYBRIDE 196CH GR Sport,https://www.leboncoin.fr/ad/voitures/3068589311,berline,gris,152,Corolla 2.0 196ch GR Sport MY23,,,,,13
+16900,2019,Cr-v,HONDA,6,179500,False,2,Honda cr-v hybrid 2.0i -MMD 184 CV 4WD élégance,https://www.leboncoin.fr/ad/voitures/3068463771,4x4,blanc,184,Elegance_CR-V 2.0 i-MMD 184ch Elegance 4WD AT,1,,good_overall_condition,Elegance,12
+24990,2024,CX-30,MAZDA,6,20490,True,1,Mazda CX-30 2.0 e-SKYACTIV-G M-Hybrid 122ch Prime-Line 2024,https://www.leboncoin.fr/ad/voitures/3068583237,4x4,bleu,122,CX-30 2.0 e-SKYACTIV-G M-Hybrid 122ch Prime-Line 2024,1,,,,4
+27900,2024,Hr-v,HONDA,6,3927,False,2,Honda Hr-v à vendre,https://www.leboncoin.fr/ad/voitures/3068575898,4x4,blanc,131,,,,,,23
+23000,2020,Rav 4,TOYOTA,6,12000,False,2,Toyota RAV4 Hybride 218 W,https://www.leboncoin.fr/ad/voitures/3068587093,4x4,gris,218,,1,,excellent_condition,,24
+26900,2023,Rav 4,TOYOTA,6,115000,True,2,Toyota RAV4 2.5 218 HYBRID DYNAMIC BUSINESS 4X2 BVA / Entretien Constructeur,https://www.leboncoin.fr/ad/voitures/3069023337,4x4,noir,218,RAV4 2.5 Hybride 218ch Dynamic Business 2WD + Programme Beyond Zero Academy MY24,,,excellent_condition,,12
+27990,2024,Niro,KIA,8,10914,True,2,Kia Niro 1.6 GDi 183ch PHEV Active DCT6,https://www.leboncoin.fr/ad/voitures/3068743633,berline,noir,183,Niro 1.6 GDi 183ch PHEV Active DCT6,,,,,18
+23990,2018,Nx,LEXUS,6,68651,True,2,Lexus NX 300H 2WD PACK BUSINESS,https://www.leboncoin.fr/ad/voitures/2985273333,4x4,noir,155,NX 300h 2WD Pack Business,1,,,,21
+25500,2025,Duster,DACIA,1,2725,False,1,Nouveau Dacia Duster Extrême Tce 130 4x2 Mild Hybrid,https://www.leboncoin.fr/ad/voitures/3047772300,4x4,autre,130,,1,,,,16
+24980,2025,Duster,DACIA,1,20,True,1,Dacia Duster MILD HYBRID 130 4X2 EXTREME-5%,https://www.leboncoin.fr/ad/voitures/3069205623,4x4,gris,,Duster 1.2 mild hybrid 130ch Extreme,1,,,,18
+22990,2022,Tucson,HYUNDAI,1,112274,True,2,Hyundai Tucson 1.6 PHEV 265 HTRAC BUSINESS 4WD AUTO,https://www.leboncoin.fr/ad/voitures/3066525405,4x4,gris,265,Tucson 1.6 T-GDi 265ch PHEV Business BVA6 HTRAC,1,,,,7
+15000,2020,Corolla,TOYOTA,6,100000,False,2,Toyota corolla,https://www.leboncoin.fr/ad/voitures/3068813810,berline,autre,122,,,,,,12
+16999,2018,Rav 4,TOYOTA,6,143000,False,2,TOYOTA RAV 4 Hybride,https://www.leboncoin.fr/ad/voitures/3068844985,4x4,blanc,197,RAV4 197 Hybride Tendance 2WD CVT,,,excellent_condition,Tendance,2
+37990,2024,Tucson,HYUNDAI,6,10500,True,2,Hyundai Tucson 1.6 T-GDI 215ch Hybrid Creative,https://www.leboncoin.fr/ad/voitures/3064719123,4x4,rouge,160,Tucson 1.6 T-GDI 215ch Hybrid Creative,1,,,,6
+3500,2017,Duster,DACIA,1,196000,False,1,Dacia Duster,https://www.leboncoin.fr/ad/voitures/3070081507,4x4,autre,125,,,,major_repairs_needed,,2
+5490,2013,Rav 4,TOYOTA,1,67500,False,1,Magnifique Toyota IQ 1.0 vvt-i 68cv,https://www.leboncoin.fr/ad/voitures/3058242619,citadine,noir,68,,1,14500,,,12
+5890,2019,Duster,DACIA,1,127941,False,1,DACIA DUSTER (2) 1.3 TCE 4X2 130cv PRESTIGE - MOTEUR A REMPLACER,https://www.leboncoin.fr/ad/voitures/3002157060,4x4,bleu,130,Duster 1.3 TCe 130ch FAP Prestige 4x2,,6390,not_drivable,Prestige,13
+6400,2017,Duster,DACIA,1,78429,True,1,Dacia Duster 1.2 TCE 125 LAUREATE PLUS 4X2,https://www.leboncoin.fr/ad/voitures/3063923200,4x4,gris,,Duster 1.2 TCe 125ch Lauréate Plus 2017 4X2,1,,,,21
+10200,2023,Nx,LEXUS,6,150000,False,2,LEXUS IS200 V8 Drift,https://www.leboncoin.fr/ad/voitures/3071111366,4x4,noir,309,,,,,,12
+12990,2020,Duster,DACIA,1,43811,True,1,Dacia Duster TCe 100 4x2 Essentiel,https://www.leboncoin.fr/ad/voitures/3024322558,4x4,bleu,100,Duster 1.0 TCe 100ch Essentiel 4x2 - 19,1,,,,12
+14000,2014,Nx,LEXUS,6,222000,False,2,Lexus NX 300H,https://www.leboncoin.fr/ad/voitures/3069333075,4x4,gris,197,,,,good_overall_condition,Executive,16
+14400,2025,Corolla,TOYOTA,6,10,True,2,TOYOTA COROLLA hybride GR 140CV neuve accidente airbag ok 12000?HT soit 14400? TTC,https://www.leboncoin.fr/ad/voitures/3029846366,berline,blanc,,Corolla 1.8 140ch GR Sport MY25,,,,,13
+14500,2018,Niro,KIA,6,113000,True,2,Kia NIRO 1.6 GDI 105CH ISG + ELECTRIQUE 43.5CH DESIGN DCT6,https://www.leboncoin.fr/ad/voitures/2993523033,berline,bleu,105,Niro 1.6 GDi 105ch ISG + électrique 43.5ch Design DCT6,1,,,,3
+14990,2019,Niro,KIA,6,96000,True,2,Kia Niro 1.6GDi 105ch ISG +élec 43.5ch Active DCT6,https://www.leboncoin.fr/ad/voitures/3045459786,autre,gris,,Niro 1.6 GDi 105ch ISG + électrique 43.5ch Active DCT6,,,,,21
+14999,2020,Corolla,TOYOTA,6,145200,False,2,Toyota Corolla Hybride 122h TVA récupérable,https://www.leboncoin.fr/ad/voitures/2906234619,berline,blanc,122,Corolla 122h GR Sport MY20,,15999,undamaged,GR Sport,21
+15490,2020,Kona,HYUNDAI,6,88983,True,2,HYUNDAI Kona Hybrid 141 Intuitive,https://www.leboncoin.fr/ad/voitures/3050187610,4x4,blanc,141,Kona 1.6 GDi hybrid 141ch Intuitive DCT-6 Euro6d-T EVAP,1,,,,13
+15999,2023,Duster,DACIA,1,63282,True,1,Dacia Duster ECO-G 100 4x2 Journey,https://www.leboncoin.fr/ad/voitures/3071640578,4x4,gris,,Duster 1.0 ECO-G 100ch  Journey + 4x2,1,,,,7
+16300,2022,Kona,HYUNDAI,6,103000,False,2,Hyundai Kona 1.6 Hybrid 2022 - ✅ Révisée excellent état,https://www.leboncoin.fr/ad/voitures/3072124962,4x4,autre,141,Kona 1.6 GDi 141ch Hybrid Creative DCT-6,,,,Creative,12
+16490,2023,Corolla,TOYOTA,6,66000,True,2,Toyota Corolla TOURING SPORT 2.0 HYBRIDE 184 13741HT,https://www.leboncoin.fr/ad/voitures/3070839583,break,noir,152,Corolla Touring Spt 2.0 196ch GR Sport MY23,1,,,,12
+16900,2017,Rav 4,TOYOTA,6,97820,True,2,Toyota RAV4 HYBRIDE 197ch AWD Lounge,https://www.leboncoin.fr/ad/voitures/3055428756,4x4,gris,,RAV4 197 Hybride Lounge AWD CVT,,18300,,,21
+17290,2019,Niro,KIA,8,46700,True,2,Kia Niro 1.6 GDi Hybride Rechargeable 141 ch DCT6 Active,https://www.leboncoin.fr/ad/voitures/3044425708,4x4,gris,105,,1,,,,12
+17490,2022,Kona,HYUNDAI,6,92919,True,2,HYUNDAI KONA 1.6 CRDi Hybrid 48V 136 Business,https://www.leboncoin.fr/ad/voitures/2985424855,4x4,bleu,136,Kona 1.6 CRDi 136ch Hybrid 48V Business DCT-7,2,,,,14
+17490,2021,Corolla,TOYOTA,6,93000,False,2,Toyota Corolla hybride 122H dynamic business stage academy,https://www.leboncoin.fr/ad/voitures/3071190692,berline,argent,122,,,,,Dynamic Business,12
+17690,2022,Duster,DACIA,1,44233,True,2,Dacia Duster TCe 150 FAP 4x2 EDC Confort,https://www.leboncoin.fr/ad/voitures/3065346706,4x4,blanc,,Duster 1.3 TCe 150ch FAP Confort 4x2 EDC,1,,,,11
+17800,2025,Duster,DACIA,1,10,False,2,Dacia Duster Journey 1.3 Tce 150 Ch BVA Export Algerie Tunisie Maroc,https://www.leboncoin.fr/ad/voitures/3071242718,4x4,gris,150,,,,excellent_condition,,12
+17990,2019,Corolla,TOYOTA,6,80000,True,2,TOYOTA COROLLA Hybride 180 H - BV CVT Design - GARANTIE 6 MOIS,https://www.leboncoin.fr/ad/voitures/3012830104,berline,autre,152,Corolla 184h Design MY20,,,,,21
+17990,2021,Corolla,TOYOTA,6,70000,True,2,TOYOTA COROLLA HYBRIDE MY21 122 CV Dynamic + CAMÉRA DE RECUL + VIRTUAL COCKPIT + SIÉGES CHAUFFANTS,https://www.leboncoin.fr/ad/voitures/3048315950,berline,marron,98,Corolla 122h Dynamic MY21,,,,,16
+18090,2020,Kona,HYUNDAI,6,26300,True,2,Hyundai Kona HYBRID 1.6 GDi Intuitive,https://www.leboncoin.fr/ad/voitures/3053738488,4x4,rouge,105,Kona 1.6 GDi hybrid 141ch Intuitive DCT-6 Euro6d-T EVAP,1,,,,12
+18890,2021,Hr-v,HONDA,1,99599,True,2,HONDA HR-V 1.5 i-VTEC CVT Exclusive,https://www.leboncoin.fr/ad/voitures/2985794071,4x4,noir,130,HR-V 1.5 i-VTEC 130ch Exclusive CVT,1,,,,17
+18990,2018,Nx,LEXUS,6,148990,True,2,LEXUS NX 300H 2.5 VVTi 4WD BV E-CVT PACK BUSINESS - GARANTIE 6 MOIS,https://www.leboncoin.fr/ad/voitures/3064094399,4x4,gris,155,NX 300h 4WD Pack Business,,,,,6
+19890,2021,Niro,KIA,6,45772,True,2,Kia Niro 1.6 GDi 105ch ISG + électrique 43.5ch Active DCT6,https://www.leboncoin.fr/ad/voitures/3043357348,break,blanc,105,Niro 1.6 GDi 105ch ISG + électrique 43.5ch Active DCT6,1,,,,22
+19990,2019,Corolla,TOYOTA,6,52838,True,2,Toyota Corolla PRO HYBRIDE 180H DYNAMIC BUSINESS,https://www.leboncoin.fr/ad/voitures/3071282424,berline,gris,153,Corolla 180h Dynamic Business MY20,,,,,6
+20980,2014,Nx,LEXUS,6,77450,True,2,Lexus nx 300h 4wd business,https://www.leboncoin.fr/ad/voitures/3010213316,4x4,gris,,NX 300h 4WD Pack Business,,,,,21
+20990,2016,Nx,LEXUS,6,112046,True,2,Lexus NX 300h 2WD Pack Business,https://www.leboncoin.fr/ad/voitures/2934623484,4x4,blanc,155,NX 300h 2WD Pack Business,1,25990,,Pack Business,4
+21490,2025,Duster,DACIA,6,3,True,1,Dacia Duster 1.2 MILD HYBRID 130 EXPRESSION + SIEGE AV CHAUFF + ROUE SECOURS,https://www.leboncoin.fr/ad/voitures/3002159963,4x4,blanc,130,Duster 1.2 TCe mild hybrid 130ch Expression,,,,,1
+21490,2022,Kona,HYUNDAI,6,19764,True,2,HYUNDAI Kona Hybrid 141 Intuitive,https://www.leboncoin.fr/ad/voitures/3055572304,4x4,gris,105,Kona 1.6 GDi 141ch Hybrid Intuitive DCT-6,1,,,,21
+54990,2025,Nx,LEXUS,6,6000,True,2,Lexus NX 350h 4WD Hybride Pack,https://www.leboncoin.fr/ad/voitures/2970951571,4x4,gris,244,NX 350h Pack 4WD MY24,,,,,22
+54490,2024,Nx,LEXUS,6,10500,True,2,Lexus NX 350h Luxe 2WD MY25,https://www.leboncoin.fr/ad/voitures/3019948616,4x4,vert,190,NX 350h Luxe 2WD MY25,1,,,Luxe,18
+54000,2025,Nx,LEXUS,6,9500,True,2,Lexus NX 350h Pack Business 2WD MY25,https://www.leboncoin.fr/ad/voitures/3072079071,4x4,noir,190,NX 350h Pack Business 2WD MY25,1,,,Pack Business,7
+52990,2024,Nx,LEXUS,6,28241,True,2,Lexus NX 350h Luxe 2WD MY25,https://www.leboncoin.fr/ad/voitures/3003537244,4x4,noir,190,NX 350h Luxe 2WD MY25,1,63990,,Luxe,4
+52950,2025,Rav 4,TOYOTA,6,6000,True,2,Toyota RAV4 2.5 Hybride Rechargeable 306ch Design Business AWD-i MY25,https://www.leboncoin.fr/ad/voitures/3071060169,4x4,gris,185,RAV4 2.5 Hybride Rechargeable 306ch Design Business AWD-i MY25,1,,,,20
+52490,2025,Rav 4,TOYOTA,6,7000,True,2,Toyota RAV4 2.5 Hybride Rechargeable 306ch Collection AWD-i MY24,https://www.leboncoin.fr/ad/voitures/2962245393,4x4,noir,185,RAV4 2.5 Hybride Rechargeable 306ch Collection AWD-i MY24,1,56990,,,6
+51990,2025,Rav 4,TOYOTA,6,1000,True,2,Toyota RAV4 2.5 Hybride Rechargeable 306ch Design AWD-i MY25,https://www.leboncoin.fr/ad/voitures/3050183066,4x4,noir,185,RAV4 2.5 Hybride Rechargeable 306ch Design AWD-i MY25,1,,,,12
+51490,2023,Nx,LEXUS,6,26000,True,2,Lexus NX F SPORT EXECUTIVE 450h+ 2.5 VVT-i 309 Plug in Hybrid 4WD E-CVT 185 cv GARANTIE 36 MOIS L...,https://www.leboncoin.fr/ad/voitures/3009278681,4x4,argent,309,NX 450h+ 4WD F SPORT Executive,,58490,,,12
+50990,2025,Rav 4,TOYOTA,6,9000,True,2,Toyota RAV4 2.5 Hybride Rechargeable 306ch Collection AWD-i MY25,https://www.leboncoin.fr/ad/voitures/3037384094,4x4,blanc,185,RAV4 2.5 Hybride Rechargeable 306ch Collection AWD-i MY25,1,,,,6
+50000,2024,Nx,LEXUS,6,31056,True,2,Lexus NX 450h+ Luxe 4WD MY24,https://www.leboncoin.fr/ad/voitures/3028961014,4x4,vert,185,NX 450h+ Luxe 4WD MY24,1,,,Luxe,7
+49999,2023,Nx,LEXUS,6,19895,True,2,Lexus NX 450h+ 4WD Luxe MY24 GPS Camera,https://www.leboncoin.fr/ad/voitures/2901713984,4x4,gris,185,NX 450h+ Luxe 4WD MY24,1,57999,,Luxe,1
+49990,2025,Rav 4,TOYOTA,8,8000,True,2,Toyota RAV4 Hybride PHEV AWD Design PHV 306CH MY25,https://www.leboncoin.fr/ad/voitures/3051950507,autre,gris,306,RAV4 2.5 Hybride Rechargeable 306ch Design AWD-i MY25,1,50912,,,11
+49990,2023,Nx,LEXUS,8,25608,True,2,Lexus NX 450h+ 4WD Hybride Rechargeable Luxe,https://www.leboncoin.fr/ad/voitures/3029170959,4x4,blanc,309,NX 450h+ 4WD Luxe,,,,,22
+48990,2025,Rav 4,TOYOTA,6,7000,True,2,Toyota RAV4 2.5 Hybride Rechargeable 306ch Design AWD-i MY25,https://www.leboncoin.fr/ad/voitures/3070413641,4x4,blanc,185,RAV4 2.5 Hybride Rechargeable 306ch Design AWD-i MY25,1,,,,6
+48980,2024,Nx,LEXUS,6,35533,True,2,Lexus NX 450h+ Luxe 4WD MY25,https://www.leboncoin.fr/ad/voitures/3054233908,4x4,noir,185,NX 450h+ Luxe 4WD MY25,1,,,Luxe,6
+47900,2023,Nx,LEXUS,6,46582,True,2,Lexus NX 450h+ Luxe 4WD MY24,https://www.leboncoin.fr/ad/voitures/3071584574,4x4,gris,185,NX 450h+ Luxe 4WD MY24,1,,,Luxe,12
+47480,2024,Nx,LEXUS,6,13347,True,2,Lexus NX 350h Pack Business 2WD MY24,https://www.leboncoin.fr/ad/voitures/2988817474,4x4,noir,190,NX 350h Pack Business 2WD MY24,1,,,,11
+47480,2024,Nx,LEXUS,6,16440,True,2,Lexus NX 350h Pack Business 2WD MY24,https://www.leboncoin.fr/ad/voitures/3060130941,4x4,noir,190,NX 350h Pack Business 2WD MY24,1,,,,11
+47450,2024,Nx,LEXUS,6,5708,True,2,Lexus NX 350h 2.5 Hybrid 244 CVT Luxe,https://www.leboncoin.fr/ad/voitures/3043740796,4x4,vert,192,NX 350h 4WD Luxe,1,51990,,,12
+46490,2023,Nx,LEXUS,6,54615,True,2,Lexus NX 450h+ Luxe 4WD MY24,https://www.leboncoin.fr/ad/voitures/2953107501,4x4,noir,185,NX 450h+ Luxe 4WD MY24,1,52900,,Luxe,12
+45999,2022,Nx,LEXUS,8,40076,True,2,Lexus Nx 450h+ Luxe 4WD,https://www.leboncoin.fr/ad/voitures/3050457187,4x4,noir,185,NX 450h+ 4WD Luxe,1,,,,12
+45980,2023,Nx,LEXUS,6,14815,True,2,Lexus NX 350h Pack Business 2WD,https://www.leboncoin.fr/ad/voitures/3016379044,4x4,gris,190,NX 350h 2WD Pack Business,1,,,,11
+45656,2025,Cr-v,HONDA,6,10000,True,2,Honda CR-V e:HEV 2.0 i-MMD 2WD Executive,https://www.leboncoin.fr/ad/voitures/3046016634,4x4,autre,148,CR-V 2.0 i-MMD 184ch e:HEV Executive 2WD,,52656,,,22
+45390,2025,Rav 4,TOYOTA,6,10,True,2,TOYOTA RAV4 Hybride Rechargeable AWD-i Design,https://www.leboncoin.fr/ad/voitures/3028963107,4x4,blanc,306,RAV4 2.5 Hybride Rechargeable 306ch Design AWD-i MY25,1,,,,16
+44990,2025,Cr-v,HONDA,6,10,True,2,HONDA CR-V e:HEV 2.0 i-MMD 2WD Executive,https://www.leboncoin.fr/ad/voitures/3035511936,4x4,rouge,148,CR-V 2.0 i-MMD 184ch e:HEV Executive 2WD,1,,,,5
+43980,2024,Cr-v,HONDA,6,50,True,2,Honda CR-V 2.0 i-MMD 184ch e:HEV Executive 2WD,https://www.leboncoin.fr/ad/voitures/3050183020,4x4,blanc,148,CR-V 2.0 i-MMD 184ch e:HEV Executive 2WD,1,,,,11
+43980,2022,Nx,LEXUS,6,52248,True,2,Lexus NX 450h+ Luxe 4WD,https://www.leboncoin.fr/ad/voitures/3045564172,4x4,gris,185,NX 450h+ 4WD Luxe,1,,,Luxe,13
+43980,2024,Cr-v,HONDA,6,50,True,2,Honda CR-V 2.0 i-MMD 184ch e:HEV Executive 2WD,https://www.leboncoin.fr/ad/voitures/3050731343,4x4,blanc,148,CR-V 2.0 i-MMD 184ch e:HEV Executive 2WD,1,,,,11
+42990,2025,Rav 4,TOYOTA,6,7990,True,2,Toyota RAV4 Hybride HYBRID 218CH 2WD 30 YEARS MY25 2,https://www.leboncoin.fr/ad/voitures/3071590936,autre,gris,218,RAV4 2.5 Hybride 218ch 30 Years 2WD MY25,1,,,,1
+42990,2024,Rav 4,TOYOTA,6,9700,True,2,Toyota RAV4 2.5 Hybride Rechargeable 306ch Design AWD-i MY24,https://www.leboncoin.fr/ad/voitures/3015900906,4x4,rouge,185,RAV4 2.5 Hybride Rechargeable 306ch Design AWD-i MY24,1,,,,18
+42990,2025,Rav 4,TOYOTA,6,5000,True,2,Toyota RAV4 Hybride 2WD 218ch 30 Years HYBRID,https://www.leboncoin.fr/ad/voitures/3050740266,autre,blanc,218,RAV4 2.5 Hybride 218ch 30 Years 2WD MY25,,,,,11
+42880,2025,Rav 4,TOYOTA,6,10000,True,2,Toyota RAV4 2.5 Hybride 218ch Dynamic 2WD MY25,https://www.leboncoin.fr/ad/voitures/3071063081,4x4,gris,178,RAV4 2.5 Hybride 218ch Dynamic 2WD MY25,1,,,,21
+42390,2025,Rav 4,TOYOTA,6,6000,True,2,Toyota RAV4 2.5 Hybride 218ch 30 Years 2WD MY25,https://www.leboncoin.fr/ad/voitures/3070416826,4x4,gris,178,RAV4 2.5 Hybride 218ch 30 Years 2WD MY25,1,,,,7
+42368,2025,Rav 4,TOYOTA,6,20,True,2,Toyota RAV4 V 2.5 Hybride 218ch 30 Years 2WD,https://www.leboncoin.fr/ad/voitures/3062795620,4x4,gris,178,RAV4 2.5 Hybride 218ch 30 Years 2WD MY25,,,,,7
+41990,2022,Nx,LEXUS,6,41006,True,2,Lexus NX 350h Pack 2WD,https://www.leboncoin.fr/ad/voitures/3039777006,4x4,gris,190,NX 350h 2WD Pack,1,42990,,,6
+41990,2025,Rav 4,TOYOTA,6,1000,True,2,Toyota RAV4 2.5 Hybride 218ch 30 Years 2WD MY24,https://www.leboncoin.fr/ad/voitures/3071584977,4x4,gris,178,RAV4 2.5 Hybride 218ch 30 Years 2WD MY24,1,,,,4
+41799,2025,Tucson,HYUNDAI,6,7500,True,2,Hyundai Tucson 1.6 T-GDI 215ch Hybrid 20ème Anniversaire,https://www.leboncoin.fr/ad/voitures/3031388080,4x4,noir,160,Tucson 1.6 T-GDI 215ch Hybrid 20ème Anniversaire,1,,,,17
+41490,2025,Tucson,HYUNDAI,6,8000,True,2,Hyundai Tucson 1.6 T-GDI 253ch PHEV N Line Creative,https://www.leboncoin.fr/ad/voitures/2982849524,4x4,gris,160,Tucson 1.6 T-GDI 253ch PHEV N Line Creative,1,,,,6
+40900,2025,Rav 4,TOYOTA,6,9800,True,2,Toyota RAV4 2.5 Hybride 218ch Dynamic Business 2WD Toyota Experience MY25,https://www.leboncoin.fr/ad/voitures/3033456891,4x4,gris,178,RAV4 2.5 Hybride 218ch Dynamic Business 2WD Toyota Experience MY25,1,,,,6
+39990,2025,Tucson,HYUNDAI,6,9500,True,2,Hyundai Tucson 1.6 T-GDI 215ch Hybrid N Line Creative,https://www.leboncoin.fr/ad/voitures/3017332175,4x4,,160,Tucson 1.6 T-GDI 215ch Hybrid N Line Creative,1,,,,17
+39990,2022,Nx,LEXUS,6,87317,True,2,Lexus NX 350H 2WD Pack Business,https://www.leboncoin.fr/ad/voitures/3066540199,autre,gris,243,NX 350h 2WD Pack Business,1,,,,18
+39990,2024,Rav 4,TOYOTA,6,24950,True,2,Toyota RAV4 2.5 Hybride 218ch Dynamic Pack 2WD MY24,https://www.leboncoin.fr/ad/voitures/3035513479,4x4,gris,178,RAV4 2.5 Hybride 218ch Dynamic 2WD MY24,1,,,,18
+39990,2023,Rav 4,TOYOTA,6,27000,True,2,Toyota RAV4 Hybride AWD 222ch Collection HYBRID AW,https://www.leboncoin.fr/ad/voitures/3065319952,autre,gris,222,RAV4 2.5 Hybride 222ch Collection AWD-i MY23,1,,,,11
+39990,2025,Tucson,HYUNDAI,8,7500,True,2,Hyundai Tucson IV 1.6 T-GDI 253 PLUG-IN BVA6 N Line Creative,https://www.leboncoin.fr/ad/voitures/3002883308,4x4,argent,160,Tucson 1.6 T-GDI 253ch PHEV N Line Creative,,43990,,,20
+39840,2024,Tucson,HYUNDAI,8,2000,True,2,Hyundai Tucson 1.6 T-GDI 253 Plug-in BVA6 N Line Creative,https://www.leboncoin.fr/ad/voitures/3062543108,4x4,blanc,253,Tucson 1.6 T-GDI 253ch PHEV N Line Creative,,,,,22
+39490,2024,Rav 4,TOYOTA,6,19818,True,2,Toyota RAV4 2.5 Hybride 218ch Dynamic 2WD MY23,https://www.leboncoin.fr/ad/voitures/2980892046,4x4,gris,178,RAV4 2.5 Hybride 218ch Dynamic 2WD MY23,1,,,,21
+38990,2025,Tucson,HYUNDAI,6,7000,True,2,Hyundai Tucson 1.6 T-GDI 215ch Hybrid N Line Creative,https://www.leboncoin.fr/ad/voitures/3017781789,4x4,argent,160,Tucson 1.6 T-GDI 215ch Hybrid N Line Creative,1,,,,18
+38990,2025,Tucson,HYUNDAI,6,8000,True,2,HYUNDAI Tucson 1.6 T-GDI 253 Plug-in BVA6 N Line Creative,https://www.leboncoin.fr/ad/voitures/3047988374,4x4,gris,160,Tucson 1.6 T-GDI 215ch Hybrid N Line Creative,1,,,,5
+38490,2024,Rav 4,TOYOTA,6,2000,True,2,Toyota RAV4 2.5 HYBRIDE 218CH DYNAMIC 2WD MY24,https://www.leboncoin.fr/ad/voitures/2953102540,4x4,gris,178,RAV4 2.5 Hybride 218ch Dynamic 2WD MY24,1,,,,12
+37990,2025,Tucson,HYUNDAI,6,8000,True,2,Hyundai Tucson IV 1.6 T-GDI 215 Hybrid BVA6 N Line Creative 5p,https://www.leboncoin.fr/ad/voitures/3033483467,4x4,blanc,215,Tucson 1.6 T-GDI 215ch Hybrid N Line Creative,,,,,16
+37990,2025,Tucson,HYUNDAI,6,8000,True,2,Hyundai Tucson IV 1.6 T-GDI 215 Hybrid BVA6 N Line Creative 5p,https://www.leboncoin.fr/ad/voitures/3033483471,4x4,gris,215,Tucson 1.6 T-GDI 215ch Hybrid N Line Creative,,,,,16
+37490,2025,Tucson,HYUNDAI,6,7000,True,2,Hyundai Tucson 1.6 T-GDI 215 Hybrid BVA6 N Line Creative,https://www.leboncoin.fr/ad/voitures/3043852595,4x4,argent,160,Tucson 1.6 T-GDI 215ch Hybrid N Line Creative,1,,,,22
+36990,2025,Tucson,HYUNDAI,6,5000,True,2,HYUNDAI Tucson 1.6 T-GDI 253 Plug-in BVA6 Intuitive,https://www.leboncoin.fr/ad/voitures/3071820136,4x4,bleu,160,Tucson 1.6 T-GDI 253ch PHEV Intuitive,1,,,,5
+36990,2025,Tucson,HYUNDAI,6,10,True,2,Hyundai Tucson 1.6 T-GDI 215ch Hybrid N Line Creative,https://www.leboncoin.fr/ad/voitures/3068579214,4x4,argent,160,Tucson 1.6 T-GDI 215ch Hybrid N Line Creative,1,,,,1
+36990,2025,Tucson,HYUNDAI,6,6000,True,2,Hyundai Tucson 1.6 T-GDI 215ch Hybrid N Line Creative,https://www.leboncoin.fr/ad/voitures/3009951925,4x4,rouge,160,Tucson 1.6 T-GDI 215ch Hybrid N Line Creative,1,,,,15
+36980,2024,Rav 4,TOYOTA,6,28581,True,2,Toyota RAV4 2.5 Hybride 218ch Dynamic 2WD MY23,https://www.leboncoin.fr/ad/voitures/3054234165,4x4,gris,178,RAV4 2.5 Hybride 218ch Dynamic 2WD MY23,1,,,,6
+36506,2025,Tucson,HYUNDAI,6,10000,True,2,Hyundai Tucson 1.6 T-GDI 253 Plug-in BVA6 Intuitive,https://www.leboncoin.fr/ad/voitures/3027507673,4x4,vert,253,Tucson 1.6 T-GDI 253ch PHEV Intuitive,,,,,22
+36500,2022,Nx,LEXUS,6,104036,True,2,Lexus NX 450h+ Luxe 4WD,https://www.leboncoin.fr/ad/voitures/2997332991,4x4,bleu,185,NX 450h+ 4WD Luxe,1,42980,,Luxe,11
+36499,2025,Tucson,HYUNDAI,6,4000,True,2,Hyundai Tucson 1.6 T-GDI 215ch Hybrid N Line Creative,https://www.leboncoin.fr/ad/voitures/3033361724,4x4,blanc,160,Tucson 1.6 T-GDI 215ch Hybrid N Line Creative,1,,,,1
+36490,2024,Rav 4,TOYOTA,6,21000,True,2,TOYOTA RAV 4 Hybride Dynamic 218 CH ( première main - Caméra ),https://www.leboncoin.fr/ad/voitures/3022147312,break,gris,178,RAV4 2.5 Hybride 218ch Dynamic 2WD MY25,,39990,,,19
+36241,2025,Tucson,HYUNDAI,8,10000,True,2,Hyundai Tucson 1.6 T-GDI 253 Plug-in BVA6 Intuitive,https://www.leboncoin.fr/ad/voitures/3047673211,4x4,gris,253,Tucson 1.6 T-GDI 253ch PHEV Intuitive,,,,,22
+35990,2025,Tucson,HYUNDAI,6,2710,True,2,Hyundai Tucson IV 1.6 T-GDI 215 HYBRID BVA6 N Line Creative,https://www.leboncoin.fr/ad/voitures/3055378185,4x4,blanc,160,Tucson 1.6 T-GDI 215ch Hybrid N Line Creative,,,,,22
+35890,2023,Rav 4,TOYOTA,6,29746,True,2,Toyota RAV4 2.5 Hybride 218ch Dynamic 2WD MY23,https://www.leboncoin.fr/ad/voitures/3046653672,4x4,bleu,178,RAV4 2.5 Hybride 218ch Dynamic 2WD MY23,1,,,,18
+34990,2023,Rav 4,TOYOTA,6,21330,True,2,Toyota RAV4 2.5 Hybride 222ch Dynamic AWD-i MY24,https://www.leboncoin.fr/ad/voitures/3009428976,4x4,bleu,178,RAV4 2.5 Hybride 222ch Dynamic AWD-i MY24,1,38990,,,21
+34300,2024,Corolla,TOYOTA,6,2482,False,2,Toyota Corolla TS Collection 196ch Toit Ouvrant,https://www.leboncoin.fr/ad/voitures/3070368350,break,autre,196,,,,excellent_condition,Collection,17
+33990,2025,Tucson,HYUNDAI,6,15,True,2,HYUNDAI Tucson 1.6 T-GDI 215 Hybrid BVA6 Intuitive,https://www.leboncoin.fr/ad/voitures/3031581062,4x4,bleu,160,Tucson 1.6 T-GDI 215ch Hybrid Intuitive,1,,,,13
+33990,2024,Rav 4,TOYOTA,6,36900,True,2,Toyota RAV4 V 2.5 Hybride 218ch Dynamic 2WD MY24,https://www.leboncoin.fr/ad/voitures/3019731361,4x4,gris,178,RAV4 2.5 Hybride 218ch Dynamic 2WD MY24,,34990,excellent_condition,,2
+33490,2024,Tucson,HYUNDAI,6,11592,True,2,Hyundai Tucson 1.6 T-GDI 215ch Hybrid N Line Creative,https://www.leboncoin.fr/ad/voitures/3050731348,4x4,,160,Tucson 1.6 T-GDI 215ch Hybrid N Line Creative,1,34990,,,2
+33490,2024,Rav 4,TOYOTA,6,28554,True,2,Toyota RAV4 2.5 VVT-iE 218 Hybrid E-CVT Dynamic MY24,https://www.leboncoin.fr/ad/voitures/3061148835,4x4,bleu,178,RAV4 2.5 Hybride 218ch Dynamic 2WD MY24,1,36490,,,21
+33490,2023,Rav 4,TOYOTA,6,15500,False,2,Toyota RAV4 V 2.5 Hybride 218ch Dynamic Business 2WD,https://www.leboncoin.fr/ad/voitures/3065867580,4x4,violet,218,,1,34490,,Dynamic Business,6
+32999,2025,Tucson,HYUNDAI,6,23,True,2,Hyundai TUCSON 1.6 T-GDI 215CH HYBRID CREATIVE - 22 %,https://www.leboncoin.fr/ad/voitures/3038848723,4x4,noir,160,Tucson 1.6 T-GDI 215ch Hybrid Creative,1,,,,17
+32998,2025,Tucson,HYUNDAI,6,10,True,2,Hyundai Tucson Creative 1.6 T-GDI 215 Hybrid BVA6,https://www.leboncoin.fr/ad/voitures/3047538899,4x4,gris,160,Tucson 1.6 T-GDI 215ch Hybrid Creative,,,,,17
+32980,2025,Tucson,HYUNDAI,6,10,True,2,Hyundai Tucson 1.6 T-GDI HYBRIDE 215cv STYLE,https://www.leboncoin.fr/ad/voitures/3043697449,4x4,blanc,215,Tucson 1.6 T-GDI 215ch Hybrid 20ème Anniversaire,1,,,,20
+32888,2021,Rav 4,TOYOTA,6,16260,True,2,Toyota RAV4 HYBRIDE 218CH LOUNGE 2WD MY21,https://www.leboncoin.fr/ad/voitures/3047741222,4x4,,178,RAV4 Hybride 218ch Lounge 2WD MY21,1,,,,12
+32480,2023,Cr-v,HONDA,6,31382,True,2,Honda CR-V 2.0 i-MMD 184ch e:HEV Elegance 2WD e-CVT,https://www.leboncoin.fr/ad/voitures/3007628628,4x4,blanc,145,CR-V 2.0 i-MMD 184ch e:HEV Elegance 2WD e-CVT,1,32990,,Elegance,15
+32380,2025,Tucson,HYUNDAI,1,10,False,2,TUCSON IV Ph. 2 INTUITIVE 1.6 T-Gdi Hybrid 215ch,https://www.leboncoin.fr/ad/voitures/3046775309,4x4,gris,215,Tucson 1.6 T-GDI 215ch Hybrid Intuitive,1,,,Intuitive,12
+31990,2024,Corolla,TOYOTA,6,22200,True,2,Toyota Corolla Touring Spt 2.0 196ch GR Sport MY23,https://www.leboncoin.fr/ad/voitures/3021781235,break,blanc,152,Corolla Touring Spt 2.0 196ch GR Sport MY23,1,34990,,,18
+31499,2025,Niro,KIA,6,9000,True,2,Kia Niro 1.6 GDi 129ch HEV Active DCT6,https://www.leboncoin.fr/ad/voitures/3071060403,break,noir,93,Niro 1.6 GDi 129ch HEV Active DCT6,1,,,,5
+31490,2025,Niro,KIA,6,9900,True,2,Kia Niro 1.6 GDi 129ch HEV Active DCT6,https://www.leboncoin.fr/ad/voitures/3037384035,break,vert,93,Niro 1.6 GDi 129ch HEV Active DCT6,1,,,,15
+31490,2024,Tucson,HYUNDAI,6,28754,True,2,HYUNDAI Tucson 1.6 T-GDI 230 Hybrid BVA6 Business,https://www.leboncoin.fr/ad/voitures/3054256382,4x4,noir,230,Tucson 1.6 T-GDi 230ch Hybrid Business BVA6,1,35450,,,22
+31490,2025,CX-30,MAZDA,6,7500,True,1,Mazda CX-30 2.0 e-SKYACTIV-X M-Hybrid 186ch Homura 2025,https://www.leboncoin.fr/ad/voitures/2924358629,4x4,blanc,186,CX-30 2.0 e-SKYACTIV-X M-Hybrid 186ch Homura 2025,1,,,,6
+31490,2024,Tucson,HYUNDAI,6,42475,True,2,Hyundai Tucson IV 1.6 T-GDI 215 Hybrid BVA6 Creative 5p,https://www.leboncoin.fr/ad/voitures/3036024522,4x4,gris,215,Tucson 1.6 T-GDI 215ch Hybrid Creative,,,,,2
+31450,2025,Tucson,HYUNDAI,6,10,True,2,Hyundai Tucson 1.6 HEV 215 DCT Select LED Nav,https://www.leboncoin.fr/ad/voitures/3070421191,4x4,bleu,158,Tucson 1.6 T-GDI 215ch Hybrid N Line Executive,,,,,12
+30995,2024,Tucson,HYUNDAI,6,17711,True,2,Hyundai Tucson 1.6 T-GDi 230ch Hybrid Business BVA6,https://www.leboncoin.fr/ad/voitures/3071582676,4x4,argent,180,Tucson 1.6 T-GDi 230ch Hybrid Business BVA6,1,,,,3
+30990,2025,Niro,KIA,6,8000,True,2,Kia Niro 1.6 GDi 129ch HEV Active DCT6,https://www.leboncoin.fr/ad/voitures/3044407502,break,gris,93,Niro 1.6 GDi 129ch HEV Active DCT6,1,,,,17
+30890,2024,Tucson,HYUNDAI,6,7896,True,2,HYUNDAI Tucson 1.6 T-GDI 230 Hybrid BVA6 Business,https://www.leboncoin.fr/ad/voitures/3043041423,4x4,noir,180,Tucson 1.6 T-GDi 230ch Hybrid Business BVA6,1,,,,22
+30890,2022,Rav 4,TOYOTA,6,85381,True,2,Toyota RAV4 2.5 Hybride 218ch Dynamic Business 2WD + Programme Beyond Zero Academy MY22,https://www.leboncoin.fr/ad/voitures/3071057799,4x4,gris,178,RAV4 2.5 Hybride 218ch Dynamic Business 2WD + Programme Beyond Zero Academy MY22,1,,,,7
+30780,2022,Tucson,HYUNDAI,6,16739,True,2,Hyundai Tucson 1.6 T-GDi 265ch PHEV Creative BVA6 HTRAC,https://www.leboncoin.fr/ad/voitures/3059579016,4x4,,180,Tucson 1.6 T-GDi 265ch PHEV Creative BVA6 HTRAC,1,,,,19
+30499,2024,Niro,KIA,6,8000,True,2,Kia Niro 1.6 GDi 141ch HEV Premium DCT6,https://www.leboncoin.fr/ad/voitures/3001244497,break,gris,93,Niro 1.6 GDi 129ch HEV Premium DCT6,1,35499,,,20
+30499,2025,Corolla,TOYOTA,6,6500,True,2,Toyota Corolla 1.8 140ch Design MY25,https://www.leboncoin.fr/ad/voitures/3012969516,berline,rouge,98,Corolla 1.8 140ch Design MY25,1,,,,15
+30490,2025,Niro,KIA,6,9900,True,2,Kia Niro 1.6 GDi 141ch HEV Active DCT6,https://www.leboncoin.fr/ad/voitures/3042263513,break,blanc,105,Niro 1.6 GDi 141ch HEV Active DCT6,1,,,,18
+30487,2025,Tucson,HYUNDAI,6,10,True,2,Hyundai Tucson 1.6 T-GDI 215 Hybrid BVA6 Initia,https://www.leboncoin.fr/ad/voitures/3071369324,4x4,gris,160,Tucson 1.6 T-GDI 215ch Hybrid Initia,,,,,17
+30240,2024,Corolla,TOYOTA,6,3000,True,2,Toyota Corolla 1.8 140ch GR Sport MY24,https://www.leboncoin.fr/ad/voitures/3042262770,berline,noir,98,Corolla 1.8 140ch GR Sport MY24,1,,,,18
+30000,2025,Niro,KIA,6,3250,True,2,KIA Niro 1.6 GDi 129 ch HEV DCT6 Active,https://www.leboncoin.fr/ad/voitures/3025338864,4x4,gris,129,Niro 1.6 GDi 129ch HEV Active DCT6,1,,,,21
+30000,2024,Corolla,TOYOTA,6,24200,False,2,Toyota corolla TS,https://www.leboncoin.fr/ad/voitures/3070281117,break,gris,196,Corolla Touring Spt 2.0 196ch GR Sport MY24,1,,excellent_condition,GR Sport,17
+29990,2024,Niro,KIA,6,527,True,2,Kia Niro 1.6 GDi 129ch HEV Active DCT6,https://www.leboncoin.fr/ad/voitures/2996803314,break,vert,93,Niro 1.6 GDi 129ch HEV Active DCT6,1,36240,,,19
+29990,2024,Tucson,HYUNDAI,6,52415,True,2,Hyundai Tucson IV 1.6 T-GDI 230 HYBRID BVA6 N Line Edition,https://www.leboncoin.fr/ad/voitures/3034723480,4x4,argent,180,Tucson 1.6 T-GDi 230ch Hybrid N Line Edition BVA6,,,,,10
+29990,2025,Tucson,HYUNDAI,6,10,True,2,Hyundai TUCSON NEUF - 23% 1.6 T-GDI 215CH HYBRID INTUITIVE,https://www.leboncoin.fr/ad/voitures/3071584773,4x4,,160,Tucson 1.6 T-GDI 215ch Hybrid Intuitive,,,,,17
+29990,2024,CX-30,MAZDA,6,8000,True,2,Mazda cx30 150cv skyactiv,https://www.leboncoin.fr/ad/voitures/3036043627,4x4,gris,,CX-30 2.0 e-SKYACTIV-G M-Hybrid 150ch Nagisa BVA 2024,,,,,26
+29990,2023,Rav 4,TOYOTA,6,57500,True,2,Toyota RAV4 2.5 222H 175 HYBRID FULL-HYBRID 1.6KWH DYNAMIC 4X2 BVA,https://www.leboncoin.fr/ad/voitures/3064436003,4x4,noir,178,RAV4 197 Hybride Hybrid One 2WD CVT,,,,,12
+29990,2024,Tucson,HYUNDAI,6,47330,True,2,Hyundai Tucson 1.6 T-GDI 215 Hybrid BVA6 Creative,https://www.leboncoin.fr/ad/voitures/3071015481,4x4,vert,215,Tucson 1.6 T-GDI 215ch Hybrid Creative,,,,,22
+29990,2024,Hr-v,HONDA,6,5800,True,2,Honda HRV HR-V III 1.5 i-MMD 2WD Executive,https://www.leboncoin.fr/ad/voitures/3050174188,4x4,blanc,131,HR-V 1.5 i-MMD 131ch e:HEV Executive,,,,,6
+29990,2023,Tucson,HYUNDAI,6,12399,True,2,Hyundai Tucson 1.6 T-GDI Hybrid 180ch +50ch INTUITIVE BVA,https://www.leboncoin.fr/ad/voitures/2974776667,4x4,gris,230,Tucson 1.6 T-GDi 230ch Hybrid Intuitive BVA6,1,31990,,,6
+29980,2024,Hr-v,HONDA,6,9516,True,2,HONDA HR-V e:HEV 1.5 i-MMD Advance,https://www.leboncoin.fr/ad/voitures/3059805801,4x4,beige,107,HR-V 1.5 i-MMD 131ch e:HEV Advance,1,,,,22
+29900,2023,Tucson,HYUNDAI,6,41240,True,2,Hyundai Tucson 1.6 T-GDi 265ch PHEV Creative BVA6 HTRAC,https://www.leboncoin.fr/ad/voitures/3019442514,4x4,argent,180,Tucson 1.6 T-GDi 265ch PHEV Creative BVA6 HTRAC,1,,,,14
+29900,2025,Kona,HYUNDAI,6,12,True,2,HYUNDAI Kona Hybrid 129 Intuitive,https://www.leboncoin.fr/ad/voitures/3021773217,4x4,bleu,93,Kona 1.6 GDi 138ch Hybrid Intuitive DCT-6,1,,,,13
+29875,2023,Tucson,HYUNDAI,6,35375,True,2,Hyundai Tucson 1.6 T-GDi 230ch Hybrid Intuitive BVA6,https://www.leboncoin.fr/ad/voitures/3006324910,4x4,,180,Tucson 1.6 T-GDi 230ch Hybrid Intuitive BVA6,1,,,,22
+29690,2025,Corolla,TOYOTA,6,8000,True,2,Toyota Corolla 1.8 140ch Design MY25,https://www.leboncoin.fr/ad/voitures/3068069612,berline,argent,98,Corolla 1.8 140ch Design MY25,1,36800,,,20
+29490,2025,Corolla,TOYOTA,6,9000,True,2,Toyota Corolla 1.8 140ch Design MY25,https://www.leboncoin.fr/ad/voitures/3045564999,berline,blanc,98,Corolla 1.8 140ch Design MY25,1,,,,18
+29390,2025,Kona,HYUNDAI,6,9900,True,2,Hyundai Kona 1.6 GDi 129ch Hybrid Intuitive DCT-6,https://www.leboncoin.fr/ad/voitures/2990218968,4x4,noir,93,Kona 1.6 GDi 129ch Hybrid Intuitive DCT-6,1,,,,7
+28999,2025,Niro,KIA,6,8000,True,2,Kia Niro 1.6 GDi 129ch HEV Active DCT6,https://www.leboncoin.fr/ad/voitures/3050729096,break,blanc,93,Niro 1.6 GDi 129ch HEV Active DCT6,1,,,,8
+28990,2019,Rav 4,TOYOTA,6,59000,True,2,TOYOTA RAV4 HYBRIDE 218 ch 2WD Première Edition,https://www.leboncoin.fr/ad/voitures/3066704963,4x4,blanc,178,RAV4 Hybride 218ch Première Edition 2WD,,,,,4
+28990,2024,Corolla,TOYOTA,6,33087,True,2,Toyota Corolla Touring Spt 2.0 196ch Design MY24,https://www.leboncoin.fr/ad/voitures/3066534500,break,gris,152,Corolla Touring Spt 2.0 196ch Design MY24,1,,,,4
+28990,2024,Corolla,TOYOTA,6,10000,True,2,Toyota Corolla 1.8 140ch Design MY24,https://www.leboncoin.fr/ad/voitures/2837447706,berline,blanc,98,Corolla 1.8 140ch Design MY24,1,34490,,,6
+28990,2020,Rav 4,TOYOTA,6,65385,True,2,Toyota RAV4 Hybride 218ch Dynamic 2WD Pack Techno,https://www.leboncoin.fr/ad/voitures/3064720924,4x4,blanc,178,RAV4 Hybride 218ch Dynamic 2WD,1,,,,13
+28990,2023,Tucson,HYUNDAI,6,26003,True,2,Hyundai Tucson 1.6 T-GDI 230 Hybrid BVA6 Business,https://www.leboncoin.fr/ad/voitures/3064782716,4x4,gris,,Tucson 1.6 T-GDi 230ch Hybrid Business BVA6,,,,,22
+28990,2021,Nx,LEXUS,6,79000,True,2,Lexus NX 300 H Luxe Plus,https://www.leboncoin.fr/ad/voitures/2925476922,berline,gris,,NX 300h 4WD Luxe Plus MY21,,33490,,,6
+28899,2025,Kona,HYUNDAI,6,7500,True,2,Hyundai Kona 1.6 GDi 129ch Hybrid Intuitive DCT-6,https://www.leboncoin.fr/ad/voitures/3051973134,4x4,,93,Kona 1.6 GDi 129ch Hybrid Intuitive DCT-6,1,,,,17
+17590,2019,Corolla,TOYOTA,6,50800,False,2,Toyota Corolla,https://www.leboncoin.fr/ad/voitures/3068378974,berline,blanc,122,Corolla 122h Collection,1,,good_overall_condition,Collection,
+18000,2021,Tucson,HYUNDAI,6,39891,False,2,Hyundai tucson hybrid serie 4 - 1.6l tgdi 179cv auto,https://www.leboncoin.fr/ad/voitures/3070850917,4x4,marron,180,,,,,Creative,
+17000,2016,Rav 4,TOYOTA,6,141000,False,2,RAV 4 HSD Design 197ch AWD,https://www.leboncoin.fr/ad/voitures/3045485398,4x4,gris,197,Design_RAV4 197 Hybride Design TSS AWD CVT,1,,normal_wear_and_tear,Design,
+28190,2025,Corolla,TOYOTA,6,2,False,2,Nouveau Toyota Corolla Cross Dynamic 1.8 Hybride 140 NEUF sur commande,https://www.leboncoin.fr/ad/voitures/3053888525,4x4,,140,,1,,,Dynamic,
+11449,2020,Corolla,TOYOTA,6,390000,False,2,✅a sasir très belle toyota corolla ✅touring sport 2.0 hev 184 ch ✅7cv✅fiscaux hybride essence,https://www.leboncoin.fr/ad/voitures/3070864728,break,marron,184,Corolla Touring Spt 184h Dynamic Business,1,,excellent_condition,Dynamic Business,
+24290,2020,Cr-v,HONDA,6,36312,False,2,Honda cr-v hybrid 2.0 i-mmd 184 ch elegance 2wd at,https://www.leboncoin.fr/ad/voitures/3068183758,4x4,gris,184,CR-V 2.0 i-MMD 184ch Elegance 2WD AT,,,excellent_condition,Elegance,
+20990,2021,Tucson,HYUNDAI,6,98000,False,2,HYUNDAI TUCSON - SUV HYBRIDE - 230ch EXECUTIVE - Garantie Hyundai JUIN 2026,https://www.leboncoin.fr/ad/voitures/3059437745,4x4,bleu,230,Tucson 1.6 T-GDi 230ch Hybrid Executive BVA6,1,,good_overall_condition,Executive,
+30500,2025,Tucson,HYUNDAI,6,6110,False,2,Hyundai tucson,https://www.leboncoin.fr/ad/voitures/3070975159,4x4,noir,160,Tucson 1.6 T-GDI 215ch Hybrid Executive,1,,excellent_condition,Executive,
+26500,2023,Tucson,HYUNDAI,6,52800,False,2,HYUNDAI Tucson Executive 1.6T GDI hybride 230 BVA6 TOUTES OPTIONS,https://www.leboncoin.fr/ad/voitures/3070401236,4x4,gris,180,Tucson 1.6 T-GDi 230ch Hybrid Executive BVA6,1,,excellent_condition,Executive,
+27000,2025,Hr-v,HONDA,6,7000,False,2,HONDA HR-V eHEV 1.5 i_MMD executive,https://www.leboncoin.fr/ad/voitures/3069799705,4x4,rouge,131,HR-V 1.5 i-MMD 131ch e:HEV Executive,1,,excellent_condition,Executive,
+15690,2023,Duster,DACIA,1,47000,False,1,Dacia duster,https://www.leboncoin.fr/ad/voitures/3060640515,4x4,blanc,130,Expression_Duster 1.3 TCe 130ch FAP Expression 4x2,1,,,Expression,
+18500,2023,Duster,DACIA,1,7800,False,1,A vendre DACIA DUSTER 2023 très faible kilométrage,https://www.leboncoin.fr/ad/voitures/2994284840,4x4,blanc,130,Journey_Duster 1.3 TCe 130ch FAP Journey 4x2,1,21000,excellent_condition,Journey,
+27900,2020,Rav 4,TOYOTA,6,96600,False,2,Vends TOYOTA RAV 4 hybride 222ch LOUNGE,https://www.leboncoin.fr/ad/voitures/3070202014,4x4,rouge,222,RAV4 Hybride 222ch Lounge AWD-i,,,,Lounge,
+19900,2017,Nx,LEXUS,6,111500,False,2,Lexus NX 300H a vendre,https://www.leboncoin.fr/ad/voitures/3061786966,4x4,argent,197,NX 300h 4WD Luxe,6,,,Luxe,
+20990,2017,Nx,LEXUS,6,123000,False,2,Très belle Lexus NX 300h Luxe Garantie LEXUS 12 mois,https://www.leboncoin.fr/ad/voitures/3068598826,4x4,gris,197,NX 300h 4WD Luxe Euro6d-T,1,,excellent_condition,Luxe,
+8999,2020,Duster,DACIA,1,59260,False,1,Dacia Duster 1.0 100ch,https://www.leboncoin.fr/ad/voitures/3046834331,4x4,noir,100,,1,,,Prestige,
+16000,2020,Duster,DACIA,1,37210,False,1,Dacia duster,https://www.leboncoin.fr/ad/voitures/3052984117,4x4,gris,130,Prestige_Duster 1.3 TCe 130ch FAP Prestige 4x2 E6U,1,,excellent_condition,Prestige,
+21990,2021,CX-30,MAZDA,6,80980,True,2,Mazda CX-30 2.0 e-SKYACTIV-X M-Hybrid 186ch Sportline BVA 2021,https://www.leboncoin.fr/ad/voitures/3071061150,4x4,rouge,186,CX-30 2.0 e-SKYACTIV-X M-Hybrid 186ch Sportline BVA 2021,1,,,,
+23990,2022,Tucson,HYUNDAI,6,54193,True,2,Hyundai Tucson 1.6 T-GDi 230ch Hybrid Business BVA6,https://www.leboncoin.fr/ad/voitures/3054761748,4x4,,180,Tucson 1.6 T-GDi 230ch Hybrid Business BVA6,1,,,,
+22980,2023,Kona,HYUNDAI,6,35565,True,2,Hyundai Kona 1.6 GDi 141ch Hybrid Intuitive DCT-6,https://www.leboncoin.fr/ad/voitures/3043868832,4x4,,105,Kona 1.6 GDi 141ch Hybrid Intuitive DCT-6,1,,,,
+26990,2023,CX-30,MAZDA,6,24460,True,2,Mazda CX-30 2.0 e-SKYACTIV-X M-Hybrid 186ch Business Executive BVA,https://www.leboncoin.fr/ad/voitures/3012968260,4x4,blanc,186,CX-30 2.0 e-SKYACTIV-X M-Hybrid 186ch Business Executive BVA 2022,1,,,,
+26699,2024,Niro,KIA,6,9195,True,2,Kia Niro 1.6 GDi 129ch HEV Motion DCT6,https://www.leboncoin.fr/ad/voitures/3050183096,break,blanc,93,Niro 1.6 GDi 129ch HEV Motion DCT6,1,,,,
+24799,2024,Kona,HYUNDAI,6,23616,True,2,Hyundai Kona 1.6 GDi 141ch Hybrid Intuitive DCT-6,https://www.leboncoin.fr/ad/voitures/3032447222,4x4,,105,Kona 1.6 GDi 141ch Hybrid Intuitive DCT-6,1,,,,
+24460,2024,Corolla,TOYOTA,6,24439,True,2,Toyota Corolla 1.8 140ch Dynamic MY24,https://www.leboncoin.fr/ad/voitures/3027570499,berline,gris,98,Corolla 1.8 140ch Dynamic MY24,1,,,,
+38400,2025,Tucson,HYUNDAI,6,10000,True,2,Hyundai Tucson 1.6 T-GDI 215ch Hybrid N Line Creative,https://www.leboncoin.fr/ad/voitures/2978083715,4x4,rouge,160,Tucson 1.6 T-GDI 215ch Hybrid N Line Creative,1,,,,
+43900,2022,Nx,LEXUS,6,26967,True,2,Lexus NX 350h Luxe 2WD,https://www.leboncoin.fr/ad/voitures/3027573171,4x4,bleu,190,NX 350h 2WD Luxe,1,,,,
+26890,2019,Rav 4,TOYOTA,6,84000,True,2,Toyota RAV4 Hybride 218ch Dynamic 2WD MY20,https://www.leboncoin.fr/ad/voitures/3057105394,4x4,gris,178,RAV4 Hybride 218ch Dynamic 2WD MY20,1,,,,
+22390,2023,Corolla,TOYOTA,6,49381,True,2,Toyota Corolla 122h Dynamic Business MY22,https://www.leboncoin.fr/ad/voitures/2992973942,berline,blanc,98,Corolla 122h Dynamic Business + Programme Beyond Zero Academy MY22,1,,,,
+18297,2022,Corolla,TOYOTA,6,73200,True,2,Toyota Corolla HYBRIDE MY21 122h Design,https://www.leboncoin.fr/ad/voitures/3032711052,berline,gris,98,Corolla 122h Design MY21,1,,,,
+20990,2022,Kona,HYUNDAI,6,25000,True,2,Hyundai Kona Hybrid 141 Intuitive,https://www.leboncoin.fr/ad/voitures/2992830013,4x4,gris,141,Kona 1.6 GDi 141ch Hybrid Intuitive DCT-6,,,,,
+21990,2015,Nx,LEXUS,6,88000,True,2,Lexus NX 300H 4WD LUXE,https://www.leboncoin.fr/ad/voitures/2991233331,4x4,noir,155,NX 300h 4WD Luxe,1,,,,
+23490,2023,CX-30,MAZDA,1,19100,True,1,Mazda CX-30 2.0L e-SKYACTIV G M Hybrid 122 ch 4x2 BVM6,https://www.leboncoin.fr/ad/voitures/2891850083,4x4,noir,122,CX-30 2.0 e-SKYACTIV-G M-Hybrid 122ch 2022,1,,,,
+26880,2022,Rav 4,TOYOTA,1,40989,True,2,Toyota RAV4 · 2.0 175ch · Luxury FWD · Sièges chauffants · CarPlay · Caméra de recul,https://www.leboncoin.fr/ad/voitures/3016112876,4x4,gris,175,RAV4 2.5 Hybride 218ch Dynamic 2WD MY22,,,,,
+26990,2025,CX-30,MAZDA,1,4900,True,1,Mazda CX-30 2.5L e-SKYACTIV G M Hybrid 140 ch 4x2 BVM6 Prime-Line,https://www.leboncoin.fr/ad/voitures/3033410575,4x4,blanc,140,CX-30 2.5 e-SKYACTIV-G M-Hybrid 140ch Prime-Line 2025,1,27990,,,
+23490,2024,Duster,DACIA,1,6490,True,1,Dacia duster tce 130 journey 1° main,https://www.leboncoin.fr/ad/voitures/3059177738,4x4,gris,130,Duster 1.2 TCe mild hybrid 130ch Journey,,,,,
+26990,2021,Rav 4,TOYOTA,6,35000,True,2,TOYOTA RAV4 HYBRIDE 222 ch AWD-i Dynamic,https://www.leboncoin.fr/ad/voitures/3034761257,4x4,gris,178,RAV4 Hybride 222ch Dynamic AWD-i,,29990,,,
+25490,2024,Corolla,TOYOTA,6,19980,True,2,Toyota Corolla Hybride 1.8L 140h Dynamic MY24,https://www.leboncoin.fr/ad/voitures/3054238559,autre,blanc,140,Corolla 1.8 140ch Dynamic MY24,1,,,,
+22990,2022,CX-30,MAZDA,6,53000,True,2,Mazda CX-30 SKYACTIV-G M Hybrid Homura 150Cv,https://www.leboncoin.fr/ad/voitures/3033204862,citadine,gris,150,CX-30 2.0 e-SKYACTIV-G M-Hybrid 122ch Homura BVA 2022,,,,,
+23990,2019,Nx,LEXUS,6,109696,True,2,Lexus NX 300h 2WD Pack,https://www.leboncoin.fr/ad/voitures/3064415596,4x4,bleu,197,NX 300h 2WD Pack MM19,,,,,
+36990,2023,Rav 4,TOYOTA,6,38500,True,2,TOYOTA RAV4 HYBRIDE RECHARGEABLE MY24 RAV4 Pro AWD-i Design Business+ Beyond Zero Academy,https://www.leboncoin.fr/ad/voitures/3056635455,4x4,blanc,185,RAV4 2.5 Hybride Rechargeable 306ch Design Business AWD-i + Programme Beyond Zero Academy MY24,,,,,
+24490,2021,Tucson,HYUNDAI,6,74437,True,2,Hyundai Tucson IV 1.6 T-GDI 230 HYBRID BVA6 Creative,https://www.leboncoin.fr/ad/voitures/3062480957,4x4,bleu,180,Tucson 1.6 T-GDi 230ch Hybrid Creative BVA6,,31990,,,
+39990,2024,Tucson,HYUNDAI,6,8600,True,2,HYUNDAI Tucson 1.6 T-GDI 215 Hybrid BVA6 20ème Anniversaire,https://www.leboncoin.fr/ad/voitures/3060125341,4x4,noir,160,Tucson 1.6 T-GDI 215ch Hybrid 20ème Anniversaire,1,,,,
+26890,2022,Tucson,HYUNDAI,6,28500,True,2,Hyundai Tucson 1.6 T-GDI 230 Hybrid BVA6 Business,https://www.leboncoin.fr/ad/voitures/3059553419,4x4,noir,230,Tucson 1.6 T-GDi 230ch Hybrid Business BVA6,,,,,
+22900,2023,Tucson,HYUNDAI,6,67628,True,2,HYUNDAI Tucson 1.6 T-GDI 230 Hybrid BVA6 Creative,https://www.leboncoin.fr/ad/voitures/3071057708,4x4,noir,180,Tucson 1.6 T-GDi 230ch Hybrid Creative BVA6,1,,,,
+23990,2024,Duster,DACIA,6,4563,True,1,Dacia Duster TCE 130 4X2 JOURNEY,https://www.leboncoin.fr/ad/voitures/3070407230,4x4,gris,,Duster 1.3 TCe 130ch FAP  Journey 4x2,,,,,
+26990,2023,Tucson,HYUNDAI,8,31487,True,2,Hyundai Tucson 1.6 T-GDi 265ch PHEV Creative BVA6 HTRAC,https://www.leboncoin.fr/ad/voitures/3070156615,4x4,noir,265,Tucson 1.6 T-GDi 265ch PHEV Creative BVA6 HTRAC,,,,,
+22290,2024,Duster,DACIA,1,14935,True,1,Dacia Duster TCe 130 4x2 Journey,https://www.leboncoin.fr/ad/voitures/3064782781,4x4,vert,,Duster 1.3 TCe 130ch FAP  Journey 4x2,1,,,,
+39500,2024,Rav 4,TOYOTA,6,3500,True,2,Toyota RAV4 2.5 VVT-iE 16V 218 Hybrid 2WD 177 CV DYNAMIC,https://www.leboncoin.fr/ad/voitures/3047733743,4x4,gris,220,RAV4 2.5 Hybride 218ch Dynamic 2WD MY25,1,,,,
+37790,2025,Tucson,HYUNDAI,6,9998,True,2,Hyundai Tucson IV 1.6 T-GDI 215 Hybrid BVA6 N Line Creative 5p,https://www.leboncoin.fr/ad/voitures/3051276183,4x4,gris,215,Tucson 1.6 T-GDI 215ch Hybrid N Line Creative,,,,,
+29990,2025,Tucson,HYUNDAI,6,10,True,2,Hyundai TUCSON NEUF - 20% 1.6 T-GDI 215CH HYBRID INITIA,https://www.leboncoin.fr/ad/voitures/3060638545,4x4,,160,Tucson 1.6 T-GDI 215ch Hybrid Initia,1,,,,
+29990,2025,Tucson,HYUNDAI,6,10,True,2,Hyundai TUCSON NEUF -21 % 1.6 T-GDI 215CH HYBRID INITIA,https://www.leboncoin.fr/ad/voitures/3015900056,4x4,,160,Tucson 1.6 T-GDI 215ch Hybrid Initia,0,,,,
+28990,2020,Rav 4,TOYOTA,6,43519,True,2,Toyota RAV4 HSD Hybride 222ch Dynamic Business AWD-i,https://www.leboncoin.fr/ad/voitures/3034472146,4x4,rouge,222,RAV4 Hybride 222ch Dynamic Business AWD-i,,33990,,,
+22490,2017,Nx,LEXUS,6,71929,True,2,Lexus NX 300h 2WD Pack Business E-CVT 5p,https://www.leboncoin.fr/ad/voitures/3069213879,4x4,gris,197,NX 300h 2WD Pack Business,,23290,,,
+23990,2023,Corolla,TOYOTA,6,12731,True,2,Toyota Corolla 122h Dynamic MY22,https://www.leboncoin.fr/ad/voitures/2918767948,berline,bleu,98,,1,,,,
+25980,2021,Rav 4,TOYOTA,6,84000,True,2,TOYOTA RAV4 HYBRIDE 218 ch 2WD Dynamic / SUIVI 100% TOYOTA / CAMERA,https://www.leboncoin.fr/ad/voitures/3060391728,4x4,blanc,178,RAV4 Hybride 218ch Dynamic 2WD MY20,,26980,,,
+19900,2021,Corolla,TOYOTA,6,59673,True,2,Toyota Corolla 122h Design MY21,https://www.leboncoin.fr/ad/voitures/3020851204,berline,noir,98,Corolla 122h Design MY21,1,,,,
+21999,2021,Tucson,HYUNDAI,6,67108,True,2,Hyundai Tucson 1.6 T-GDi 150ch Hybrid 48V Creative DCT7,https://www.leboncoin.fr/ad/voitures/3070416695,4x4,,150,Tucson 1.6 T-GDi 150ch Hybrid 48V Creative DCT7,1,,,,
+33990,2023,Rav 4,TOYOTA,6,29520,True,2,Toyota RAV4 2.5 Hybride 218ch Dynamic 2WD MY23,https://www.leboncoin.fr/ad/voitures/3063710611,4x4,gris,178,RAV4 2.5 Hybride 218ch Dynamic 2WD MY23,1,,,,
+22990,2022,Niro,KIA,6,37414,True,2,Kia Niro 1.6 GDi 105ch ISG + électrique 43.5ch Active DCT6,https://www.leboncoin.fr/ad/voitures/3033319455,break,gris,105,Niro 1.6 GDi 105ch ISG + électrique 43.5ch Active DCT6,1,,,,
+23950,2023,Corolla,TOYOTA,6,14643,True,2,Toyota Corolla 1.8 140ch Dynamic MY23,https://www.leboncoin.fr/ad/voitures/2712570486,berline,gris,98,Corolla 1.8 140ch Dynamic MY23,1,31990,,,
+26990,2019,Rav 4,TOYOTA,6,62550,True,2,Toyota RAV4 Hybride 218ch Dynamic 2WD MY20,https://www.leboncoin.fr/ad/voitures/3063711924,4x4,gris,178,RAV4 Hybride 218ch Dynamic 2WD MY20,1,,,,
+21990,2022,Niro,KIA,6,53827,True,2,Kia Niro 1.6 GDi 105ch ISG + électrique 43.5ch Lounge DCT6 MY22,https://www.leboncoin.fr/ad/voitures/3033327103,break,gris,105,Niro 1.6 GDi 105ch ISG + électrique 43.5ch Lounge DCT6 MY22,1,,,,
+6200,2018,Duster,DACIA,1,89255,True,1,Dacia Duster 1.2 TCE 125 4X2 5P,https://www.leboncoin.fr/ad/voitures/3021149671,4x4,bleu,,Duster 1.2 TCe 125ch Essentiel 4X2,1,,,,
+17999,2020,Hr-v,HONDA,1,53000,True,2,HONDA HR-V 1.5 i-VTEC - BV CVT Executive - GARANTIE - SUIVI,https://www.leboncoin.fr/ad/voitures/3046213281,4x4,bleu,130,HR-V 1.5 i-VTEC 130ch Executive CVT,,18999,,,
+20990,2022,Tucson,HYUNDAI,6,93427,True,2,Hyundai Tucson III 1.6 T-GDi 230ch Hybrid Intuitive BVA6,https://www.leboncoin.fr/ad/voitures/3068497566,autre,rouge,,Tucson 1.6 T-GDi 230ch Hybrid Intuitive BVA6,,,,,
+21890,2023,Kona,HYUNDAI,1,11057,True,1,HYUNDAI Kona 1.0 T-GDi 120 Hybrid 48V N Line Executive,https://www.leboncoin.fr/ad/voitures/3032686112,4x4,noir,120,Kona 1.0 T-GDi 120ch Hybrid 48V N Line Executive,1,,,,
+21950,2025,Duster,DACIA,6,5,True,1,Dacia Duster 1.2 MILD HYBRID 130 EXPRESSION + SIEGE AV CHAUFF + ROUE SECOURS,https://www.leboncoin.fr/ad/voitures/3002429005,4x4,beige,130,Duster 1.2 TCe mild hybrid 130ch Expression,,,,,
+28599,2023,Tucson,HYUNDAI,6,21292,True,2,Hyundai Tucson 1.6 T-GDI 230 HYBRID BVA6 BUSINESS,https://www.leboncoin.fr/ad/voitures/3051932536,4x4,beige,180,Tucson 1.6 T-GDi 230ch Hybrid Business BVA6,,,,,
+26695,2024,Kona,HYUNDAI,6,7861,True,2,Hyundai Kona Hybrid 129 Intuitive,https://www.leboncoin.fr/ad/voitures/3000604654,4x4,blanc,,Kona 1.6 GDi 129ch Hybrid Intuitive DCT-6,,29450,,,
+23990,2023,Niro,KIA,6,17850,True,2,Kia Niro II 1.6 GDI 129 CH HEV DCT6 Motion,https://www.leboncoin.fr/ad/voitures/3024809415,4x4,bleu,93,Niro 1.6 GDi 129ch HEV Motion DCT6,,,,,
+23990,2019,Nx,LEXUS,6,86200,True,2,Lexus nx300h 197cv sport edition 4wd,https://www.leboncoin.fr/ad/voitures/3054472065,4x4,gris,,NX 300h 4WD Sport Edition,,24990,,,
+25990,2021,Tucson,HYUNDAI,6,36818,True,2,Hyundai TUCSON 1.6 T-GDI 230CH HYBRID INTUITIVE BVA6,https://www.leboncoin.fr/ad/voitures/2995663641,4x4,gris,180,Tucson 1.6 T-GDi 230ch Hybrid Intuitive BVA6,1,,,,
+33990,2025,Tucson,HYUNDAI,6,10,True,2,Hyundai Tucson Nouveau 1.6 T-GDI 215 Hybrid BVA6 Creative,https://www.leboncoin.fr/ad/voitures/3067574745,4x4,gris,160,Tucson 1.6 T-GDI 215ch Hybrid Creative,,,,,
+31980,2022,Cr-v,HONDA,6,11352,True,2,Honda CR-V 2-0 IMMD ELEGANCE HYBRID,https://www.leboncoin.fr/ad/voitures/3063465848,autre,rouge,,CR-V 2.0 i-MMD 184ch e:HEV Elegance 2WD e-CVT,,,,,
+23990,2020,Rav 4,TOYOTA,6,89818,True,2,TOYOTA RAV 4 Hybride - BV CVT 2019 Dynamic Business,https://www.leboncoin.fr/ad/voitures/3062965876,break,blanc,178,RAV4 Hybride 218ch Dynamic Business 2WD,,24990,,,
+24990,2021,Tucson,HYUNDAI,6,51550,True,2,HYUNDAI Tucson 1.6 T-GDI 230 Hybrid BVA6 Intuitive,https://www.leboncoin.fr/ad/voitures/3047741398,4x4,bleu,230,Tucson 1.6 T-GDi 230ch Hybrid Intuitive BVA6,1,,,,
+25990,2019,Nx,LEXUS,6,88000,True,2,Lexus NX 300H 2WD LUXE MM19,https://www.leboncoin.fr/ad/voitures/3054762133,4x4,rouge,155,NX 300h 2WD Luxe MM19,1,,,,
+27990,2023,Rav 4,TOYOTA,6,91904,True,2,Toyota RAV4 2.5 222H 175 HYBRID FULL-HYBRID 1.6KWH DYNAMIC AWD-I 4X4 BVA,https://www.leboncoin.fr/ad/voitures/3064969434,4x4,bleu,178,RAV4 2.5 Hybride 222ch Dynamic AWD-i MY22,,,good_overall_condition,,
+23500,2021,CX-30,MAZDA,6,19500,False,2,Vends Mazda CX30,https://www.leboncoin.fr/ad/voitures/3068941726,4x4,rouge,186,,,,,,
+44000,2025,Rav 4,TOYOTA,6,8000,True,2,Toyota RAV4 2.5 Hybride 218ch Lounge 2WD MY25,https://www.leboncoin.fr/ad/voitures/3067565233,4x4,blanc,178,RAV4 2.5 Hybride 218ch Lounge 2WD MY25,1,,,,
+19590,2019,Cr-v,HONDA,1,76747,True,1,Honda CR-V 1.5 i-VTEC 2WD Elegance 173 ch,https://www.leboncoin.fr/ad/voitures/3050872741,4x4,blanc,173,CR-V 1.5 i-VTEC 173ch Elegance 2WD,1,20590,,,
+22490,2024,Corolla,TOYOTA,6,42698,True,2,Toyota Corolla 1.8 140CHVX DYNAMIC BUSINESS 2024 GRIS BOITE AUTO,https://www.leboncoin.fr/ad/voitures/3070570465,citadine,gris,,Corolla 1.8 140ch Dynamic Business MY24,1,,,,
+25000,2024,Duster,DACIA,6,15896,True,2,Dacia Duster III HYBRID 140 2WD,https://www.leboncoin.fr/ad/voitures/3054754428,4x4,beige,,Duster 1.6 hybrid 140ch Expression,,,,,
+24500,2024,Corolla,TOYOTA,6,7506,True,2,Toyota COROLLA 1.8 140CH DESIGN MY23,https://www.leboncoin.fr/ad/voitures/3054233829,berline,gris,98,Corolla 1.8 140ch Design MY23,1,,,,
+23380,2025,Duster,DACIA,1,20,True,1,Dacia Duster TCE 130 4X2 EXPRESSION PK COLD-6%,https://www.leboncoin.fr/ad/voitures/3059025581,4x4,autre,,Duster 1.3 TCe 130ch FAP Expression 4x2,1,,,,
+23480,2025,Duster,DACIA,1,20,True,1,Dacia Duster TCE 130 4X2 EXPRESSION PK COLD-6%,https://www.leboncoin.fr/ad/voitures/3059588188,4x4,autre,,Duster 1.3 TCe 130ch FAP Expression 4x2,1,,,,
+33705,2025,Tucson,HYUNDAI,6,10,True,2,Hyundai Tucson 1.6 HEV 215 DCT Trend 18Z Krell,https://www.leboncoin.fr/ad/voitures/3059922365,4x4,argent,158,Tucson 1.6 T-GDI 253ch PHEV Intuitive,,,,,
+31248,2025,Tucson,HYUNDAI,6,10,True,2,Hyundai Tucson 1.6 HEV 215 DCT LED GPS cam PDC,https://www.leboncoin.fr/ad/voitures/3068061727,4x4,bleu,158,Tucson 1.6 T-GDI 253ch PHEV Intuitive,,,,,
+31248,2025,Tucson,HYUNDAI,6,10,True,2,Hyundai Tucson 1.6 HEV 215 DCT LED GPS cam PDC,https://www.leboncoin.fr/ad/voitures/3068072275,4x4,bleu,158,Tucson 1.6 T-GDI 253ch PHEV Intuitive,,,,,
+25900,2022,CX-30,MAZDA,1,29062,True,2,Mazda CX-30 EXCLUSIVE,https://www.leboncoin.fr/ad/voitures/3069185630,break,beige,,CX-30 2.0 e-SKYACTIV-X M-Hybrid 186ch Exclusive BVA 2021,1,,,,
+27000,2023,Tucson,HYUNDAI,6,25500,False,2,Hyundai Tucson Hybride,https://www.leboncoin.fr/ad/voitures/3070250957,4x4,autre,235,,,,excellent_condition,,
+16500,2020,Corolla,TOYOTA,6,56000,False,2,Toyota corolla,https://www.leboncoin.fr/ad/voitures/3050713754,berline,blanc,122,,,,,,
+20500,2018,Rav 4,TOYOTA,6,86000,False,2,Toyota Rav 4,https://www.leboncoin.fr/ad/voitures/3038479037,4x4,gris,197,,,,good_overall_condition,,
+22500,2023,Corolla,TOYOTA,6,85000,False,2,Toyota corolla,https://www.leboncoin.fr/ad/voitures/3071088708,break,noir,196,,,,excellent_condition,,
+27999,2020,Rav 4,TOYOTA,6,46800,False,2,Rav4 V 2.5VVT-iE 222cv Hybrid AWD-I E-CVT,https://www.leboncoin.fr/ad/voitures/3038130188,4x4,blanc,218,,,,,,
+10990,2016,Duster,DACIA,1,97000,False,1,Dacia duster 1.6 sce 100% éthanol,https://www.leboncoin.fr/ad/voitures/3071620437,4x4,blanc,115,Duster 1.6 SCe 115ch Silver Line 4X2,1,,excellent_condition,Silver Line,
+23480,2025,Duster,DACIA,1,10,True,1,Dacia Duster TCe 130 4x2 Expression,https://www.leboncoin.fr/ad/voitures/3006846817,4x4,blanc,129,Duster 1.2 TCe mild hybrid 130ch Expression,1,,,,
+22990,2024,Duster,DACIA,1,6800,True,1,Dacia DUSTER 1.2 TCE MILD HYBRID 130CH JOURNEY,https://www.leboncoin.fr/ad/voitures/3020851783,4x4,vert,131,Duster 1.2 TCe mild hybrid 130ch Journey,1,,,,
+23020,2025,Duster,DACIA,6,5,False,1,DACIA DUSTER Expression Mild Hybrid 130cv 2WD NEUF,https://www.leboncoin.fr/ad/voitures/3071490642,4x4,,130,,,,,,
+22990,2024,Duster,DACIA,1,1791,True,1,DACIA Duster TCe 130 4x2 Expression,https://www.leboncoin.fr/ad/voitures/3050187630,4x4,beige,129,Duster 1.3 TCe 130ch FAP Expression 4x2,1,,,,
+25890,2022,Tucson,HYUNDAI,6,58850,True,2,Hyundai Tucson 1.6 T-GDI 230 Hybrid BVA6 Intuitive,https://www.leboncoin.fr/ad/voitures/2994762460,4x4,gris,,Tucson 1.6 T-GDi 230ch Hybrid Intuitive BVA6,1,28490,,,
+23490,2022,Tucson,HYUNDAI,6,56026,True,2,Hyundai Tucson 1.6 T-GDI 230 Hybrid BVA6 Business,https://www.leboncoin.fr/ad/voitures/3071590983,4x4,gris,180,Tucson 1.6 T-GDi 230ch Hybrid Business BVA6,,,,,
+25798,2025,Duster,DACIA,1,10,True,1,Dacia Duster Nouveau Mild Hybrid 130 Extreme,https://www.leboncoin.fr/ad/voitures/3071369406,4x4,vert,129,Duster 1.2 mild hybrid 130ch Extreme,1,,,,
+14000,2018,Nx,LEXUS,6,230000,False,2,Lexus Nx 300h f sport,https://www.leboncoin.fr/ad/voitures/3072002600,4x4,blanc,197,,,,excellent_condition,,
+24990,2018,Nx,LEXUS,6,67223,True,2,Lexus NX 300H 2WD PACK BUSINESS,https://www.leboncoin.fr/ad/voitures/3072073180,4x4,gris,155,NX 300h 2WD Pack Business Euro6d-T,,,,,
+23990,2025,Duster,DACIA,1,2420,True,1,Dacia Duster ECO-G 100 Extreme,https://www.leboncoin.fr/ad/voitures/3058129772,4x4,beige,,Duster 1.0 ECO-G 100ch Extreme,1,,,,
+25300,2025,Duster,DACIA,6,4499,True,1,Dacia Duster MILD HYBRID 130 JOURNEY,https://www.leboncoin.fr/ad/voitures/3067039549,berline,noir,,Duster 1.2 mild hybrid 130ch Journey,,,,,
+25000,2018,Nx,LEXUS,6,61000,False,2,Lexus NX 300h,https://www.leboncoin.fr/ad/voitures/3071839380,4x4,autre,197,,,,,,
+23700,2025,Duster,DACIA,6,10,True,1,Dacia Duster 1.2 TCe mild hybrid 130ch Expression,https://www.leboncoin.fr/ad/voitures/3031388155,4x4,blanc,131,Duster 1.2 TCe mild hybrid 130ch Expression,1,27490,,,
